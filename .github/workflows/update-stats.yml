@@ -1,0 +1,25 @@
+name: Оновити кількість гравців
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Отримати дані кланів
+        env:
+          COC_API_TOKEN: ${{ secrets.COC_API_TOKEN }}
+        run: python3 scripts/update_stats.py
+      - name: Зберегти, якщо щось змінилось
+        run: |
+          git config user.name "oun-stats-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add stats.json panel.json
+          git diff --cached --quiet || (git commit -m "Оновлено кількість гравців" && git push)
