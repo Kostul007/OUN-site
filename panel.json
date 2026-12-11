@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T20:08:46Z",
-  "donations": 52882,
+  "updated": "2026-12-11T21:04:39Z",
+  "donations": 52984,
   "topDonors": [
     {
       "name": "OUN┃Kostul 4.0",
@@ -65,6 +65,11 @@
       "value": 974
     },
     {
+      "name": "OUN┃Kostul",
+      "clan": "Ukraine",
+      "value": 960
+    },
+    {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
       "value": 928
@@ -98,11 +103,6 @@
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
       "value": 743
-    },
-    {
-      "name": "OUN | OneMoment",
-      "clan": "Ukraine",
-      "value": 736
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 36,
-      "donations": 7879,
+      "donations": 7884,
       "warStreak": 11,
       "roles": {
         "coLeader": 10,
@@ -126,7 +126,7 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1254
+          "value": 1259
         },
         {
           "name": "FatPanda",
@@ -156,6 +156,11 @@
           "value": 974
         },
         {
+          "name": "OUN┃Kostul",
+          "clan": "Ukraine",
+          "value": 960
+        },
+        {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
           "value": 928
@@ -164,11 +169,6 @@
           "name": "FatPanda",
           "clan": "Ukraine",
           "value": 860
-        },
-        {
-          "name": "OUN | Demchezz",
-          "clan": "Ukraine",
-          "value": 859
         }
       ]
     },
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 50,
-      "donations": 12480,
+      "donations": 12547,
       "warStreak": 2,
       "roles": {
         "coLeader": 13,
@@ -228,14 +228,14 @@
           "value": 607
         },
         {
+          "name": "TEXAS",
+          "clan": "Символ Життя",
+          "value": 496
+        },
+        {
           "name": "☆CoRTeZ☆",
           "clan": "Символ Життя",
           "value": 491
-        },
-        {
-          "name": "TEXAS",
-          "clan": "Символ Життя",
-          "value": 486
         }
       ]
     },
@@ -309,14 +309,14 @@
     {
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
-      "members": 44,
-      "donations": 18014,
+      "members": 43,
+      "donations": 18044,
       "warStreak": 12,
       "roles": {
         "leader": 1,
         "admin": 30,
         "coLeader": 5,
-        "member": 8
+        "member": 7
       },
       "topDonors": [
         {
