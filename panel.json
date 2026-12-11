@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T21:04:39Z",
-  "donations": 52984,
+  "updated": "2026-12-11T22:38:11Z",
+  "donations": 53565,
   "topDonors": [
     {
       "name": "OUN┃Kostul 4.0",
@@ -15,12 +15,17 @@
     {
       "name": "vadum",
       "clan": "SUPAR STAR KING",
-      "value": 2810
+      "value": 2888
     },
     {
       "name": "OUN | PRIMARIS",
       "clan": "SUPAR STAR KING",
-      "value": 2213
+      "value": 2214
+    },
+    {
+      "name": "mark",
+      "clan": "[AzOv]_UA._.",
+      "value": 1713
     },
     {
       "name": "OUN┃Kostul",
@@ -33,9 +38,9 @@
       "value": 1621
     },
     {
-      "name": "mark",
+      "name": "_AntRD_",
       "clan": "[AzOv]_UA._.",
-      "value": 1557
+      "value": 1442
     },
     {
       "name": "Слава",
@@ -46,11 +51,6 @@
       "name": "Українець",
       "clan": "SUPAR STAR KING",
       "value": 1356
-    },
-    {
-      "name": "NX | ERKOSHV",
-      "clan": "[AzOv]_UA._.",
-      "value": 1296
     }
   ],
   "topTrophies": [
@@ -90,6 +90,11 @@
       "value": 781
     },
     {
+      "name": "OUN┃Mr.Kostul 3",
+      "clan": "Символ Життя",
+      "value": 771
+    },
+    {
       "name": "NX | ERKOSHV",
       "clan": "[AzOv]_UA._.",
       "value": 770
@@ -97,12 +102,7 @@
     {
       "name": "vadum",
       "clan": "SUPAR STAR KING",
-      "value": 750
-    },
-    {
-      "name": "OUN┃Mr.Kostul 3",
-      "clan": "Символ Життя",
-      "value": 743
+      "value": 761
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 36,
-      "donations": 7884,
+      "donations": 7939,
       "warStreak": 11,
       "roles": {
         "coLeader": 10,
@@ -220,7 +220,7 @@
         {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
-          "value": 743
+          "value": 771
         },
         {
           "name": "Sempai_0",
@@ -243,7 +243,7 @@
       "tag": "#2YJ09URLC",
       "name": "SUPAR STAR KING",
       "members": 45,
-      "donations": 14509,
+      "donations": 14588,
       "warStreak": 7,
       "roles": {
         "coLeader": 5,
@@ -255,12 +255,12 @@
         {
           "name": "vadum",
           "clan": "SUPAR STAR KING",
-          "value": 2810
+          "value": 2888
         },
         {
           "name": "OUN | PRIMARIS",
           "clan": "SUPAR STAR KING",
-          "value": 2213
+          "value": 2214
         },
         {
           "name": "Legenda-Veka",
@@ -282,7 +282,7 @@
         {
           "name": "vadum",
           "clan": "SUPAR STAR KING",
-          "value": 750
+          "value": 761
         },
         {
           "name": "OUN | PRIMARIS",
@@ -310,7 +310,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 18044,
+      "donations": 18491,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -327,17 +327,17 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 1557
+          "value": 1713
+        },
+        {
+          "name": "_AntRD_",
+          "clan": "[AzOv]_UA._.",
+          "value": 1442
         },
         {
           "name": "NX | ERKOSHV",
           "clan": "[AzOv]_UA._.",
           "value": 1296
-        },
-        {
-          "name": "_AntRD_",
-          "clan": "[AzOv]_UA._.",
-          "value": 1284
         },
         {
           "name": "NoMercy",
