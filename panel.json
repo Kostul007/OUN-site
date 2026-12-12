@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T08:17:26Z",
-  "donations": 53619,
+  "updated": "2026-12-12T09:54:59Z",
+  "donations": 54124,
   "topDonors": [
     {
       "name": "OUN┃Kostul 4.0",
@@ -15,7 +15,7 @@
     {
       "name": "vadum",
       "clan": "SUPAR STAR KING",
-      "value": 2888
+      "value": 2936
     },
     {
       "name": "OUN | PRIMARIS",
@@ -109,13 +109,12 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 37,
-      "donations": 6606,
+      "members": 39,
+      "donations": 6897,
       "warStreak": 11,
       "roles": {
-        "member": 2,
-        "coLeader": 8,
-        "admin": 26,
+        "coLeader": 10,
+        "admin": 28,
         "leader": 1
       },
       "topDonors": [
@@ -177,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 50,
-      "donations": 13403,
+      "donations": 13451,
       "warStreak": 2,
       "roles": {
         "coLeader": 13,
@@ -199,7 +198,7 @@
         {
           "name": "Sempai_0",
           "clan": "Символ Життя",
-          "value": 990
+          "value": 1035
         },
         {
           "name": "TEXAS",
@@ -244,7 +243,7 @@
       "tag": "#2YJ09URLC",
       "name": "SUPAR STAR KING",
       "members": 45,
-      "donations": 14954,
+      "donations": 15002,
       "warStreak": 7,
       "roles": {
         "coLeader": 5,
@@ -256,7 +255,7 @@
         {
           "name": "vadum",
           "clan": "SUPAR STAR KING",
-          "value": 2888
+          "value": 2936
         },
         {
           "name": "OUN | PRIMARIS",
@@ -311,7 +310,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 42,
-      "donations": 18656,
+      "donations": 18774,
       "warStreak": 12,
       "roles": {
         "leader": 1,
