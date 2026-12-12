@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T22:38:11Z",
-  "donations": 53565,
+  "updated": "2026-12-12T00:01:08Z",
+  "donations": 52527,
   "topDonors": [
     {
       "name": "OUN┃Kostul 4.0",
@@ -60,6 +60,11 @@
       "value": 1093
     },
     {
+      "name": "『OUN』Biba⟡Pirat",
+      "clan": "Ukraine",
+      "value": 1008
+    },
+    {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
       "value": 974
@@ -68,11 +73,6 @@
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
       "value": 960
-    },
-    {
-      "name": "『OUN』Biba⟡Pirat",
-      "clan": "Ukraine",
-      "value": 928
     },
     {
       "name": "FatPanda",
@@ -110,10 +110,11 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 36,
-      "donations": 7939,
+      "donations": 6798,
       "warStreak": 11,
       "roles": {
-        "coLeader": 10,
+        "coLeader": 9,
+        "member": 1,
         "admin": 25,
         "leader": 1
       },
@@ -122,11 +123,6 @@
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
           "value": 1637
-        },
-        {
-          "name": "OUN | VLAD",
-          "clan": "Ukraine",
-          "value": 1259
         },
         {
           "name": "FatPanda",
@@ -142,6 +138,11 @@
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
           "value": 522
+        },
+        {
+          "name": "OUN | Demchezz",
+          "clan": "Ukraine",
+          "value": 408
         }
       ],
       "topTrophies": [
@@ -149,6 +150,11 @@
           "name": "OUN l oleg",
           "clan": "Ukraine",
           "value": 1093
+        },
+        {
+          "name": "『OUN』Biba⟡Pirat",
+          "clan": "Ukraine",
+          "value": 1008
         },
         {
           "name": "OUN / VoidClaw",
@@ -161,11 +167,6 @@
           "value": 960
         },
         {
-          "name": "『OUN』Biba⟡Pirat",
-          "clan": "Ukraine",
-          "value": 928
-        },
-        {
           "name": "FatPanda",
           "clan": "Ukraine",
           "value": 860
@@ -176,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 50,
-      "donations": 12547,
+      "donations": 12619,
       "warStreak": 2,
       "roles": {
         "coLeader": 13,
@@ -208,7 +209,7 @@
         {
           "name": "FANplay",
           "clan": "Символ Життя",
-          "value": 587
+          "value": 649
         }
       ],
       "topTrophies": [
@@ -287,7 +288,7 @@
         {
           "name": "OUN | PRIMARIS",
           "clan": "SUPAR STAR KING",
-          "value": 603
+          "value": 643
         },
         {
           "name": "Слава",
@@ -310,7 +311,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 18491,
+      "donations": 18522,
       "warStreak": 12,
       "roles": {
         "leader": 1,
