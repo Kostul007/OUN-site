@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T11:00:41Z",
-  "donations": 54640,
+  "updated": "2026-12-12T12:31:53Z",
+  "donations": 55512,
   "topDonors": [
     {
       "name": "OUN┃Kostul 4.0",
@@ -55,14 +55,14 @@
   ],
   "topTrophies": [
     {
+      "name": "『OUN』Biba⟡Pirat",
+      "clan": "Ukraine",
+      "value": 1115
+    },
+    {
       "name": "OUN l oleg",
       "clan": "Ukraine",
       "value": 1104
-    },
-    {
-      "name": "『OUN』Biba⟡Pirat",
-      "clan": "Ukraine",
-      "value": 1008
     },
     {
       "name": "OUN / VoidClaw",
@@ -85,14 +85,14 @@
       "value": 860
     },
     {
+      "name": "NX | ERKOSHV",
+      "clan": "[AzOv]_UA._.",
+      "value": 807
+    },
+    {
       "name": "A3oB",
       "clan": "Символ Життя",
       "value": 781
-    },
-    {
-      "name": "NX | ERKOSHV",
-      "clan": "[AzOv]_UA._.",
-      "value": 779
     },
     {
       "name": "OUN┃Mr.Kostul 3",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 7221,
+      "donations": 8000,
       "warStreak": 11,
       "roles": {
         "coLeader": 10,
@@ -139,21 +139,21 @@
           "value": 614
         },
         {
-          "name": "OUN | Demchezz",
+          "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 463
+          "value": 601
         }
       ],
       "topTrophies": [
         {
+          "name": "『OUN』Biba⟡Pirat",
+          "clan": "Ukraine",
+          "value": 1115
+        },
+        {
           "name": "OUN l oleg",
           "clan": "Ukraine",
           "value": 1104
-        },
-        {
-          "name": "『OUN』Biba⟡Pirat",
-          "clan": "Ukraine",
-          "value": 1008
         },
         {
           "name": "OUN / VoidClaw",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 50,
-      "donations": 13563,
+      "donations": 13646,
       "warStreak": 2,
       "roles": {
         "coLeader": 13,
@@ -193,7 +193,7 @@
         {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 1112
+          "value": 1132
         },
         {
           "name": "Sempai_0",
@@ -203,7 +203,7 @@
         {
           "name": "TEXAS",
           "clan": "Символ Життя",
-          "value": 981
+          "value": 1029
         },
         {
           "name": "FANplay",
@@ -225,7 +225,7 @@
         {
           "name": "Sempai_0",
           "clan": "Символ Життя",
-          "value": 607
+          "value": 636
         },
         {
           "name": "TEXAS",
@@ -244,7 +244,7 @@
       "name": "SUPAR STAR KING",
       "members": 45,
       "donations": 15002,
-      "warStreak": 7,
+      "warStreak": 8,
       "roles": {
         "coLeader": 5,
         "admin": 33,
@@ -287,7 +287,7 @@
         {
           "name": "OUN | PRIMARIS",
           "clan": "SUPAR STAR KING",
-          "value": 660
+          "value": 700
         },
         {
           "name": "Слава",
@@ -310,7 +310,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 42,
-      "donations": 18854,
+      "donations": 18864,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -349,7 +349,7 @@
         {
           "name": "NX | ERKOSHV",
           "clan": "[AzOv]_UA._.",
-          "value": 779
+          "value": 807
         },
         {
           "name": "mark",
