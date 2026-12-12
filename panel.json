@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-12T04:00:11Z",
-  "donations": 52755,
+  "updated": "2026-12-12T06:02:51Z",
+  "donations": 53226,
   "topDonors": [
     {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
-      "value": 4311
+      "value": 4344
     },
     {
       "name": "一ＣＬムＳＨ一",
@@ -20,7 +20,7 @@
     {
       "name": "OUN | PRIMARIS",
       "clan": "SUPAR STAR KING",
-      "value": 2214
+      "value": 2245
     },
     {
       "name": "mark",
@@ -38,6 +38,11 @@
       "value": 1621
     },
     {
+      "name": "Слава",
+      "clan": "SUPAR STAR KING",
+      "value": 1501
+    },
+    {
       "name": "_AntRD_",
       "clan": "[AzOv]_UA._.",
       "value": 1442
@@ -46,11 +51,6 @@
       "name": "Українець",
       "clan": "SUPAR STAR KING",
       "value": 1433
-    },
-    {
-      "name": "Слава",
-      "clan": "SUPAR STAR KING",
-      "value": 1402
     }
   ],
   "topTrophies": [
@@ -90,14 +90,14 @@
       "value": 781
     },
     {
+      "name": "NX | ERKOSHV",
+      "clan": "[AzOv]_UA._.",
+      "value": 779
+    },
+    {
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
       "value": 771
-    },
-    {
-      "name": "NX | ERKOSHV",
-      "clan": "[AzOv]_UA._.",
-      "value": 770
     },
     {
       "name": "vadum",
@@ -109,12 +109,12 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 36,
-      "donations": 6798,
+      "members": 37,
+      "donations": 6890,
       "warStreak": 11,
       "roles": {
         "coLeader": 9,
-        "member": 1,
+        "member": 2,
         "admin": 25,
         "leader": 1
       },
@@ -137,7 +137,7 @@
         {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
-          "value": 522
+          "value": 614
         },
         {
           "name": "OUN | Demchezz",
@@ -177,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 50,
-      "donations": 12619,
+      "donations": 12785,
       "warStreak": 2,
       "roles": {
         "coLeader": 13,
@@ -189,17 +189,17 @@
         {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 4311
+          "value": 4344
+        },
+        {
+          "name": "OUN┃Mr.Kostul 2",
+          "clan": "Символ Життя",
+          "value": 991
         },
         {
           "name": "Sempai_0",
           "clan": "Символ Життя",
           "value": 990
-        },
-        {
-          "name": "OUN┃Mr.Kostul 2",
-          "clan": "Символ Життя",
-          "value": 923
         },
         {
           "name": "TEXAS",
@@ -244,7 +244,7 @@
       "tag": "#2YJ09URLC",
       "name": "SUPAR STAR KING",
       "members": 45,
-      "donations": 14765,
+      "donations": 14895,
       "warStreak": 7,
       "roles": {
         "coLeader": 5,
@@ -261,7 +261,7 @@
         {
           "name": "OUN | PRIMARIS",
           "clan": "SUPAR STAR KING",
-          "value": 2214
+          "value": 2245
         },
         {
           "name": "Legenda-Veka",
@@ -269,14 +269,14 @@
           "value": 1621
         },
         {
+          "name": "Слава",
+          "clan": "SUPAR STAR KING",
+          "value": 1501
+        },
+        {
           "name": "Українець",
           "clan": "SUPAR STAR KING",
           "value": 1433
-        },
-        {
-          "name": "Слава",
-          "clan": "SUPAR STAR KING",
-          "value": 1402
         }
       ],
       "topTrophies": [
@@ -311,7 +311,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 42,
-      "donations": 18573,
+      "donations": 18656,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -343,14 +343,14 @@
         {
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
-          "value": 1164
+          "value": 1247
         }
       ],
       "topTrophies": [
         {
           "name": "NX | ERKOSHV",
           "clan": "[AzOv]_UA._.",
-          "value": 770
+          "value": 779
         },
         {
           "name": "mark",
