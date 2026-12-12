@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T02:16:55Z",
-  "donations": 52624,
+  "updated": "2026-12-12T04:00:11Z",
+  "donations": 52755,
   "topDonors": [
     {
       "name": "OUN┃Kostul 4.0",
@@ -43,14 +43,14 @@
       "value": 1442
     },
     {
+      "name": "Українець",
+      "clan": "SUPAR STAR KING",
+      "value": 1433
+    },
+    {
       "name": "Слава",
       "clan": "SUPAR STAR KING",
       "value": 1402
-    },
-    {
-      "name": "Українець",
-      "clan": "SUPAR STAR KING",
-      "value": 1356
     }
   ],
   "topTrophies": [
@@ -244,7 +244,7 @@
       "tag": "#2YJ09URLC",
       "name": "SUPAR STAR KING",
       "members": 45,
-      "donations": 14634,
+      "donations": 14765,
       "warStreak": 7,
       "roles": {
         "coLeader": 5,
@@ -269,14 +269,14 @@
           "value": 1621
         },
         {
+          "name": "Українець",
+          "clan": "SUPAR STAR KING",
+          "value": 1433
+        },
+        {
           "name": "Слава",
           "clan": "SUPAR STAR KING",
           "value": 1402
-        },
-        {
-          "name": "Українець",
-          "clan": "SUPAR STAR KING",
-          "value": 1356
         }
       ],
       "topTrophies": [
@@ -310,14 +310,14 @@
     {
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
-      "members": 43,
+      "members": 42,
       "donations": 18573,
       "warStreak": 12,
       "roles": {
         "leader": 1,
         "admin": 30,
         "coLeader": 5,
-        "member": 7
+        "member": 6
       },
       "topDonors": [
         {
