@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T15:38:30Z",
-  "donations": 56805,
+  "updated": "2026-12-12T17:04:29Z",
+  "donations": 56584,
   "topDonors": [
     {
       "name": "OUN┃Kostul 4.0",
@@ -38,14 +38,14 @@
       "value": 1621
     },
     {
+      "name": "_AntRD_",
+      "clan": "[AzOv]_UA._.",
+      "value": 1612
+    },
+    {
       "name": "Слава",
       "clan": "SUPAR STAR KING",
       "value": 1501
-    },
-    {
-      "name": "_AntRD_",
-      "clan": "[AzOv]_UA._.",
-      "value": 1490
     },
     {
       "name": "Українець",
@@ -110,11 +110,12 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 8321,
+      "donations": 7679,
       "warStreak": 11,
       "roles": {
-        "coLeader": 10,
+        "coLeader": 9,
         "admin": 28,
+        "member": 1,
         "leader": 1
       },
       "topDonors": [
@@ -134,14 +135,14 @@
           "value": 742
         },
         {
-          "name": "OUN | VLAD",
-          "clan": "Ukraine",
-          "value": 695
-        },
-        {
           "name": "OUN亗Лолокошко",
           "clan": "Ukraine",
           "value": 619
+        },
+        {
+          "name": "OUN | Demchezz",
+          "clan": "Ukraine",
+          "value": 463
         }
       ],
       "topTrophies": [
@@ -176,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 50,
-      "donations": 14004,
+      "donations": 14081,
       "warStreak": 2,
       "roles": {
         "coLeader": 13,
@@ -208,7 +209,7 @@
         {
           "name": "FANplay",
           "clan": "Символ Життя",
-          "value": 741
+          "value": 808
         }
       ],
       "topTrophies": [
@@ -292,7 +293,7 @@
         {
           "name": "Слава",
           "clan": "SUPAR STAR KING",
-          "value": 597
+          "value": 609
         },
         {
           "name": "Melin",
@@ -309,14 +310,14 @@
     {
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
-      "members": 42,
-      "donations": 19474,
+      "members": 43,
+      "donations": 19818,
       "warStreak": 12,
       "roles": {
+        "member": 7,
         "leader": 1,
         "admin": 30,
-        "coLeader": 5,
-        "member": 6
+        "coLeader": 5
       },
       "topDonors": [
         {
@@ -332,17 +333,17 @@
         {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
-          "value": 1490
+          "value": 1612
+        },
+        {
+          "name": "NoMercy",
+          "clan": "[AzOv]_UA._.",
+          "value": 1405
         },
         {
           "name": "NX | ERKOSHV",
           "clan": "[AzOv]_UA._.",
           "value": 1296
-        },
-        {
-          "name": "NoMercy",
-          "clan": "[AzOv]_UA._.",
-          "value": 1247
         }
       ],
       "topTrophies": [
