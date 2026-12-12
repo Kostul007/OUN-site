@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T22:15:24Z",
-  "donations": 58593,
+  "updated": "2026-12-12T23:29:20Z",
+  "donations": 58867,
   "topDonors": [
     {
       "name": "OUN┃Kostul 4.0",
@@ -50,7 +50,7 @@
     {
       "name": "Українець",
       "clan": "SUPAR STAR KING",
-      "value": 1433
+      "value": 1436
     }
   ],
   "topTrophies": [
@@ -90,14 +90,14 @@
       "value": 824
     },
     {
+      "name": "OUN┃Mr.Kostul 3",
+      "clan": "Символ Життя",
+      "value": 785
+    },
+    {
       "name": "A3oB",
       "clan": "Символ Життя",
       "value": 781
-    },
-    {
-      "name": "OUN┃Mr.Kostul 3",
-      "clan": "Символ Життя",
-      "value": 771
     },
     {
       "name": "OUN | PRIMARIS",
@@ -110,12 +110,12 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 8010,
+      "donations": 8281,
       "warStreak": 11,
       "roles": {
         "coLeader": 10,
-        "admin": 28,
-        "member": 1,
+        "admin": 27,
+        "member": 2,
         "leader": 1
       },
       "topDonors": [
@@ -140,9 +140,9 @@
           "value": 619
         },
         {
-          "name": "OUN | Demchezz",
+          "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 463
+          "value": 484
         }
       ],
       "topTrophies": [
@@ -214,14 +214,14 @@
       ],
       "topTrophies": [
         {
+          "name": "OUN┃Mr.Kostul 3",
+          "clan": "Символ Життя",
+          "value": 785
+        },
+        {
           "name": "A3oB",
           "clan": "Символ Життя",
           "value": 781
-        },
-        {
-          "name": "OUN┃Mr.Kostul 3",
-          "clan": "Символ Життя",
-          "value": 771
         },
         {
           "name": "Sempai_0",
@@ -244,7 +244,7 @@
       "tag": "#2YJ09URLC",
       "name": "SUPAR STAR KING",
       "members": 46,
-      "donations": 15189,
+      "donations": 15192,
       "warStreak": 8,
       "roles": {
         "coLeader": 5,
@@ -276,7 +276,7 @@
         {
           "name": "Українець",
           "clan": "SUPAR STAR KING",
-          "value": 1433
+          "value": 1436
         }
       ],
       "topTrophies": [
