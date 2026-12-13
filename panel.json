@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13T16:36:08Z",
-  "donations": 63161,
+  "updated": "2026-12-13T18:02:13Z",
+  "donations": 63947,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 4531
+      "value": 4981
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -48,9 +48,9 @@
       "value": 1554
     },
     {
-      "name": "Слава",
-      "clan": "SUPAR STAR KING",
-      "value": 1501
+      "name": "NoMercy",
+      "clan": "[AzOv]_UA._.",
+      "value": 1548
     }
   ],
   "topTrophies": [
@@ -62,7 +62,7 @@
     {
       "name": "OUN l oleg",
       "clan": "Ukraine",
-      "value": 1154
+      "value": 1176
     },
     {
       "name": "OUN┃Kostul",
@@ -110,12 +110,11 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 9548,
+      "donations": 9645,
       "warStreak": 11,
       "roles": {
         "coLeader": 10,
-        "admin": 27,
-        "member": 2,
+        "admin": 29,
         "leader": 1
       },
       "topDonors": [
@@ -137,7 +136,7 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 749
+          "value": 754
         },
         {
           "name": "OUN亗Лолокошко",
@@ -154,7 +153,7 @@
         {
           "name": "OUN l oleg",
           "clan": "Ukraine",
-          "value": 1154
+          "value": 1176
         },
         {
           "name": "OUN┃Kostul",
@@ -177,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 16469,
+      "donations": 16565,
       "warStreak": 2,
       "roles": {
         "coLeader": 13,
@@ -288,7 +287,7 @@
         {
           "name": "vadum",
           "clan": "SUPAR STAR KING",
-          "value": 761
+          "value": 771
         },
         {
           "name": "Слава",
@@ -311,7 +310,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 21472,
+      "donations": 22065,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -323,7 +322,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 4531
+          "value": 4981
         },
         {
           "name": "_AntRD_",
@@ -343,7 +342,7 @@
         {
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
-          "value": 1405
+          "value": 1548
         }
       ],
       "topTrophies": [
@@ -355,7 +354,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 570
+          "value": 600
         },
         {
           "name": "valera",
