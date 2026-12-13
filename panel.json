@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T00:42:01Z",
-  "donations": 59538,
+  "updated": "2026-12-13T02:45:14Z",
+  "donations": 59714,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 8370,
+      "donations": 8546,
       "warStreak": 11,
       "roles": {
         "coLeader": 10,
@@ -130,6 +130,11 @@
           "value": 1088
         },
         {
+          "name": "OUN | VLAD",
+          "clan": "Ukraine",
+          "value": 749
+        },
+        {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
           "value": 742
@@ -138,11 +143,6 @@
           "name": "OUN亗Лолокошко",
           "clan": "Ukraine",
           "value": 619
-        },
-        {
-          "name": "OUN | VLAD",
-          "clan": "Ukraine",
-          "value": 573
         }
       ],
       "topTrophies": [
