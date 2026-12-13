@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-12T23:29:20Z",
-  "donations": 58867,
+  "updated": "2026-12-13T00:42:01Z",
+  "donations": 59538,
   "topDonors": [
+    {
+      "name": "一ＣＬムＳＨ一",
+      "clan": "[AzOv]_UA._.",
+      "value": 4531
+    },
     {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
       "value": 4457
-    },
-    {
-      "name": "一ＣＬムＳＨ一",
-      "clan": "[AzOv]_UA._.",
-      "value": 4207
     },
     {
       "name": "vadum",
@@ -43,14 +43,14 @@
       "value": 1621
     },
     {
+      "name": "NX | ERKOSHV",
+      "clan": "[AzOv]_UA._.",
+      "value": 1554
+    },
+    {
       "name": "Слава",
       "clan": "SUPAR STAR KING",
       "value": 1501
-    },
-    {
-      "name": "Українець",
-      "clan": "SUPAR STAR KING",
-      "value": 1436
     }
   ],
   "topTrophies": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 8281,
+      "donations": 8370,
       "warStreak": 11,
       "roles": {
         "coLeader": 10,
@@ -142,7 +142,7 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 484
+          "value": 573
         }
       ],
       "topTrophies": [
@@ -311,7 +311,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 20186,
+      "donations": 20768,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -323,7 +323,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 4207
+          "value": 4531
         },
         {
           "name": "mark",
@@ -336,14 +336,14 @@
           "value": 1775
         },
         {
+          "name": "NX | ERKOSHV",
+          "clan": "[AzOv]_UA._.",
+          "value": 1554
+        },
+        {
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
           "value": 1405
-        },
-        {
-          "name": "NX | ERKOSHV",
-          "clan": "[AzOv]_UA._.",
-          "value": 1296
         }
       ],
       "topTrophies": [
