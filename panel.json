@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T10:56:31Z",
-  "donations": 61573,
+  "updated": "2026-12-13T12:05:31Z",
+  "donations": 61662,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -23,6 +23,11 @@
       "value": 2249
     },
     {
+      "name": "OUN┃Kostul",
+      "clan": "Ukraine",
+      "value": 1921
+    },
+    {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
       "value": 1859
@@ -31,11 +36,6 @@
       "name": "_AntRD_",
       "clan": "[AzOv]_UA._.",
       "value": 1855
-    },
-    {
-      "name": "OUN┃Kostul",
-      "clan": "Ukraine",
-      "value": 1836
     },
     {
       "name": "Legenda-Veka",
@@ -62,7 +62,7 @@
     {
       "name": "OUN l oleg",
       "clan": "Ukraine",
-      "value": 1120
+      "value": 1129
     },
     {
       "name": "OUN┃Kostul",
@@ -90,14 +90,14 @@
       "value": 824
     },
     {
+      "name": "OUN | PRIMARIS",
+      "clan": "SUPAR STAR KING",
+      "value": 797
+    },
+    {
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
       "value": 785
-    },
-    {
-      "name": "OUN | PRIMARIS",
-      "clan": "SUPAR STAR KING",
-      "value": 784
     },
     {
       "name": "A3oB",
@@ -109,20 +109,20 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 41,
-      "donations": 9123,
+      "members": 40,
+      "donations": 9210,
       "warStreak": 11,
       "roles": {
         "coLeader": 10,
         "admin": 27,
-        "member": 3,
+        "member": 2,
         "leader": 1
       },
       "topDonors": [
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 1836
+          "value": 1921
         },
         {
           "name": "FatPanda",
@@ -154,7 +154,7 @@
         {
           "name": "OUN l oleg",
           "clan": "Ukraine",
-          "value": 1120
+          "value": 1129
         },
         {
           "name": "OUN┃Kostul",
@@ -177,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 16032,
+      "donations": 16034,
       "warStreak": 2,
       "roles": {
         "coLeader": 13,
@@ -283,7 +283,7 @@
         {
           "name": "OUN | PRIMARIS",
           "clan": "SUPAR STAR KING",
-          "value": 784
+          "value": 797
         },
         {
           "name": "vadum",
