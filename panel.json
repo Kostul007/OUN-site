@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T18:02:13Z",
-  "donations": 63947,
+  "updated": "2026-12-13T19:48:50Z",
+  "donations": 64227,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -97,7 +97,7 @@
     {
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
-      "value": 805
+      "value": 814
     },
     {
       "name": "A3oB",
@@ -109,12 +109,12 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 40,
-      "donations": 9645,
+      "members": 41,
+      "donations": 9784,
       "warStreak": 11,
       "roles": {
         "coLeader": 10,
-        "admin": 29,
+        "admin": 30,
         "leader": 1
       },
       "topDonors": [
@@ -126,12 +126,12 @@
         {
           "name": "FatPanda",
           "clan": "Ukraine",
-          "value": 1088
+          "value": 1089
         },
         {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
-          "value": 835
+          "value": 909
         },
         {
           "name": "OUN | VLAD",
@@ -175,14 +175,13 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 48,
-      "donations": 16565,
+      "members": 49,
+      "donations": 16706,
       "warStreak": 2,
       "roles": {
         "coLeader": 13,
         "leader": 1,
-        "admin": 33,
-        "member": 1
+        "admin": 35
       },
       "topDonors": [
         {
@@ -215,7 +214,7 @@
         {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
-          "value": 805
+          "value": 814
         },
         {
           "name": "A3oB",
@@ -300,9 +299,9 @@
           "value": 541
         },
         {
-          "name": "Iris",
+          "name": "Арсен папа200",
           "clan": "SUPAR STAR KING",
-          "value": 530
+          "value": 540
         }
       ]
     },
