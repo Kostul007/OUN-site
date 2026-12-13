@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T09:20:12Z",
-  "donations": 61058,
+  "updated": "2026-12-13T10:56:31Z",
+  "donations": 61573,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -28,14 +28,14 @@
       "value": 1859
     },
     {
+      "name": "_AntRD_",
+      "clan": "[AzOv]_UA._.",
+      "value": 1855
+    },
+    {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
       "value": 1836
-    },
-    {
-      "name": "_AntRD_",
-      "clan": "[AzOv]_UA._.",
-      "value": 1799
     },
     {
       "name": "Legenda-Veka",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 41,
-      "donations": 9023,
+      "donations": 9123,
       "warStreak": 11,
       "roles": {
         "coLeader": 10,
@@ -177,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 15852,
+      "donations": 16032,
       "warStreak": 2,
       "roles": {
         "coLeader": 13,
@@ -244,7 +244,7 @@
       "tag": "#2YJ09URLC",
       "name": "SUPAR STAR KING",
       "members": 45,
-      "donations": 15237,
+      "donations": 15252,
       "warStreak": 8,
       "roles": {
         "coLeader": 5,
@@ -311,7 +311,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 20946,
+      "donations": 21166,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -333,7 +333,7 @@
         {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
-          "value": 1799
+          "value": 1855
         },
         {
           "name": "NX | ERKOSHV",
@@ -370,7 +370,7 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 460
+          "value": 470
         }
       ]
     }
