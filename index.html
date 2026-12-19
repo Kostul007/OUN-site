@@ -828,10 +828,29 @@ Promise.all(clans.map(async (clan, index) => {
 
 (async function loadPanel() {
   try {
-    const response = await fetch('panel.json', {cache: 'no-cache', credentials: 'omit', signal: AbortSignal.timeout(9000)});
-    if (!response.ok) return;
-    const data = await response.json();
-    if (!data || !Array.isArray(data.clans)) return;
+    let data;
+    let live = false;
+    for (const [url, current] of [
+      ['https://manager-oun.pp.ua/oun-site-data/panel.json', true],
+      ['panel.json', false]
+    ]) {
+      try {
+        const response = await fetch(url, {cache: 'no-cache', credentials: 'omit', signal: AbortSignal.timeout(current ? 4500 : 9000)});
+        if (!response.ok) continue;
+        const candidate = await response.json();
+        if (!candidate || !Array.isArray(candidate.clans) || candidate.clans.length !== clans.length ||
+            !clans.every(clan => candidate.clans.some(row => row?.tag === clan.tag)) ||
+            !Array.isArray(candidate.topDonors) || !Array.isArray(candidate.topTrophies)) continue;
+        const age = Date.now() - Date.parse(candidate.updated);
+        if (!Number.isFinite(age) || age < -300000 || (current && age > 75 * 60000)) continue;
+        data = candidate;
+        live = current;
+        break;
+      } catch {
+        // The last published copy is available even if the updater is offline.
+      }
+    }
+    if (!data) return;
     const fmt = new Intl.NumberFormat('uk-UA');
     const fill = (id, rows) => {
       const list = document.getElementById(id);
@@ -859,7 +878,7 @@ Promise.all(clans.map(async (clan, index) => {
     document.getElementById('panel-donations').textContent = fmt.format(Number(data.donations) || 0);
     const when = new Date(data.updated);
     if (!Number.isNaN(when.getTime())) {
-      document.getElementById('panel-updated').textContent = 'Оновлено ' + when.toLocaleString('uk-UA', {dateStyle: 'medium', timeStyle: 'short'});
+      document.getElementById('panel-updated').textContent = (live ? 'Оновлено ' : 'Резервний знімок від ') + when.toLocaleString('uk-UA', {dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Warsaw'});
     }
     document.getElementById('панель').hidden = false;
   } catch {

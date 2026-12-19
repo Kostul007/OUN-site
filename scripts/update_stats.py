@@ -1,92 +1,41 @@
-"""Збирає дані кланів OUN через офіційне API Supercell і пише stats.json та panel.json (міні-панель союзу)."""
-import json
-import os
-import sys
-import urllib.error
-import urllib.parse
-import urllib.request
+"""Download and validate the two public OUN snapshot files. No API credentials."""
 from datetime import datetime, timezone
+from pathlib import Path
+import json
+import urllib.request
 
-CLANS = ["#2LQ0J8PYQ", "#2QYPGQ8VU", "#2YJ09URLC", "#2CPQ8CYV2"]
-# Проксі RoyaleAPI дозволяє використовувати ключ з IP 45.79.218.79
-BASE = "https://cocproxy.royaleapi.dev/v1/clans/"
-token = os.environ.get("COC_API_TOKEN", "").strip()
-if not token:
-    sys.exit("Немає COC_API_TOKEN")
-
-def top(items, key, limit):
-    ranked = sorted((m for m in items if m[key] > 0), key=lambda m: -m[key])[:limit]
-    return [{"name": m["name"], "clan": m["clan"], "value": m[key]} for m in ranked]
+BASE = "https://manager-oun.pp.ua/oun-site-data/"
+CLANS = {"#2LQ0J8PYQ", "#2QYPGQ8VU", "#2YJ09URLC", "#2CPQ8CYV2"}
+FILES = ("stats.json", "panel.json")
 
 
-clans = {}
-panel_clans = []
-everyone = []
-for tag in CLANS:
-    req = urllib.request.Request(
-        BASE + urllib.parse.quote(tag, safe=""),
-        headers={"Authorization": "Bearer " + token, "Accept": "application/json"},
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            d = json.load(resp)
-    except urllib.error.HTTPError as error:
-        # Only report recognized API reason codes, never the token or raw body.
-        body_prefix = error.read(4096)
-        try:
-            payload = json.loads(body_prefix)
-            reason = payload.get("reason") if isinstance(payload, dict) else None
-        except (ValueError, UnicodeError):
-            reason = None
-        known = ("accessDenied", "accessDenied.invalidIp", "accessDenied.invalidToken",
-                 "notFound", "requestThrottled", "inMaintenance", "unknownException")
-        safe_reason = reason if isinstance(reason, str) and reason in known else "not_provided"
-        sys.exit(f"Clash API: clan {tag}, HTTP {error.code}, reason={safe_reason}")
-    badges = d.get("badgeUrls") or {}
-    clans[tag] = {
-        "name": d.get("name", tag),
-        "description": d.get("description", ""),
-        "members": int(d.get("members", 0)),
-        "level": d.get("clanLevel"),
-        "points": d.get("clanPoints"),
-        "warWins": d.get("warWins"),
-        "warLeague": (d.get("warLeague") or {}).get("name"),
-        "badge": badges.get("large") or badges.get("medium") or badges.get("small"),
-    }
-    # Міні-панель: лише публічні ігрові дані (без рівня ратуші)
-    people = [
-        {"name": " ".join(str(m.get("name", "")).split())[:40], "tag": m.get("tag", ""),
-         "clan": d.get("name", tag), "donations": int(m.get("donations") or 0),
-         "trophies": int(m.get("trophies") or 0), "role": m.get("role", "member")}
-        for m in d.get("memberList") or []
-    ]
-    everyone.extend(people)
-    roles = {}
-    for m in people:
-        roles[m["role"]] = roles.get(m["role"], 0) + 1
-    panel_clans.append({
-        "tag": tag, "name": d.get("name", tag), "members": int(d.get("members", 0)),
-        "donations": sum(m["donations"] for m in people),
-        "warStreak": d.get("warWinStreak"), "roles": roles,
-        "topDonors": top(people, "donations", 5), "topTrophies": top(people, "trophies", 5),
-    })
+def refresh():
+    raw, data = {}, {}
+    for name in FILES:
+        request = urllib.request.Request(BASE + name, headers={"Accept": "application/json"})
+        with urllib.request.urlopen(request, timeout=15) as response:
+            raw[name] = response.read(128 * 1024 + 1)
+        if len(raw[name]) > 128 * 1024:
+            raise ValueError(f"{name}: oversized snapshot")
+        data[name] = json.loads(raw[name])
+    stats, panel = (data[name] for name in FILES)
+    if stats["updated"] != panel["updated"]:
+        raise ValueError("Snapshots are from different updates")
+    age = (datetime.now(timezone.utc) - datetime.fromisoformat(stats["updated"])).total_seconds()
+    if not -300 <= age <= 75 * 60:
+        raise ValueError("The published OUN snapshot is not fresh")
+    if set(stats["clans"]) != CLANS or {row["tag"] for row in panel["clans"]} != CLANS or len(panel["clans"]) != len(CLANS):
+        raise ValueError("The published clans do not match the OUN roster")
+    if not 0 < stats["total"] == sum(c["members"] for c in panel["clans"]) <= 50 * len(CLANS):
+        raise ValueError("The published total does not match the rows")
+    if not all(isinstance(panel[key], list) for key in ("topDonors", "topTrophies")):
+        raise ValueError("The published rankings are missing")
+    for name in FILES:
+        temp = Path(f".{name}.new")
+        temp.write_bytes(raw[name])
+        temp.replace(name)
+    print(f"OUN snapshot verified: {stats['total']} players at {stats['updated']}")
 
-out = {
-    "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-    "total": sum(c["members"] for c in clans.values()),
-    "clans": clans,
-}
-with open("stats.json", "w", encoding="utf-8") as f:
-    json.dump(out, f, ensure_ascii=False, indent=2)
-print("Готово:", out["total"], "гравців")
 
-panel = {
-    "updated": out["updated"],
-    "donations": sum(c["donations"] for c in panel_clans),
-    "topDonors": top(everyone, "donations", 10),
-    "topTrophies": top(everyone, "trophies", 10),
-    "clans": panel_clans,
-}
-with open("panel.json", "w", encoding="utf-8") as f:
-    json.dump(panel, f, ensure_ascii=False, indent=2)
-print("Панель: донатів", panel["donations"])
+if __name__ == "__main__":
+    refresh()

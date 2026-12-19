@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-stats.yml'
+      - 'scripts/update_stats.py'
+
+concurrency:
+  group: oun-site-public-stats
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -12,10 +21,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Отримати дані кланів
-        env:
-          COC_API_TOKEN: ${{ secrets.COC_API_TOKEN }}
         run: python3 scripts/update_stats.py
       - name: Зберегти, якщо щось змінилось
         run: |
