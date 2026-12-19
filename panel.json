@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T19:12:10Z",
-  "donations": 111425,
+  "updated": "2026-12-19T20:12:05Z",
+  "donations": 111408,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -10,7 +10,7 @@
     {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
-      "value": 4922
+      "value": 4952
     },
     {
       "name": "OUN┃Kostul",
@@ -50,7 +50,7 @@
     {
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
-      "value": 2596
+      "value": 2634
     }
   ],
   "topTrophies": [
@@ -109,12 +109,12 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 39,
+      "members": 40,
       "donations": 26919,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
-        "member": 1,
+        "member": 2,
         "admin": 29,
         "leader": 1
       },
@@ -177,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 45,
-      "donations": 26662,
+      "donations": 26846,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -188,7 +188,7 @@
         {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 4922
+          "value": 4952
         },
         {
           "name": "OUN┃Mr.Kostul",
@@ -198,7 +198,7 @@
         {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
-          "value": 2596
+          "value": 2634
         },
         {
           "name": "TEXAS",
@@ -242,11 +242,11 @@
     {
       "tag": "#2YJ09URLC",
       "name": "SUPAR STAR KING",
-      "members": 48,
-      "donations": 22476,
+      "members": 47,
+      "donations": 22275,
       "warStreak": 10,
       "roles": {
-        "coLeader": 5,
+        "coLeader": 4,
         "admin": 33,
         "leader": 1,
         "member": 9
