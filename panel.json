@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T22:12:04Z",
-  "donations": 111585,
+  "updated": "2026-12-19T23:12:06Z",
+  "donations": 112334,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -15,7 +15,12 @@
     {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
-      "value": 4192
+      "value": 4208
+    },
+    {
+      "name": "OUN / VoidClaw",
+      "clan": "Ukraine",
+      "value": 4112
     },
     {
       "name": "vadum",
@@ -23,14 +28,14 @@
       "value": 3986
     },
     {
-      "name": "OUN / VoidClaw",
-      "clan": "Ukraine",
-      "value": 3813
-    },
-    {
       "name": "NoMercy",
       "clan": "[AzOv]_UA._.",
       "value": 3793
+    },
+    {
+      "name": "OUN | PRIMARIS",
+      "clan": "SUPAR STAR KING",
+      "value": 2825
     },
     {
       "name": "OUN┃Mr.Kostul",
@@ -41,11 +46,6 @@
       "name": "mark",
       "clan": "[AzOv]_UA._.",
       "value": 2714
-    },
-    {
-      "name": "OUN | PRIMARIS",
-      "clan": "SUPAR STAR KING",
-      "value": 2665
     },
     {
       "name": "OUN┃Mr.Kostul 3",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 26919,
+      "donations": 27363,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -122,12 +122,12 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 4192
+          "value": 4208
         },
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 3813
+          "value": 4112
         },
         {
           "name": "OUN | OneMoment",
@@ -220,7 +220,7 @@
         {
           "name": "OUN/K9",
           "clan": "Символ Життя",
-          "value": 581
+          "value": 600
         },
         {
           "name": "розрив 04ка",
@@ -243,7 +243,7 @@
       "tag": "#2YJ09URLC",
       "name": "SUPAR STAR KING",
       "members": 47,
-      "donations": 22321,
+      "donations": 22626,
       "warStreak": 10,
       "roles": {
         "coLeader": 4,
@@ -260,7 +260,7 @@
         {
           "name": "OUN | PRIMARIS",
           "clan": "SUPAR STAR KING",
-          "value": 2665
+          "value": 2825
         },
         {
           "name": "Слава",
