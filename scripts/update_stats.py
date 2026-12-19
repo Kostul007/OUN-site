@@ -2,6 +2,7 @@
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -26,8 +27,21 @@ for tag in CLANS:
         BASE + urllib.parse.quote(tag, safe=""),
         headers={"Authorization": "Bearer " + token, "Accept": "application/json"},
     )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        d = json.load(resp)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            d = json.load(resp)
+    except urllib.error.HTTPError as error:
+        # Only report recognized API reason codes, never the token or raw body.
+        body_prefix = error.read(4096)
+        try:
+            payload = json.loads(body_prefix)
+            reason = payload.get("reason") if isinstance(payload, dict) else None
+        except (ValueError, UnicodeError):
+            reason = None
+        known = ("accessDenied", "accessDenied.invalidIp", "accessDenied.invalidToken",
+                 "notFound", "requestThrottled", "inMaintenance", "unknownException")
+        safe_reason = reason if isinstance(reason, str) and reason in known else "not_provided"
+        sys.exit(f"Clash API: clan {tag}, HTTP {error.code}, reason={safe_reason}")
     badges = d.get("badgeUrls") or {}
     clans[tag] = {
         "name": d.get("name", tag),
