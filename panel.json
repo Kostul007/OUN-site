@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T11:42:10Z",
-  "donations": 92927,
+  "updated": "2026-12-20T12:42:02Z",
+  "donations": 93211,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -50,7 +50,7 @@
     {
       "name": "OUN | Nikita",
       "clan": "Ukraine",
-      "value": 2165
+      "value": 2269
     }
   ],
   "topTrophies": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 27820,
+      "donations": 27978,
       "warStreak": 11,
       "roles": {
         "coLeader": 9,
@@ -131,7 +131,7 @@
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 2165
+          "value": 2269
         },
         {
           "name": "OUN | OneMoment",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 46,
-      "donations": 27752,
+      "donations": 27878,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -203,7 +203,7 @@
         {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 1927
+          "value": 1989
         },
         {
           "name": "TEXAS",
@@ -223,6 +223,11 @@
           "value": 600
         },
         {
+          "name": "OUN┃Mr.Kostul 3",
+          "clan": "Символ Життя",
+          "value": 583
+        },
+        {
           "name": "розрив 04ка",
           "clan": "Символ Життя",
           "value": 550
@@ -231,11 +236,6 @@
           "name": "Dim@s",
           "clan": "Символ Життя",
           "value": 531
-        },
-        {
-          "name": "OUN/Sherlock",
-          "clan": "Символ Життя",
-          "value": 528
         }
       ]
     },
