@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T10:42:08Z",
-  "donations": 92750,
+  "updated": "2026-12-20T11:42:10Z",
+  "donations": 92927,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -95,14 +95,14 @@
       "value": 765
     },
     {
+      "name": "一ＣＬムＳＨ一",
+      "clan": "[AzOv]_UA._.",
+      "value": 732
+    },
+    {
       "name": "OUN | FOXY",
       "clan": "Ukraine",
       "value": 715
-    },
-    {
-      "name": "一ＣＬムＳＨ一",
-      "clan": "[AzOv]_UA._.",
-      "value": 714
     }
   ],
   "clans": [
@@ -110,12 +110,11 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 27694,
+      "donations": 27820,
       "warStreak": 11,
       "roles": {
-        "coLeader": 8,
-        "member": 2,
-        "admin": 29,
+        "coLeader": 9,
+        "admin": 30,
         "leader": 1
       },
       "topDonors": [
@@ -142,7 +141,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 1774
+          "value": 1900
         }
       ],
       "topTrophies": [
@@ -244,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 45,
-      "donations": 37304,
+      "donations": 37355,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -288,7 +287,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 714
+          "value": 732
         },
         {
           "name": "JustQyu",
