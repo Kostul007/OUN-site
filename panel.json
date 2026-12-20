@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:42:02Z",
+  "updated": "2026-12-20T23:12:04Z",
   "donations": 96708,
   "topDonors": [
     {
@@ -113,9 +113,8 @@
       "donations": 29971,
       "warStreak": 11,
       "roles": {
-        "member": 1,
         "coLeader": 8,
-        "admin": 30,
+        "admin": 31,
         "leader": 1
       },
       "topDonors": [
