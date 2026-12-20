@@ -104,3 +104,59 @@ main section.growth-section:not(.hero){padding-top:0}
 .gold-pass{display:grid;grid-template-columns:2.9rem minmax(0,1fr) auto;align-items:center;gap:.9rem;margin-top:1rem;padding:clamp(.85rem,2.2vw,1.35rem);border:1px solid #916f3f;border-radius:.95rem;background:linear-gradient(115deg,#2c261c,#172134)}
 .gold-pass>svg{color:#ffdc89}.gold-pass h3{color:#ffe1a0}.gold-pass p{margin-top:.3rem;color:#d2dbea;line-height:1.45}
 @media(max-width:690px){.growth-grid{grid-template-columns:1fr;gap:.7rem}.gold-pass{grid-template-columns:2.35rem minmax(0,1fr);gap:.65rem}.gold-pass .btn{grid-column:1/-1}.gold-pass svg{max-width:100%}}
+
+/* Illustrated first screen: static art plus inexpensive, independent motion layers. */
+.hero{background:#121e3a;border-bottom-color:#b5965b78}
+
+.hero .scene-motion,.hero .citadel-art,.hero .shade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .citadel-art{z-index:-1;background:url("assets/oun-citadel.webp") 76% 18% / cover no-repeat;transform:scale(1.015);animation:citadel-breathe 24s ease-in-out infinite alternate}
+.hero .scene-motion{z-index:-1;overflow:hidden}
+.hero .shade{background:linear-gradient(90deg,#090f22 0%,#090f22ed 17%,#0a1429c0 34%,#0d162d30 61%,transparent 77%),linear-gradient(0deg,#0b1425 0%,#0b14259c 13%,transparent 45%)}
+.sky-drift{animation:drift-cloud 20s ease-in-out infinite alternate}
+.valley-mist{animation:drift-mist 17s ease-in-out infinite alternate}
+.fireflies{animation:drift-lights 8s ease-in-out infinite alternate;filter:drop-shadow(0 0 5px #ffb955)}
+@keyframes citadel-breathe{to{transform:scale(1.045) translateX(-.6%)}}
+@keyframes drift-cloud{from{transform:translateX(-34px);opacity:.2}to{transform:translateX(78px);opacity:.75}}
+@keyframes drift-mist{from{transform:translate(-24px,4px);opacity:.24}to{transform:translate(48px,-6px);opacity:.7}}
+@keyframes drift-lights{from{transform:translateY(12px);opacity:.26}to{transform:translateY(-13px);opacity:.86}}
+.motion-check{position:absolute;width:1px;height:1px;opacity:0}
+.motion-toggle{position:absolute;z-index:2;display:inline-flex;align-items:center;gap:.45rem;right:max(1.15rem,calc((100% - 1200px) / 2));top:1.05rem;padding:.38rem .65rem;background:#0a1325d9;color:#fff4d9;border:1px solid #ffdc8785;border-radius:99px;font-size:.73rem;font-weight:720;cursor:pointer}
+.motion-check:focus-visible~.motion-toggle{outline:2px solid #ffe4a3;outline-offset:3px}
+.motion-check:checked~.motion-toggle{background:#ffdf91;color:#152139}
+.motion-check:checked~.citadel-art,.motion-check:checked~.scene *,.motion-check:checked~.scene-motion *{animation-play-state:paused!important}
+.hero .wrap{padding-top:clamp(4.65rem,7.6vw,7.3rem);padding-bottom:clamp(2rem,4vw,3rem)}
+.hero h1{font-size:clamp(2.6rem,6.35vw,5.75rem);letter-spacing:-.069em;text-shadow:0 3px 25px #070d1fcc}
+.hero h1 span{color:#ffdc81}
+.hero .eyebrow{letter-spacing:.18em}
+.hero .facts{width:max-content;max-width:100%;padding:.85rem 1rem;margin-top:1.8rem;border:1px solid #b1c9f350;border-radius:.9rem;background:#0c1729df;gap:.7rem 1.65rem}
+.hero .facts strong{color:#ffe7ab}
+.hero .facts span{font-size:.84rem}
+.hero .primary,.clan-section .join-link{background:linear-gradient(110deg,#fff1ad,#f7bd4c 78%);box-shadow:0 5px 22px #ffc96627;border:1px solid #f8d57f;color:#1c1920}
+.hero .primary:hover,.clan-section .join-link:hover{background:#fff1b6}
+.top{border-bottom-color:#b5965b66;background:#0a1323}
+body{background:radial-gradient(ellipse at 82% 900px,#22294a 0%,transparent 44%),radial-gradient(ellipse at 14% 1200px,#132c43 0%,transparent 45%),#0d1526}
+.section-head h2{color:#fff3db}
+.section-head .eyebrow{letter-spacing:.16em}
+.clan-section .card{isolation:isolate;border-top:3px solid var(--accent);border-bottom-color:#5e789c73;border-radius:1.15rem;background:linear-gradient(155deg,#1d3050,#111d32 48%,#101b2d);box-shadow:0 20px 46px #02061769}
+.clan-section .clan-art{max-height:13rem;opacity:.89;transition:opacity .28s}
+.clan-section .card:hover .clan-art,.clan-section .card:focus-within .clan-art{opacity:1}
+.clan-section .card:hover,.clan-section .card:focus-within{box-shadow:0 18px 48px #020617a9;border-color:var(--accent)}
+.clan-section .card-kicker{position:relative;z-index:1;width:fit-content;padding:.2rem .48rem;border-radius:.32rem;background:#0d192cdd}
+.clan-section .card .badge{filter:drop-shadow(0 4px 8px #020711b0)}
+.clan-section .clan-focus{width:fit-content;padding:.23rem .55rem;border:1px solid color-mix(in srgb,var(--accent),transparent 54%);border-radius:.48rem;background:#0b1528de}
+.compare-card,.about-card,.growth-card,.alliance-overview>div{background:linear-gradient(145deg,#172b46,#101b2f);box-shadow:0 12px 25px #060b174d}
+:focus-visible{outline:2px solid #ffe4a3;outline-offset:3px}
+@media(min-width:861px){.hero .intro{max-width:31rem}}
+@media(max-width:640px){
+ .hero .wrap{padding-top:clamp(9.25rem,43vw,13.4rem);padding-bottom:1.45rem}
+ .hero .citadel-art{background-size:auto 74%;background-position:100% top;animation:none}
+ .hero .shade{background:linear-gradient(0deg,#0b1425 0%,#0b1425 31%,#0d1729eb 49%,#101a37a3 65%,transparent 93%)}
+ .hero h1{font-size:clamp(2.45rem,9.5vw,3.8rem);letter-spacing:-.055em}
+ .hero .eyebrow{font-size:.72rem;letter-spacing:.13em}
+ .hero .facts{padding:.68rem;gap:.6rem 1rem}
+ .hero .facts strong{font-size:1.17rem}
+ .hero .facts span{font-size:.74rem}
+ .motion-toggle{top:.75rem;right:.7rem}
+ .clan-section .clan-art{max-height:8.45rem}
+}
+@media(prefers-reduced-motion:reduce){.motion-toggle,.motion-check{display:none}.scene-motion *,.citadel-art{animation:none!important}}

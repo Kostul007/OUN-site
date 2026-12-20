@@ -220,7 +220,7 @@ footer{position:relative;isolation:isolate;overflow:hidden}
 .panel-section{padding-block:clamp(3rem,7vw,5rem)}.panel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.5rem}.panel-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem}.panel-card h3{font-size:1.05rem;margin-bottom:.7rem;color:var(--gold)}.panel-card ol{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}.panel-card li{display:grid;grid-template-columns:1.6rem 1fr auto;gap:.5rem;align-items:baseline}.panel-card .rank{color:var(--muted);font-variant-numeric:tabular-nums}.panel-card .who small{display:block;color:var(--muted);font-size:.78rem}.panel-card .val{font-variant-numeric:tabular-nums;font-weight:750}.panel-big{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1rem}.panel-big div{min-width:8rem}.panel-big strong{display:block;font-size:clamp(1.8rem,4vw,2.6rem);color:var(--gold);line-height:1.1;font-variant-numeric:tabular-nums}.panel-clans{grid-column:1/-1}.panel-clans table{width:100%;border-collapse:collapse;font-size:.95rem}.panel-clans th,.panel-clans td{padding:.5rem .4rem;text-align:right;border-bottom:1px solid var(--line)}.panel-clans th:first-child,.panel-clans td:first-child{text-align:left}.panel-clans th{color:var(--muted);font-weight:600;font-size:.82rem}.panel-clans td{font-variant-numeric:tabular-nums}.panel-clans .tablewrap{overflow-x:auto}
 @media(max-width:720px){.panel-grid{grid-template-columns:1fr}}
 </style>
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=oun-citadel">
 </head>
 <body>
 <svg class="art-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -344,6 +344,7 @@ footer{position:relative;isolation:isolate;overflow:hidden}
 </header>
 <main id="main">
 <section class="hero" id="головна" aria-labelledby="hero-title">
+<input class="motion-check" id="pause-scenery" type="checkbox">
 <svg class="scene" viewBox="0 0 1600 760" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
@@ -423,7 +424,27 @@ footer{position:relative;isolation:isolate;overflow:hidden}
     <use href="#wheat-bank" transform="translate(692 780) scale(1.69)"/><use href="#wheat-bank" transform="translate(1004 764) scale(1.66)"/><use href="#wheat-bank" transform="translate(1322 754) scale(1.8)"/>
   </g>
 </svg>
+<div class="citadel-art" aria-hidden="true"></div>
+<svg class="scene-motion" viewBox="0 0 1600 700" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="cloud-amber"><stop stop-color="#ffe2a4" stop-opacity="0"/><stop offset=".55" stop-color="#ffc377" stop-opacity=".75"/><stop offset="1" stop-color="#ffc377" stop-opacity="0"/></linearGradient>
+    <linearGradient id="cloud-blue"><stop stop-color="#7ecbff" stop-opacity="0"/><stop offset=".48" stop-color="#9ad5ff" stop-opacity=".55"/><stop offset="1" stop-color="#a8d7ff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g class="sky-drift" fill="url(#cloud-amber)">
+    <path d="M653 102c117-24 185-12 251-9 96 5 139-22 237-26 99-2 173 15 303 5-99 25-197 16-293 21-111 5-145 21-230 20s-173-13-268-11Z"/>
+    <path opacity=".6" d="M908 162c121-25 211-26 347-20 142 6 246-40 345-24-136 2-219 36-336 34-129-3-238-6-356 10Z"/>
+  </g>
+  <g class="valley-mist" fill="url(#cloud-blue)">
+    <path d="M390 436c149-37 270-19 427-24 176-5 250-72 431-58 154 12 249-24 396-38-116 32-240 63-405 52-194-13-265 61-422 53-154-7-299-7-427 15Z"/>
+    <path d="M672 513c151-32 216-26 340-26 159 0 273-74 465-58-176 10-248 63-450 69-136 4-216-1-355 15Z"/>
+  </g>
+  <g class="fireflies" fill="#ffe4a8">
+    <circle cx="1535" cy="514" r="2"/><circle cx="1330" cy="564" r="2.8"/><circle cx="1163" cy="517" r="2"/><circle cx="1133" cy="611" r="1.7"/><circle cx="1496" cy="600" r="1.4"/><circle cx="1009" cy="579" r="2"/><circle cx="1408" cy="467" r="1.8"/>
+    <path d="M1464 529l1 5 5 1-5 1-1 5-1-5-5-1 5-1Z"/>
+  </g>
+</svg>
 <div class="shade"></div>
+<label class="motion-toggle" for="pause-scenery"><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path d="M7 4v12m6-12v12" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg> <span>Пауза анімації</span></label>
 <div class="wrap">
   <p class="eyebrow">Союз OUN · Clash of Clans</p>
   <h1 id="hero-title">Українські клани.<span>Знайди свій.</span></h1>
