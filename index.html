@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="OUN — союз чотирьох українських кланів Clash of Clans. Обери свій клан і приєднуйся.">
+<meta name="description" content="OUN — союз українських кланів Clash of Clans. Обери свій клан і приєднуйся.">
 <title>OUN — Український союз кланів</title>
 <style>
 :root{color-scheme:dark;--bg:#0d1420;--panel:#151f2e;--line:#2c394b;--text:#f4f4f6;--muted:#b7c4d6;--gold:#ffda76;--blue:#8ebeff}
@@ -220,6 +220,7 @@ footer{position:relative;isolation:isolate;overflow:hidden}
 .panel-section{padding-block:clamp(3rem,7vw,5rem)}.panel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.5rem}.panel-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem}.panel-card h3{font-size:1.05rem;margin-bottom:.7rem;color:var(--gold)}.panel-card ol{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}.panel-card li{display:grid;grid-template-columns:1.6rem 1fr auto;gap:.5rem;align-items:baseline}.panel-card .rank{color:var(--muted);font-variant-numeric:tabular-nums}.panel-card .who small{display:block;color:var(--muted);font-size:.78rem}.panel-card .val{font-variant-numeric:tabular-nums;font-weight:750}.panel-big{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1rem}.panel-big div{min-width:8rem}.panel-big strong{display:block;font-size:clamp(1.8rem,4vw,2.6rem);color:var(--gold);line-height:1.1;font-variant-numeric:tabular-nums}.panel-clans{grid-column:1/-1}.panel-clans table{width:100%;border-collapse:collapse;font-size:.95rem}.panel-clans th,.panel-clans td{padding:.5rem .4rem;text-align:right;border-bottom:1px solid var(--line)}.panel-clans th:first-child,.panel-clans td:first-child{text-align:left}.panel-clans th{color:var(--muted);font-weight:600;font-size:.82rem}.panel-clans td{font-variant-numeric:tabular-nums}.panel-clans .tablewrap{overflow-x:auto}
 @media(max-width:720px){.panel-grid{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <svg class="art-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -282,18 +283,6 @@ footer{position:relative;isolation:isolate;overflow:hidden}
       <g fill="#ddf0a8"><circle cx="353" cy="166" r="1.6"/><circle cx="380" cy="184" r="1"/><circle cx="510" cy="149" r="1.4"/><circle cx="532" cy="166" r="1.8"/></g>
       <rect width="640" height="240" fill="url(#art-dark)"/>
     </symbol>
-    <symbol id="art-star-king" viewBox="0 0 640 240">
-      <use href="#art-base"/>
-      <path d="M435 36l4 15 15 4-15 4-4 15-4-15-15-4 15-4Z" fill="var(--art-light)"/>
-      <path d="M328 55h77m60 0h62M435 15v9m0 62v14" fill="none" stroke="var(--art-light)" opacity=".48"/>
-      <path d="M0 179 100 104l54 40 77-89 131 111 86-47 60 15 50-42 82 66v82H0Z" fill="var(--art-ridge)"/>
-      <path d="m231 55 38 32-27-7-13 12-17-15-35 42Z" fill="#e3b48e" opacity=".68"/>
-      <path d="M0 220q166-61 315-34t325-39v93H0Z" fill="var(--art-night)"/>
-      <path d="M397 181v-42h12v-7h10v7h12v-7h11v7h13v-7h10v7h13v40Z" fill="#372738"/>
-      <g color="#3f2a40"><use href="#art-watch" transform="translate(390 102) scale(1.05)"/><use href="#art-watch" transform="translate(462 115) scale(.87)"/></g>
-      <path d="M334 240q54-28 108-52-59 45-52 52Z" fill="url(#art-river)"/>
-      <rect width="640" height="240" fill="url(#art-dark)"/>
-    </symbol>
     <symbol id="art-azov" viewBox="0 0 640 240">
       <use href="#art-base"/>
       <circle cx="513" cy="92" r="30" fill="var(--art-light)"/>
@@ -350,7 +339,7 @@ footer{position:relative;isolation:isolate;overflow:hidden}
 <header class="top" id="top">
   <div class="wrap">
     <a class="brand" href="#головна" aria-label="OUN — головна"><span class="flag" aria-hidden="true"></span>OUN</a>
-    <nav aria-label="Основна навігація"><a href="#клани">Клани</a><a href="#разом">Разом</a><a href="#панель">Панель</a><a href="#союз">Союз</a><a href="#вступ">Вступ</a></nav>
+    <nav aria-label="Основна навігація"><a href="#клани">Клани</a><a href="#порівняння">Порівняння</a><a href="#разом">Статистика</a><a href="#вступ">Вступ</a></nav>
   </div>
 </header>
 <main id="main">
@@ -437,45 +426,33 @@ footer{position:relative;isolation:isolate;overflow:hidden}
 <div class="shade"></div>
 <div class="wrap">
   <p class="eyebrow">Союз OUN · Clash of Clans</p>
-  <h1 id="hero-title">Чотири клани.<span>Одна українська сила.</span></h1>
+  <h1 id="hero-title">Наші клани.<span>Одна українська сила.</span></h1>
   <p class="intro">Українська спільнота гравців Clash of Clans. Воюємо, допомагаємо одне одному й разом розвиваємо свої клани.</p>
   <div class="actions"><a class="btn primary" href="#клани">Обрати клан</a><a class="btn" href="#вступ">Як вступити</a></div>
-  <div class="facts"><div><strong>4</strong><span>клани-союзники</span></div><div id="hero-total" hidden><strong></strong><span id="hero-total-label">гравців у союзі</span></div><div><strong>КВ · ЛВК</strong><span>війни та ліги</span></div></div>
+  <div class="facts"><div><strong id="clan-total">—</strong><span>клани-союзники</span></div><div id="hero-total" hidden><strong></strong><span id="hero-total-label">гравців у союзі</span></div><div><strong>КВ · ЛВК</strong><span>війни та ліги</span></div></div>
 </div>
 </section>
 <section id="клани" class="wrap clan-section" aria-labelledby="clans-title">
-  <div class="section-head"><h2 id="clans-title">Клани-союзники</h2></div>
-  <div class="grid" id="cards"></div>
+  <div class="section-head"><p class="eyebrow">01 / Клани союзу</p><h2 id="clans-title">Обери свій клан</h2><p>Поглянь на лігу, вільні місця й стиль гри, а тоді відкрий клан прямо в Clash of Clans.</p></div>
+  <div class="grid" id="cards"></div><p id="cards-status" class="data-note" role="status">Завантажуємо картки кланів…</p>
   <noscript><p>Увімкни JavaScript, щоб переглянути профілі кланів.</p></noscript>
+</section>
+<section id="порівняння" class="wrap compare-section" aria-labelledby="compare-title">
+  <div class="section-head"><p class="eyebrow">02 / Порівняння</p><h2 id="compare-title">Що важливо перед вступом</h2><p>Ратуша, участь у війнах і Telegram. Якщо клан не опублікував вимогу, її краще уточнити.</p></div>
+  <div class="compare-grid" id="compare-grid"></div>
 </section>
 <section id="разом" class="band alliance-section" aria-labelledby="total-title">
   <div class="wrap">
-    <div class="section-head illustrated-head"><h2 id="total-title">Разом</h2>
-      <svg class="section-art art-alliance" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#art-alliance" width="640" height="240"/></svg>
+    <div class="section-head illustrated-head"><p class="eyebrow">03 / Дані союзу</p><h2 id="total-title">Статистика OUN</h2><svg class="section-art art-alliance" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#art-alliance" width="640" height="240"/></svg></div>
+    <div class="alliance-overview">
+      <div><p class="stat-mark">Склад союзу</p><p class="total"><strong id="total-number">—</strong><span class="muted" id="total-capacity">гравців</span></p><div id="segments" class="segments" aria-hidden="true" hidden></div><ul id="legend" class="legend" aria-label="Гравці за кланами"></ul><p id="players-note" class="data-note" role="status">Завантажуємо дані…</p></div>
+      <div><p class="stat-mark">Допомога гравців</p><div class="panel-big"><div><strong id="panel-donations">—</strong><span class="muted">донатів у союзі за сезон</span></div></div><p id="panel-updated" class="data-note" role="status">Завантажуємо рейтинг…</p></div>
     </div>
-    <p id="total-status" class="muted" role="status">Завантажуємо дані про гравців…</p>
-    <div id="aggregate" hidden>
-      <p class="total"><strong id="total-number"></strong><span class="muted">гравців з 200 місць</span></p>
-      <div class="alliance-breakdown">
-        <div class="segments" id="segments" aria-hidden="true"></div>
-        <ul class="legend" id="legend" aria-label="Гравці за кланами"></ul>
-      </div>
+    <div id="панель" class="panel-grid">
+      <div class="panel-card"><h3>Топ донаторів</h3><ol id="panel-donors"></ol></div>
+      <div class="panel-card"><h3>Топ за трофеями</h3><ol id="panel-trophies"></ol></div>
     </div>
-    <p id="aggregate-snapshot" class="muted" hidden></p>
-    <p id="updated" class="muted" hidden>Остання перевірка даних <time></time></p>
   </div>
-</section>
-<section id="панель" class="wrap panel-section" aria-labelledby="panel-title" hidden>
-  <div class="section-head"><h2 id="panel-title">Панель союзу</h2></div>
-  <div class="panel-big">
-    <div><strong id="panel-donations">—</strong><span class="muted">донатів у союзі за сезон</span></div>
-  </div>
-  <div class="panel-grid">
-    <div class="panel-card"><h3>Топ донатори союзу</h3><ol id="panel-donors"></ol></div>
-    <div class="panel-card"><h3>Топ за трофеями</h3><ol id="panel-trophies"></ol></div>
-    <div class="panel-card panel-clans"><h3>Клани</h3><div class="tablewrap"><table><thead><tr><th>Клан</th><th>Гравців</th><th>Донати</th><th>Серія перемог</th></tr></thead><tbody id="panel-clans"></tbody></table></div></div>
-  </div>
-  <p id="panel-updated" class="muted" style="margin-top:1rem"></p>
 </section>
 <section id="союз" class="wrap values-section" aria-labelledby="why-title">
   <div class="section-head illustrated-head"><h2 id="why-title">Чому союз</h2>
@@ -513,7 +490,7 @@ footer{position:relative;isolation:isolate;overflow:hidden}
   <div class="wrap">
     <div class="footer-main">
       <a class="brand" href="#головна" aria-label="OUN — на початок сторінки"><span class="flag" aria-hidden="true"></span>OUN</a>
-      <nav aria-label="Навігація у футері"><a href="#клани">Клани</a><a href="#разом">Разом</a><a href="#союз">Союз</a><a href="#вступ">Вступ</a></nav>
+      <nav aria-label="Навігація у футері"><a href="#клани">Клани</a><a href="#разом">Статистика</a><a href="#союз">Союз</a><a href="#вступ">Вступ</a></nav>
     </div>
     <div class="footer-meta">
       <p>Неофіційний сайт спільноти, не пов'язаний із Supercell</p>
@@ -522,7 +499,7 @@ footer{position:relative;isolation:isolate;overflow:hidden}
   </div>
 </footer>
 <template id="clan-card">
-  <article class="card">
+  <article class="card"><p class="card-kicker"></p>
     <svg class="clan-art" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#art-ukraine" width="640" height="240"/></svg>
     <div class="card-head">
       <div class="badge" aria-hidden="true">
@@ -531,9 +508,9 @@ footer{position:relative;isolation:isolate;overflow:hidden}
       </div>
       <div class="identity"><h3></h3><div class="tagline"><code></code><button class="copy" type="button">Копіювати</button><span class="copy-status muted" role="status"></span></div></div>
     </div>
-    <p class="desc">Завантажуємо опис клану…</p>
+    <p class="desc"></p>
     <details class="story"><summary>Про клан</summary><div class="story-body"></div></details>
-    <dl class="stats" hidden></dl>
+    <dl class="stats"></dl>
     <p class="snapshot-note muted" hidden></p>
     <div class="occupancy" hidden><span class="count"></span><div class="bar" aria-hidden="true"><span></span></div></div>
     <a class="btn game-link" target="_blank" rel="noopener noreferrer">Відкрити клан у грі</a>
@@ -560,20 +537,6 @@ footer{position:relative;isolation:isolate;overflow:hidden}
   <p>Якщо ти шукаєш не просто клан, а свою команду, шукай нас у грі за назвою <strong>«Символ Життя»</strong>.</p>
   <p>Ми вже залишили для тебе місце 🌿</p>
 </template>
-<template id="story-2YJ09URLC">
-  <h4>👑 SUPAR STAR KING 👑</h4>
-  <p>Ми не просто черговий клан у Clash of Clans. Ми команда, яка лише починає свій шлях до вершин, але вже має чітке бачення того, куди рухається. Наша головна мета — побудувати сильну, згуртовану спільноту гравців, для яких розвиток, командна гра та прагнення до перемоги є невід'ємною частиною гри.</p>
-  <p>⚔️ Наші цілі:</p><ul><li>Постійний розвиток клану та кожного його учасника.</li><li>Участь у турнірах, лігах та різноманітних змаганнях.</li><li>Вихід на справді високий рівень гри.</li><li>Формування сильної команди, здатної конкурувати з найкращими.</li><li>Створення дружньої атмосфери, де кожен матиме своє місце.</li></ul>
-  <p>🏠 У нас є місце для кожного!</p>
-  <p>Ми відкриті як для досвідчених гравців, так і для новачків, навіть зовсім маленьких ТХ. Не маєш досвіду? Не проблема! Ми готові навчати, допомагати з розстановками, арміями, атаками та стратегіями. Проведемо тебе за руку від перших кроків до максимальної ТХ, допоможемо розібратися в тонкощах гри та поступово перетворимо на повноцінного бійця нашої команди.</p>
-  <p>Але наша мета не просто прокачати тобі акаунт. Ми хочемо, щоб із часом ти сам став досвідченим гравцем, на якого можна покластися, справжньою опорою та одним зі стовпів клану.</p>
-  <p>🎁 І трохи більше, ніж просто Clash!</p>
-  <p>Щоб шлях до вершин не перетворювався на нескінченне очікування покращень і фарм ресурсів, ми організовуємо:</p><ul><li>Розіграші та приємні нагороди.</li><li>Внутрішні турніри та змагання.</li><li>Різноманітні інтерактиви.</li><li>Спільні активності та цікаві заходи.</li><li>Можливості проявити себе та отримати визнання всередині спільноти.</li></ul>
-  <p>🔥 SUPAR STAR KING — це клан, який тільки пише свою історію.</p>
-  <p>Можливо, сьогодні нас ще не знають на всю гру, але завтра саме ми можемо стати тими, з ким рахуватимуться інші.</p>
-  <p>Тут ти можеш почати з нуля, знайти команду, отримати досвід і разом із нами пройти шлях до вершини.</p>
-  <p>Не шукай готову легенду. Стань частиною тієї, яка тільки народжується! 👑</p>
-</template>
 <template id="story-2CPQ8CYV2">
   <h4>🔥 [AzOv]_UA — НАША КОМАНДА, НАША ІСТОРІЯ, НАШ ШЛЯХ ДО ПЕРЕМОГИ! 👑</h4>
   <p>⚔️ Попереду на нас чекає шлях, сповнений битв, випробувань, сильних суперників і нових можливостей. Ми не обіцяємо, що буде легко, але точно знаємо, заради чого рухаємося вперед!</p>
@@ -590,301 +553,6 @@ footer{position:relative;isolation:isolate;overflow:hidden}
   <p>Принось свою енергію, проявляй себе, розвивайся разом із нами та допомагай створювати те, чим ми всі зможемо пишатися!</p>
   <p>🔥 Одна команда — одна мета!<br>🛡️ Сильний дух — міцний союз!<br>👑 Велика історія починається з нас!</p>
 </template>
-<script>
-'use strict';
-
-const CLAN_API = 'https://api.clashk.ing/v2/clan';
-const CLAN_CAPACITY = 50;
-// Датована копія публічної відповіді https://cocdata.org/api/clan/2CPQ8CYV2.
-const clanSnapshots = {
-  "#2CPQ8CYV2": {
-    "checkedAt": "2026-12-02T21:39:06.681Z",
-    "profile": {
-      "tag": "#2CPQ8CYV2",
-      "description": "🔥 [AzOv]_UA. 🔥\n🇺🇦 УКРАЇНСЬКИЙ КЛАН 🇺🇦\n⚔️ ВІЙНИ • ЛІГА • ІГРИ • СТОЛИЦЯ",
-      "badgeUrls": {
-        "large": "https://api-assets.clashofclans.com/badges/512/p-8tmlnm2CYu3BQ4winaEf1GCgBPD737R2ezMyrj4TE.png"
-      },
-      "clanLevel": 14,
-      "warWins": 30,
-      "clanPoints": 92600,
-      "warLeague": {
-        "id": 48000012,
-        "name": "Crystal League I"
-      },
-      "members": 42
-    }
-  }
-};
-const clans = [
-  {name: 'UKRAINE', tag: '#2LQ0J8PYQ', art: 'ukraine', color: '#83baff'},
-  {name: 'Символ Життя', tag: '#2QYPGQ8VU', art: 'life', color: '#83dfbb'},
-  {name: 'SUPAR STAR KING', tag: '#2YJ09URLC', art: 'star-king', color: '#ffcb75'},
-  {name: '[AzOv]_UA', tag: '#2CPQ8CYV2', art: 'azov', color: '#d9acff'}
-];
-
-const format = new Intl.NumberFormat('uk-UA');
-const $ = (selector, root = document) => root.querySelector(selector);
-const element = (tag, text) => {
-  const node = document.createElement(tag);
-  node.textContent = text;
-  return node;
-};
-
-function httpsUrl(value) {
-  try {
-    const url = new URL(value);
-    return url.protocol === 'https:' ? url.href : null;
-  } catch {
-    return null;
-  }
-}
-
-function createCard(clan) {
-  const card = $('#clan-card').content.firstElementChild.cloneNode(true);
-  card.style.setProperty('--accent', clan.color);
-  const art = $('.clan-art', card);
-  art.classList.add('art-' + clan.art);
-  $('use', art).setAttribute('href', '#art-' + clan.art);
-  $('h3', card).textContent = clan.name;
-  $('svg text', card).textContent = clan.name.match(/\p{L}/u)?.[0] ?? '?';
-  const story = $('#story-' + clan.tag.slice(1));
-  $('.story-body', card).append(story.content.cloneNode(true));
-  const tag = $('code', card);
-  tag.textContent = clan.tag;
-  $('.game-link', card).href = 'https://link.clashofclans.com/uk?action=OpenClanProfile&tag=' + encodeURIComponent(clan.tag);
-  const copy = $('.copy', card);
-  const status = $('.copy-status', card);
-  copy.setAttribute('aria-label', 'Копіювати тег ' + clan.name);
-  let resetStatus;
-  copy.addEventListener('click', async () => {
-    clearTimeout(resetStatus);
-    try {
-      await navigator.clipboard.writeText(clan.tag);
-      status.textContent = 'Скопійовано';
-      resetStatus = setTimeout(() => { status.textContent = ''; }, 2500);
-    } catch {
-      const selection = window.getSelection();
-      if (selection) {
-        const range = document.createRange();
-        range.selectNodeContents(tag);
-        selection.removeAllRanges();
-        selection.addRange(range);
-      }
-      status.textContent = 'Скопіюй тег вручну';
-    }
-  });
-  $('#cards').append(card);
-  return card;
-}
-
-async function fetchClan(clan) {
-  try {
-    const response = await fetch(CLAN_API + '/' + encodeURIComponent(clan.tag) + '/cached', {
-      signal: AbortSignal.timeout(9000),
-      credentials: 'omit'
-    });
-    if (!response.ok) return null;
-    const data = await response.json();
-    return data?.tag === clan.tag ? data : null;
-  } catch {
-    return null;
-  }
-}
-
-function publicDescription(value) {
-  if (typeof value !== 'string') return '';
-  // Зберігаємо ігровий опис, за винятком фрагментів про рівень ратуші.
-  return value
-    .split(/(?=\p{Extended_Pictographic})|(?<=[.!?;\n])|(?<=\s)\|/u)
-    .filter(part => !/(?:^|[^\p{L}])(?:[тt][хx]|th|тгх)\s*\d*|ратуш|town\s*hall|\bth\s*\d+/iu.test(part))
-    .join('')
-    .trim();
-}
-
-function showWarLeague(stats, name) {
-  if (typeof name !== 'string' || !name.trim()) return;
-  const item = element('div', '');
-  const value = element('dd', name);
-  item.append(element('dt', 'Ліга війн'), value);
-  stats.append(item);
-
-  const match = /^(Bronze|Silver|Gold|Crystal|Master|Champion|Titan) League (I{1,3})$/.exec(name);
-  const icon = match ? match[1].toLowerCase() + '_league_' + match[2].length
-    : name === 'Legend League' ? 'legend_league'
-    : /^(Unranked|Unranked League)$/i.test(name) ? 'unranked' : null;
-  if (!icon) return;
-  const image = document.createElement('img');
-  image.className = 'league-icon';
-  image.alt = name;
-  image.title = name;
-  image.addEventListener('load', () => value.replaceChildren(image), {once: true});
-  image.src = 'https://assets.clashk.ing/leagues/cwl/' + icon + '.png';
-}
-
-function showClan(card, data) {
-  const description = publicDescription(data?.description);
-  $('.desc', card).textContent = description || 'Опис клану наразі недоступний.';
-  if (!data) return null;
-
-  const badgeUrl = httpsUrl(data.badgeUrls?.large);
-  if (badgeUrl) {
-    const image = $('.badge img', card);
-    image.addEventListener('load', () => {
-      $('.badge svg', card).hidden = true;
-      $('.badge svg', card).setAttribute('hidden', '');
-      image.hidden = false;
-    }, {once: true});
-    image.src = badgeUrl;
-  }
-
-  const stats = $('.stats', card);
-  const values = [
-    ['Рівень клану', data.clanLevel],
-    ['Перемоги у війнах', data.warWins],
-    ['Очки клану', data.clanPoints]
-  ];
-  for (const [label, value] of values) {
-    if (!Number.isFinite(value) && !(typeof value === 'string' && value.trim())) continue;
-    const item = element('div', '');
-    item.append(element('dt', label), element('dd', Number.isFinite(value) ? format.format(value) : value));
-    stats.append(item);
-  }
-  showWarLeague(stats, data.warLeague?.name);
-  stats.hidden = stats.childElementCount === 0;
-  const count = data.memberCount ?? data.members;
-  if (!Number.isInteger(count) || count < 0 || count > CLAN_CAPACITY) return null;
-  $('.count', card).textContent = count + ' / ' + CLAN_CAPACITY + ' гравців';
-  $('.bar span', card).style.width = (100 * count / CLAN_CAPACITY) + '%';
-  $('.occupancy', card).hidden = false;
-  return count;
-}
-
-function formatDate(date) {
-  return new Intl.DateTimeFormat('uk-UA', {dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Warsaw'}).format(date);
-}
-
-function showSnapshotNote(card, clan, snapshot) {
-  const note = $('.snapshot-note', card);
-  const source = element('a', 'CoC Data');
-  source.href = 'https://cocdata.org/api/clan/' + encodeURIComponent(clan.tag.slice(1));
-  source.target = '_blank';
-  source.rel = 'noopener noreferrer';
-  note.append('Знімок ', source, ' · ' + formatDate(new Date(snapshot.checkedAt)) + ' за варшавським часом');
-  note.hidden = false;
-}
-
-function showAggregate(counts, checkedAt, usedSnapshots) {
-  const status = $('#total-status');
-  if (counts.some(count => count !== null)) {
-    const time = $('#updated time');
-    time.dateTime = checkedAt.toISOString();
-    time.textContent = formatDate(checkedAt) + ' за варшавським часом';
-    $('#updated').hidden = false;
-  }
-  if (counts.includes(null)) {
-    status.textContent = 'Загальна кількість гравців з’явиться, коли будуть доступні дані всіх чотирьох кланів.';
-    return;
-  }
-  const total = format.format(counts.reduce((sum, count) => sum + count, 0));
-  $('#total-number').textContent = total;
-  $('#hero-total strong').textContent = total;
-  clans.forEach((clan, index) => {
-    const count = counts[index];
-    const segment = element('span', '');
-    segment.style.width = (100 * count / (CLAN_CAPACITY * clans.length)) + '%';
-    segment.style.backgroundColor = clan.color;
-    $('#segments').append(segment);
-
-    const item = element('li', '');
-    const swatch = element('span', '');
-    swatch.className = 'swatch';
-    swatch.style.setProperty('--swatch', clan.color);
-    swatch.setAttribute('aria-hidden', 'true');
-    item.append(swatch, document.createTextNode(clan.name), element('strong', format.format(count)));
-    $('#legend').append(item);
-  });
-  if (usedSnapshots.length) {
-    const note = $('#aggregate-snapshot');
-    note.textContent = 'У сумі враховано збережений знімок: ' + usedSnapshots.map(clan => clan.name).join(', ') + '.';
-    note.hidden = false;
-    $('#hero-total-label').textContent = 'гравців у союзі · за останніми доступними даними';
-  }
-  $('#hero-total').hidden = false;
-  $('#aggregate').hidden = false;
-  status.hidden = true;
-}
-
-const cards = clans.map(createCard);
-Promise.all(clans.map(async (clan, index) => {
-  const current = await fetchClan(clan);
-  const snapshot = current ? null : clanSnapshots[clan.tag];
-  if (snapshot) showSnapshotNote(cards[index], clan, snapshot);
-  return {count: showClan(cards[index], current ?? snapshot?.profile), snapshot: Boolean(snapshot)};
-})).then(results => {
-  const usedSnapshots = clans.filter((_, index) => results[index].snapshot);
-  showAggregate(results.map(result => result.count), new Date(), usedSnapshots);
-});
-
-(async function loadPanel() {
-  try {
-    let data;
-    let live = false;
-    for (const [url, current] of [
-      ['https://manager-oun.pp.ua/oun-site-data/panel.json', true],
-      ['panel.json', false]
-    ]) {
-      try {
-        const response = await fetch(url, {cache: 'no-cache', credentials: 'omit', signal: AbortSignal.timeout(current ? 4500 : 9000)});
-        if (!response.ok) continue;
-        const candidate = await response.json();
-        if (!candidate || !Array.isArray(candidate.clans) || candidate.clans.length !== clans.length ||
-            !clans.every(clan => candidate.clans.some(row => row?.tag === clan.tag)) ||
-            !Array.isArray(candidate.topDonors) || !Array.isArray(candidate.topTrophies)) continue;
-        const age = Date.now() - Date.parse(candidate.updated);
-        if (!Number.isFinite(age) || age < -300000 || (current && age > 75 * 60000)) continue;
-        data = candidate;
-        live = current;
-        break;
-      } catch {
-        // The last published copy is available even if the updater is offline.
-      }
-    }
-    if (!data) return;
-    const fmt = new Intl.NumberFormat('uk-UA');
-    const fill = (id, rows) => {
-      const list = document.getElementById(id);
-      rows.forEach((row, index) => {
-        const li = document.createElement('li');
-        const rank = document.createElement('span'); rank.className = 'rank'; rank.textContent = String(index + 1);
-        const who = document.createElement('span'); who.className = 'who'; who.textContent = String(row.name || '—');
-        const clan = document.createElement('small'); clan.textContent = String(row.clan || ''); who.append(clan);
-        const val = document.createElement('span'); val.className = 'val'; val.textContent = fmt.format(Number(row.value) || 0);
-        li.append(rank, who, val); list.append(li);
-      });
-    };
-    fill('panel-donors', (data.topDonors || []).slice(0, 10));
-    fill('panel-trophies', (data.topTrophies || []).slice(0, 10));
-    const body = document.getElementById('panel-clans');
-    data.clans.forEach(clan => {
-      const tr = document.createElement('tr');
-      [clan.name, clan.members, clan.donations, clan.warStreak ?? '—'].forEach((value, i) => {
-        const td = document.createElement('td');
-        td.textContent = i === 0 ? String(value) : (typeof value === 'number' ? fmt.format(value) : String(value));
-        tr.append(td);
-      });
-      body.append(tr);
-    });
-    document.getElementById('panel-donations').textContent = fmt.format(Number(data.donations) || 0);
-    const when = new Date(data.updated);
-    if (!Number.isNaN(when.getTime())) {
-      document.getElementById('panel-updated').textContent = (live ? 'Оновлено ' : 'Резервний знімок від ') + when.toLocaleString('uk-UA', {dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Warsaw'});
-    }
-    document.getElementById('панель').hidden = false;
-  } catch {
-    /* панель просто не показується */
-  }
-})();
-</script>
+<script type="module" src="site.js"></script>
 </body>
 </html>

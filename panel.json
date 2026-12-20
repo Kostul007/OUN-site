@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T02:12:04Z",
-  "donations": 112497,
+  "updated": "2026-12-20T07:33:24Z",
+  "donations": 91450,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -13,6 +13,11 @@
       "value": 4952
     },
     {
+      "name": "NoMercy",
+      "clan": "[AzOv]_UA._.",
+      "value": 4907
+    },
+    {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
       "value": 4208
@@ -21,21 +26,6 @@
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
       "value": 4112
-    },
-    {
-      "name": "vadum",
-      "clan": "SUPAR STAR KING",
-      "value": 3986
-    },
-    {
-      "name": "NoMercy",
-      "clan": "[AzOv]_UA._.",
-      "value": 3793
-    },
-    {
-      "name": "OUN | PRIMARIS",
-      "clan": "SUPAR STAR KING",
-      "value": 2825
     },
     {
       "name": "OUN┃Mr.Kostul",
@@ -50,7 +40,17 @@
     {
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
-      "value": 2634
+      "value": 2684
+    },
+    {
+      "name": "_AntRD_",
+      "clan": "[AzOv]_UA._.",
+      "value": 2354
+    },
+    {
+      "name": "OUN | Nikita",
+      "clan": "Ukraine",
+      "value": 2135
     }
   ],
   "topTrophies": [
@@ -62,7 +62,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 1133
+      "value": 1151
     },
     {
       "name": "OUN | VORTEX◼️",
@@ -72,12 +72,7 @@
     {
       "name": "Сталь",
       "clan": "[AzOv]_UA._.",
-      "value": 920
-    },
-    {
-      "name": "A3oB",
-      "clan": "SUPAR STAR KING",
-      "value": 915
+      "value": 947
     },
     {
       "name": "OUN | VLAD",
@@ -87,7 +82,7 @@
     {
       "name": "FatPanda",
       "clan": "Ukraine",
-      "value": 890
+      "value": 898
     },
     {
       "name": "OUN | Demchezz",
@@ -95,14 +90,19 @@
       "value": 841
     },
     {
-      "name": "alamin",
-      "clan": "SUPAR STAR KING",
-      "value": 790
-    },
-    {
       "name": "tenico_mi",
       "clan": "Ukraine",
       "value": 765
+    },
+    {
+      "name": "OUN | FOXY",
+      "clan": "Ukraine",
+      "value": 715
+    },
+    {
+      "name": "一ＣＬムＳＨ一",
+      "clan": "[AzOv]_UA._.",
+      "value": 714
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 27363,
+      "donations": 27455,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -130,14 +130,14 @@
           "value": 4112
         },
         {
+          "name": "OUN | Nikita",
+          "clan": "Ukraine",
+          "value": 2135
+        },
+        {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
           "value": 2132
-        },
-        {
-          "name": "OUN | Nikita",
-          "clan": "Ukraine",
-          "value": 2100
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -154,7 +154,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 1133
+          "value": 1151
         },
         {
           "name": "OUN | VORTEX◼️",
@@ -169,20 +169,21 @@
         {
           "name": "FatPanda",
           "clan": "Ukraine",
-          "value": 890
+          "value": 898
         }
       ]
     },
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 45,
-      "donations": 26846,
+      "members": 46,
+      "donations": 26896,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
         "leader": 1,
-        "admin": 32
+        "admin": 32,
+        "member": 1
       },
       "topDonors": [
         {
@@ -198,7 +199,7 @@
         {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
-          "value": 2634
+          "value": 2684
         },
         {
           "name": "TEXAS",
@@ -235,74 +236,7 @@
         {
           "name": "OUN/Sherlock",
           "clan": "Символ Життя",
-          "value": 514
-        }
-      ]
-    },
-    {
-      "tag": "#2YJ09URLC",
-      "name": "SUPAR STAR KING",
-      "members": 47,
-      "donations": 22626,
-      "warStreak": 10,
-      "roles": {
-        "coLeader": 4,
-        "admin": 33,
-        "leader": 1,
-        "member": 9
-      },
-      "topDonors": [
-        {
-          "name": "vadum",
-          "clan": "SUPAR STAR KING",
-          "value": 3986
-        },
-        {
-          "name": "OUN | PRIMARIS",
-          "clan": "SUPAR STAR KING",
-          "value": 2825
-        },
-        {
-          "name": "Слава",
-          "clan": "SUPAR STAR KING",
-          "value": 2185
-        },
-        {
-          "name": "Українець",
-          "clan": "SUPAR STAR KING",
-          "value": 1978
-        },
-        {
-          "name": "Legenda-Veka",
-          "clan": "SUPAR STAR KING",
-          "value": 1814
-        }
-      ],
-      "topTrophies": [
-        {
-          "name": "A3oB",
-          "clan": "SUPAR STAR KING",
-          "value": 915
-        },
-        {
-          "name": "alamin",
-          "clan": "SUPAR STAR KING",
-          "value": 790
-        },
-        {
-          "name": "Iris",
-          "clan": "SUPAR STAR KING",
-          "value": 618
-        },
-        {
-          "name": "Marina",
-          "clan": "SUPAR STAR KING",
-          "value": 561
-        },
-        {
-          "name": "GraGerS(UA)",
-          "clan": "SUPAR STAR KING",
-          "value": 496
+          "value": 528
         }
       ]
     },
@@ -310,13 +244,13 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 45,
-      "donations": 35662,
+      "donations": 37099,
       "warStreak": 12,
       "roles": {
         "leader": 1,
-        "admin": 31,
+        "admin": 33,
         "coLeader": 4,
-        "member": 9
+        "member": 7
       },
       "topDonors": [
         {
@@ -327,7 +261,7 @@
         {
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
-          "value": 3793
+          "value": 4907
         },
         {
           "name": "mark",
@@ -349,7 +283,12 @@
         {
           "name": "Сталь",
           "clan": "[AzOv]_UA._.",
-          "value": 920
+          "value": 947
+        },
+        {
+          "name": "一ＣＬムＳＨ一",
+          "clan": "[AzOv]_UA._.",
+          "value": 714
         },
         {
           "name": "JustQyu",
@@ -365,11 +304,6 @@
           "name": "mark",
           "clan": "[AzOv]_UA._.",
           "value": 527
-        },
-        {
-          "name": "valera",
-          "clan": "[AzOv]_UA._.",
-          "value": 516
         }
       ]
     }

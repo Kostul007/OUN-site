@@ -8,7 +8,11 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/update-stats.yml'
+      - 'clans.json'
+      - 'scripts/clan_roster.py'
+      - 'scripts/generate_stats.py'
       - 'scripts/update_stats.py'
+      - 'scripts/test_stats_pipeline.py'
 
 concurrency:
   group: oun-site-public-stats
@@ -22,6 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - name: Перевірити склад і підсумки
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
       - name: Отримати дані кланів
         run: python3 scripts/update_stats.py
       - name: Зберегти, якщо щось змінилось

@@ -7,8 +7,9 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-CLANS = ["#2LQ0J8PYQ", "#2QYPGQ8VU", "#2YJ09URLC", "#2CPQ8CYV2"]
-# Проксі RoyaleAPI дозволяє використовувати ключ з IP 45.79.218.79
+from clan_roster import load_clan_tags
+
+CLANS = load_clan_tags()
 BASE = "https://api.clashofclans.com/v1/clans/"
 token = os.environ.get("COC_API_TOKEN", "").strip()
 if not token:
@@ -42,6 +43,8 @@ for tag in CLANS:
                  "notFound", "requestThrottled", "inMaintenance", "unknownException")
         safe_reason = reason if isinstance(reason, str) and reason in known else "not_provided"
         sys.exit(f"Clash API: clan {tag}, HTTP {error.code}, reason={safe_reason}")
+    if d.get("tag") != tag:
+        sys.exit(f"Clash API returned an unexpected clan for {tag}")
     badges = d.get("badgeUrls") or {}
     clans[tag] = {
         "name": d.get("name", tag),
@@ -60,6 +63,8 @@ for tag in CLANS:
          "trophies": int(m.get("trophies") or 0), "role": m.get("role", "member")}
         for m in d.get("memberList") or []
     ]
+    if not 0 < len(people) == clans[tag]["members"] <= 50:
+        sys.exit(f"Clash API: the roster for {tag} is incomplete")
     everyone.extend(people)
     roles = {}
     for m in people:
