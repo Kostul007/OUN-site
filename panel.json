@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T13:42:07Z",
-  "donations": 94027,
+  "updated": "2026-12-20T14:42:03Z",
+  "donations": 94641,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -43,21 +43,21 @@
       "value": 2686
     },
     {
+      "name": "OUN | Nikita",
+      "clan": "Ukraine",
+      "value": 2377
+    },
+    {
       "name": "_AntRD_",
       "clan": "[AzOv]_UA._.",
       "value": 2354
-    },
-    {
-      "name": "OUN | Nikita",
-      "clan": "Ukraine",
-      "value": 2349
     }
   ],
   "topTrophies": [
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 1300
+      "value": 1313
     },
     {
       "name": "OUN / VoidClaw",
@@ -90,6 +90,11 @@
       "value": 841
     },
     {
+      "name": "OUN┃Mr.Kostul 3",
+      "clan": "Символ Життя",
+      "value": 834
+    },
+    {
       "name": "tenico_mi",
       "clan": "Ukraine",
       "value": 765
@@ -97,12 +102,7 @@
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 732
-    },
-    {
-      "name": "OUN | FOXY",
-      "clan": "Ukraine",
-      "value": 715
+      "value": 747
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 28670,
+      "donations": 29221,
       "warStreak": 11,
       "roles": {
         "coLeader": 9,
@@ -131,12 +131,12 @@
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 2349
+          "value": 2377
         },
         {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
-          "value": 2132
+          "value": 2187
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -148,7 +148,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 1300
+          "value": 1313
         },
         {
           "name": "OUN / VoidClaw",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 46,
-      "donations": 28002,
+      "donations": 28065,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -203,7 +203,7 @@
         {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 1989
+          "value": 2049
         },
         {
           "name": "TEXAS",
@@ -215,7 +215,7 @@
         {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
-          "value": 648
+          "value": 834
         },
         {
           "name": "OUN | Khome",
@@ -287,7 +287,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 732
+          "value": 747
         },
         {
           "name": "JustQyu",
