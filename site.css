@@ -70,3 +70,16 @@ main section.clan-section:not(.hero),main section.compare-section:not(.hero){pad
 .hall-icon{width:35px;height:35px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 3px #0006)}
 .compare-card .hall-chip{margin:0}.compare-card .hall-icon{width:28px;height:28px}
 @media(max-width:640px){.clan-section .clan-art{max-height:7.25rem}}
+
+.finder{display:grid;grid-template-columns:minmax(12rem,.52fr) 1fr;align-items:end;gap:1rem;margin:0 0 1.15rem;padding:.9rem 1rem;border:1px solid #536e9170;border-radius:1rem;background:#111e31}
+.finder label{display:grid;gap:.3rem;color:#c8d6e7;font-weight:700;font-size:.84rem}
+.finder select{min-height:44px;width:100%;padding:.55rem .65rem;background:#0d1624;color:var(--text);border:1px solid #526a8d;border-radius:.55rem;font:inherit}
+.finder strong{color:var(--gold)}.finder p{color:#c2cee0;font-size:.86rem}
+.clan-focus{font-size:.87rem;font-weight:760;color:var(--accent);line-height:1.35}
+.clan-section .clan-focus+.desc{margin-top:-.55rem}
+.clan-proof{margin:0;padding:.48rem .6rem;border:1px solid #536e9150;background:#0c1625;border-radius:.48rem;color:#becce0;font-size:.79rem;display:flex;flex-wrap:wrap;gap:.16rem .6rem;align-items:center}
+.clan-proof strong{color:#ffe1a0;font-size:.85rem;margin-left:auto}.clan-proof time{color:#d8e5f7}
+.card-actions{display:grid;gap:.45rem;margin-top:auto}.card-actions .btn{width:100%;text-align:center}
+.clan-section .card-actions .game-link{background:#121e2f;color:var(--text);border:1px solid #536e9170;margin:0}
+.clan-section .card-actions .game-link:hover{border-color:var(--accent);background:#1b2b42}
+@media(max-width:640px){.finder{grid-template-columns:1fr;gap:.5rem}.finder p{line-height:1.45}.finder strong{font-size:.88rem}}

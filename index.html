@@ -426,14 +426,15 @@ footer{position:relative;isolation:isolate;overflow:hidden}
 <div class="shade"></div>
 <div class="wrap">
   <p class="eyebrow">Союз OUN · Clash of Clans</p>
-  <h1 id="hero-title">Наші клани.<span>Одна українська сила.</span></h1>
-  <p class="intro">Українська спільнота гравців Clash of Clans. Воюємо, допомагаємо одне одному й разом розвиваємо свої клани.</p>
-  <div class="actions"><a class="btn primary" href="#клани">Обрати клан</a><a class="btn" href="#вступ">Як вступити</a></div>
+  <h1 id="hero-title">Українські клани.<span>Знайди свій.</span></h1>
+  <p class="intro">Шукаєш український клан у Clash of Clans для КВ та ЛВК? Обери команду за рівнем ратуші й стилем гри.</p>
+  <div class="actions"><a class="btn primary" href="#підбір">Підібрати клан</a><a class="btn" href="#вступ">Як вступити</a></div>
   <div class="facts"><div><strong id="clan-total">—</strong><span>клани-союзники</span></div><div id="hero-total" hidden><strong></strong><span id="hero-total-label">гравців у союзі</span></div><div><strong>КВ · ЛВК</strong><span>війни та ліги</span></div></div>
 </div>
 </section>
 <section id="клани" class="wrap clan-section" aria-labelledby="clans-title">
   <div class="section-head"><p class="eyebrow">01 / Клани союзу</p><h2 id="clans-title">Обери свій клан</h2><p>Поглянь на лігу, вільні місця й стиль гри, а тоді відкрий клан прямо в Clash of Clans.</p></div>
+  <div class="finder" id="підбір" hidden><label for="finder-th">Мій рівень ратуші<select id="finder-th"><option value="">Показати всі клани</option></select></label><div><strong>Підбір за ТХ</strong><p id="finder-status" role="status">Показано всі клани. Обери свій ТХ, щоб звузити вибір.</p></div></div>
   <div class="grid" id="cards"></div><p id="cards-status" class="data-note" role="status">Завантажуємо картки кланів…</p>
   <noscript><p>Увімкни JavaScript, щоб переглянути профілі кланів.</p></noscript>
 </section>
@@ -472,8 +473,8 @@ footer{position:relative;isolation:isolate;overflow:hidden}
     </div>
     <ol class="steps">
       <li><h3>Обери клан</h3><p>Переглянь <a href="#клани">профілі кланів</a> і вибери той, що тобі підходить.</p></li>
-      <li><h3>Подай заявку в грі</h3><p>Відкрий профіль клану з картки та надішли заявку в Clash of Clans.</p></li>
-      <li><h3>Напиши в Telegram</h3><p>Напиши Владу або @kostul007. Вкажи свій нік у грі та назву обраного клану.</p></li>
+      <li><h3>Напиши в Telegram</h3><p>Натисни «Хочу вступити» під потрібним кланом, впиши свій ТХ і тег та надішли повідомлення.</p></li>
+      <li><h3>Подай заявку в грі</h3><p>Відкрий профіль обраного клану й подай заявку в Clash of Clans.</p></li>
     </ol>
     <div class="join-box">
       <div><h3>Контакти для вступу</h3><p>Напиши одному з нас у Telegram.</p></div>
@@ -508,12 +509,12 @@ footer{position:relative;isolation:isolate;overflow:hidden}
       </div>
       <div class="identity"><h3></h3><div class="tagline"><code></code><button class="copy" type="button">Копіювати</button><span class="copy-status muted" role="status"></span></div></div>
     </div>
-    <p class="desc"></p>
+    <p class="clan-focus"></p><p class="desc"></p><p class="clan-proof" hidden></p>
     <details class="story"><summary>Про клан</summary><div class="story-body"></div></details>
     <dl class="stats"></dl>
     <p class="snapshot-note muted" hidden></p>
     <div class="occupancy" hidden><span class="count"></span><div class="bar" aria-hidden="true"><span></span></div></div>
-    <a class="btn game-link" target="_blank" rel="noopener noreferrer">Відкрити клан у грі</a>
+    <div class="card-actions"><a class="btn primary join-link" target="_blank" rel="noopener noreferrer">Хочу вступити</a><a class="btn game-link" target="_blank" rel="noopener noreferrer">Відкрити в грі</a></div>
   </article>
 </template>
 <template id="story-2LQ0J8PYQ">

@@ -43,6 +43,43 @@ function hallBadge(clan) {
   }
   return badge;
 }
+function applicationLink(clan,selectedHall) {
+  const url=new URL("https://t.me/kostul007");
+  url.searchParams.set("text",["Привіт! Хочу вступити до клану "+clan.name+".","Мій ТХ: "+(selectedHall||"___"),"Тег гравця: ___","Цікавить: КВ / ЛВК / спокійна гра."].join("\n"));
+  return url.href;
+}
+function addProof(card,clan,data) {
+  const proof=$(".clan-proof",card);
+  const war=clan.warExample;
+  const dated=Date.parse(war?.date);
+  const age=Date.now()-dated;
+  if (Number.isFinite(dated) && age>=0 && age<21*86400000 && Number.isInteger(war.ours) && Number.isInteger(war.theirs)) {
+    const stamp=make("time",new Intl.DateTimeFormat("uk-UA",{day:"2-digit",month:"2-digit",timeZone:"UTC"}).format(dated));
+    stamp.dateTime=war.date;
+    proof.replaceChildren(make("span","КВ · "),stamp,make("strong",war.result+" "+war.ours+":"+war.theirs+" ★"));
+  } else if (Number.isInteger(data?.warWins) && data.warWins>=0) {
+    proof.replaceChildren(make("span","Перемоги в КВ"),make("strong",label(data.warWins)));
+  } else { proof.hidden=true;return; }
+  proof.hidden=false;
+}
+function hookFinder(clans,cards) {
+  const select=$("#finder-th");
+  for(let n=8;n<=19;n++){ const o=make("option","ТХ "+n);o.value=String(n);select.append(o); }
+  function show() {
+    const level=Number(select.value);
+    let count=0;
+    clans.forEach((clan,i)=>{
+      const card=cards[i];
+      card.hidden=Boolean(level && level<clan.minTownHall);
+      if(!card.hidden) count++;
+      $(".join-link",card).href=applicationLink(clan,level);
+    });
+    $("#finder-status").textContent=!level?"Показано всі клани. Обери свій ТХ, щоб звузити вибір.":
+      !count?"Для ТХ "+level+" поки немає клану за цими вимогами. Можна повернутися до всіх карток.":
+      "За вимогою до ТХ підходить: "+count+" із "+clans.length+". Перевір стиль гри й вільні місця.";
+  }
+  select.addEventListener("change",show);show();$("#підбір").hidden=false;
+}
 function makeCard(clan,i) {
   const card=$('#clan-card').content.firstElementChild.cloneNode(true);
   card.id='клан-'+clan.art;
@@ -54,7 +91,9 @@ function makeCard(clan,i) {
   const name=$('h3',card); name.textContent=clan.name;
   if (Number.isInteger(clan.minTownHall)) name.after(hallBadge(clan));
   $('svg text',card).textContent=clan.name.match(/\p{L}/u)?.[0]??'?';
+  $('.clan-focus',card).textContent=clan.focus||'';
   $('.desc',card).textContent=clan.pitch;
+  addProof(card,clan,null);
   const story=$('#story-'+clan.tag.slice(1));
   if (story) $('.story-body',card).append(story.content.cloneNode(true));
   else $('.story',card).hidden=true;
@@ -74,6 +113,7 @@ function makeCard(clan,i) {
       notice.textContent='Скопіюй тег вручну';
     }
   });
+  $('.join-link',card).setAttribute('aria-label','Хочу вступити до '+clan.name+' у Telegram');
   $('#cards').append(card); return card;
 }
 function addCompare(clan) {
@@ -113,7 +153,7 @@ function profile(card, data) {
 function players(clans, cards, entry) {
   const capacity=50 * clans.length;
   $('#total-capacity').textContent='гравців із '+capacity+' місць';
-  cards.forEach((card,i)=>profile(card,entry.data?.clans?.[clans[i].tag]));
+  cards.forEach((card,i)=>{ const clan=clans[i], data=entry.data?.clans?.[clan.tag]; profile(card,data); addProof(card,clan,data); });
   if (!entry.data) {
     $('#players-note').textContent='Дані про склад поки недоступні.';
     return;
@@ -167,8 +207,9 @@ function rankings(clans, entry) {
 const clans=await readJson('clans.json');
 if (Array.isArray(clans)&&clans.length) {
   $('#clan-total').textContent=label(clans.length);
-  $('#hero-title').firstChild.textContent=clans.length===3?'Три клани.':'Наші клани.';
+  $('#hero-title').firstChild.textContent=clans.length===3?'Три українські клани.':'Українські клани.';
   const cards=clans.map(makeCard);
+  hookFinder(clans,cards);
   clans.forEach(addCompare);
   $('#cards-status').hidden=true;
   const coherentStats=(d)=>clans.every(c=>validCount(d?.clans?.[c.tag]?.members));
