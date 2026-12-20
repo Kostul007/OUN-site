@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T12:42:02Z",
-  "donations": 93211,
+  "updated": "2026-12-20T13:42:07Z",
+  "donations": 94027,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -50,7 +50,7 @@
     {
       "name": "OUN | Nikita",
       "clan": "Ukraine",
-      "value": 2269
+      "value": 2349
     }
   ],
   "topTrophies": [
@@ -62,7 +62,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 1151
+      "value": 1178
     },
     {
       "name": "OUN | VORTEX◼️",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 27978,
+      "donations": 28670,
       "warStreak": 11,
       "roles": {
         "coLeader": 9,
@@ -131,7 +131,7 @@
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 2269
+          "value": 2349
         },
         {
           "name": "OUN | OneMoment",
@@ -141,7 +141,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 1900
+          "value": 1987
         }
       ],
       "topTrophies": [
@@ -153,7 +153,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 1151
+          "value": 1178
         },
         {
           "name": "OUN | VORTEX◼️",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 46,
-      "donations": 27878,
+      "donations": 28002,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -213,6 +213,11 @@
       ],
       "topTrophies": [
         {
+          "name": "OUN┃Mr.Kostul 3",
+          "clan": "Символ Життя",
+          "value": 648
+        },
+        {
           "name": "OUN | Khome",
           "clan": "Символ Життя",
           "value": 617
@@ -221,11 +226,6 @@
           "name": "OUN/K9",
           "clan": "Символ Життя",
           "value": 600
-        },
-        {
-          "name": "OUN┃Mr.Kostul 3",
-          "clan": "Символ Життя",
-          "value": 583
         },
         {
           "name": "розрив 04ка",
