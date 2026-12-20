@@ -105,7 +105,7 @@ function addCompare(clan) {
   const list=make('dl');
   const hall=pair('Мінімальний ТХ','');
   $('dd',hall).append(hallBadge(clan));
-  list.append(hall,pair('КВ і ЛВК',clan.war),pair('Telegram',clan.telegram));
+  list.append(hall,pair('Стиль гри й цілі',clan.war),pair('Telegram',clan.telegram));
   card.append(make('h3',clan.name),list); $('#compare-grid').append(card);
 }
 function profile(card, data) {
