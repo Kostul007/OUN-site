@@ -65,3 +65,8 @@ main section.clan-section:not(.hero),main section.compare-section:not(.hero){pad
 .clan-section .stats>div{display:block}
 .clan-section .stats dt{margin-bottom:.22rem}
 .hall-chip{display:table;margin:.35rem 0 .45rem;padding:.1rem .5rem;border:1px solid #ffdc8960;border-radius:99px;background:#ffdc8915;color:#ffe1a0;font-size:.78rem;font-weight:780;line-height:1.55;white-space:nowrap}
+
+.hall-chip{display:inline-flex;align-items:center;gap:.45rem;padding:.1rem .65rem .1rem .2rem;max-width:100%;border-radius:.7rem}
+.hall-icon{width:35px;height:35px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 3px #0006)}
+.compare-card .hall-chip{margin:0}.compare-card .hall-icon{width:28px;height:28px}
+@media(max-width:640px){.clan-section .clan-art{max-height:7.25rem}}

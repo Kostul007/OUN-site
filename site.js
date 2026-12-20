@@ -32,6 +32,17 @@ function pair(label,value) {
 function townHall(clan) {
   return Number.isInteger(clan.minTownHall) ? 'Від ТХ '+clan.minTownHall : 'Уточнити в клані';
 }
+function hallBadge(clan) {
+  const badge=make("span",townHall(clan),"hall-chip");
+  if (Number.isInteger(clan.minTownHall) && clan.minTownHall >= 1 && clan.minTownHall <= 30) {
+    const icon=make("img","","hall-icon");
+    icon.src="assets/townhalls/townhall_"+clan.minTownHall+".png";
+    icon.alt=""; icon.width=35; icon.height=35; icon.decoding="async";
+    icon.addEventListener("error",()=>icon.remove(),{once:true});
+    badge.prepend(icon);
+  }
+  return badge;
+}
 function makeCard(clan,i) {
   const card=$('#clan-card').content.firstElementChild.cloneNode(true);
   card.id='клан-'+clan.art;
@@ -41,7 +52,7 @@ function makeCard(clan,i) {
   $('use',art).setAttribute('href','#art-'+clan.art);
   $('.card-kicker',card).textContent='Клан '+String(i+1).padStart(2,'0');
   const name=$('h3',card); name.textContent=clan.name;
-  if (Number.isInteger(clan.minTownHall)) name.after(make('p',townHall(clan),'hall-chip'));
+  if (Number.isInteger(clan.minTownHall)) name.after(hallBadge(clan));
   $('svg text',card).textContent=clan.name.match(/\p{L}/u)?.[0]??'?';
   $('.desc',card).textContent=clan.pitch;
   const story=$('#story-'+clan.tag.slice(1));
@@ -69,7 +80,9 @@ function addCompare(clan) {
   const card=make('article','','compare-card');
   card.style.setProperty('--accent',clan.color);
   const list=make('dl');
-  list.append(pair('Мінімальний ТХ',townHall(clan)),pair('КВ і ЛВК',clan.war),pair('Telegram',clan.telegram));
+  const hall=pair('Мінімальний ТХ','');
+  $('dd',hall).append(hallBadge(clan));
+  list.append(hall,pair('КВ і ЛВК',clan.war),pair('Telegram',clan.telegram));
   card.append(make('h3',clan.name),list); $('#compare-grid').append(card);
 }
 function profile(card, data) {
