@@ -43,9 +43,9 @@ function hallBadge(clan) {
   }
   return badge;
 }
-function applicationLink(clan,selectedHall) {
+function applicationLink(clan) {
   const url=new URL("https://t.me/kostul007");
-  url.searchParams.set("text",["Привіт! Хочу вступити до клану "+clan.name+".","Мій ТХ: "+(selectedHall||"___"),"Тег гравця: ___","Цікавить: КВ / ЛВК / спокійна гра."].join("\n"));
+  url.searchParams.set("text",["Привіт! Хочу вступити до клану "+clan.name+".","Мій ТХ: ___","Тег гравця: ___","Цікавить: КВ / ЛВК / спокійна гра."].join("\n"));
   return url.href;
 }
 function addProof(card,clan,data) {
@@ -61,24 +61,6 @@ function addProof(card,clan,data) {
     proof.replaceChildren(make("span","Перемоги в КВ"),make("strong",label(data.warWins)));
   } else { proof.hidden=true;return; }
   proof.hidden=false;
-}
-function hookFinder(clans,cards) {
-  const select=$("#finder-th");
-  for(let n=8;n<=19;n++){ const o=make("option","ТХ "+n);o.value=String(n);select.append(o); }
-  function show() {
-    const level=Number(select.value);
-    let count=0;
-    clans.forEach((clan,i)=>{
-      const card=cards[i];
-      card.hidden=Boolean(level && level<clan.minTownHall);
-      if(!card.hidden) count++;
-      $(".join-link",card).href=applicationLink(clan,level);
-    });
-    $("#finder-status").textContent=!level?"Показано всі клани. Обери свій ТХ, щоб звузити вибір.":
-      !count?"Для ТХ "+level+" поки немає клану за цими вимогами. Можна повернутися до всіх карток.":
-      "За вимогою до ТХ підходить: "+count+" із "+clans.length+". Перевір стиль гри й вільні місця.";
-  }
-  select.addEventListener("change",show);show();$("#підбір").hidden=false;
 }
 function makeCard(clan,i) {
   const card=$('#clan-card').content.firstElementChild.cloneNode(true);
@@ -113,6 +95,7 @@ function makeCard(clan,i) {
       notice.textContent='Скопіюй тег вручну';
     }
   });
+  $('.join-link',card).href=applicationLink(clan);
   $('.join-link',card).setAttribute('aria-label','Хочу вступити до '+clan.name+' у Telegram');
   $('#cards').append(card); return card;
 }
@@ -209,7 +192,6 @@ if (Array.isArray(clans)&&clans.length) {
   $('#clan-total').textContent=label(clans.length);
   $('#hero-title').firstChild.textContent=clans.length===3?'Три українські клани.':'Українські клани.';
   const cards=clans.map(makeCard);
-  hookFinder(clans,cards);
   clans.forEach(addCompare);
   $('#cards-status').hidden=true;
   const coherentStats=(d)=>clans.every(c=>validCount(d?.clans?.[c.tag]?.members));
