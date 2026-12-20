@@ -29,6 +29,9 @@ async function feed(file, ready) {
 function pair(label,value) {
   const div=make('div'); div.append(make('dt',label),make('dd',value)); return div;
 }
+function townHall(clan) {
+  return Number.isInteger(clan.minTownHall) ? 'Від ТХ '+clan.minTownHall : 'Уточнити в клані';
+}
 function makeCard(clan,i) {
   const card=$('#clan-card').content.firstElementChild.cloneNode(true);
   card.id='клан-'+clan.art;
@@ -37,7 +40,8 @@ function makeCard(clan,i) {
   art.classList.add('art-'+clan.art);
   $('use',art).setAttribute('href','#art-'+clan.art);
   $('.card-kicker',card).textContent='Клан '+String(i+1).padStart(2,'0');
-  $('h3',card).textContent=clan.name;
+  const name=$('h3',card); name.textContent=clan.name;
+  if (Number.isInteger(clan.minTownHall)) name.after(make('p',townHall(clan),'hall-chip'));
   $('svg text',card).textContent=clan.name.match(/\p{L}/u)?.[0]??'?';
   $('.desc',card).textContent=clan.pitch;
   const story=$('#story-'+clan.tag.slice(1));
@@ -65,7 +69,7 @@ function addCompare(clan) {
   const card=make('article','','compare-card');
   card.style.setProperty('--accent',clan.color);
   const list=make('dl');
-  list.append(pair('Мінімальний ТХ',clan.hall),pair('КВ і ЛВК',clan.war),pair('Telegram',clan.telegram));
+  list.append(pair('Мінімальний ТХ',townHall(clan)),pair('КВ і ЛВК',clan.war),pair('Telegram',clan.telegram));
   card.append(make('h3',clan.name),list); $('#compare-grid').append(card);
 }
 function profile(card, data) {
@@ -165,4 +169,3 @@ if (Array.isArray(clans)&&clans.length) {
   $('#players-note').textContent='Дані про склад недоступні.';
   $('#panel-updated').textContent='Рейтинг недоступний.';
 }
-

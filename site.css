@@ -64,3 +64,4 @@ main .clan-section,main .compare-section{padding-block:clamp(2rem,4vw,3.8rem)}
 main section.clan-section:not(.hero),main section.compare-section:not(.hero){padding-block:clamp(2rem,4vw,3.8rem)}
 .clan-section .stats>div{display:block}
 .clan-section .stats dt{margin-bottom:.22rem}
+.hall-chip{display:table;margin:.35rem 0 .45rem;padding:.1rem .5rem;border:1px solid #ffdc8960;border-radius:99px;background:#ffdc8915;color:#ffe1a0;font-size:.78rem;font-weight:780;line-height:1.55;white-space:nowrap}
