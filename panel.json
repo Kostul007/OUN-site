@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19T23:42:07Z",
-  "donations": 112412,
+  "updated": "2026-12-20T00:42:10Z",
+  "donations": 112497,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 6495
+      "value": 6580
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -102,7 +102,7 @@
     {
       "name": "tenico_mi",
       "clan": "Ukraine",
-      "value": 755
+      "value": 765
     }
   ],
   "clans": [
@@ -310,19 +310,19 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 45,
-      "donations": 35577,
+      "donations": 35662,
       "warStreak": 12,
       "roles": {
         "leader": 1,
-        "admin": 30,
+        "admin": 31,
         "coLeader": 4,
-        "member": 10
+        "member": 9
       },
       "topDonors": [
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 6495
+          "value": 6580
         },
         {
           "name": "NoMercy",
@@ -354,7 +354,7 @@
         {
           "name": "JustQyu",
           "clan": "[AzOv]_UA._.",
-          "value": 543
+          "value": 559
         },
         {
           "name": "PasKuda",
