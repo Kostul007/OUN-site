@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T17:42:03Z",
-  "donations": 96236,
+  "updated": "2026-12-20T18:42:04Z",
+  "donations": 96669,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -28,14 +28,14 @@
       "value": 4204
     },
     {
+      "name": "mark",
+      "clan": "[AzOv]_UA._.",
+      "value": 2767
+    },
+    {
       "name": "OUN┃Mr.Kostul",
       "clan": "Символ Життя",
       "value": 2726
-    },
-    {
-      "name": "mark",
-      "clan": "[AzOv]_UA._.",
-      "value": 2716
     },
     {
       "name": "OUN┃Mr.Kostul 3",
@@ -50,14 +50,14 @@
     {
       "name": "OUN | Nikita",
       "clan": "Ukraine",
-      "value": 2377
+      "value": 2407
     }
   ],
   "topTrophies": [
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1329
+      "value": 1344
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 30142,
+      "donations": 30388,
       "warStreak": 11,
       "roles": {
         "coLeader": 9,
@@ -131,7 +131,7 @@
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 2377
+          "value": 2407
         },
         {
           "name": "OUN | OneMoment",
@@ -148,7 +148,7 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1329
+          "value": 1344
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 45,
-      "donations": 37892,
+      "donations": 38079,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -265,7 +265,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 2716
+          "value": 2767
         },
         {
           "name": "_AntRD_",
@@ -275,7 +275,7 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 2193
+          "value": 2271
         }
       ],
       "topTrophies": [
