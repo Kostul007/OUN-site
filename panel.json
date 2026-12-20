@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T07:42:04Z",
-  "donations": 91450,
+  "updated": "2026-12-20T08:12:03Z",
+  "donations": 92134,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -25,7 +25,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 4112
+      "value": 4204
     },
     {
       "name": "OUN┃Mr.Kostul",
@@ -40,7 +40,7 @@
     {
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
-      "value": 2684
+      "value": 2686
     },
     {
       "name": "_AntRD_",
@@ -48,9 +48,9 @@
       "value": 2354
     },
     {
-      "name": "OUN | Nikita",
-      "clan": "Ukraine",
-      "value": 2135
+      "name": "@_@",
+      "clan": "[AzOv]_UA._.",
+      "value": 2143
     }
   ],
   "topTrophies": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 27455,
+      "donations": 27547,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -127,7 +127,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 4112
+          "value": 4204
         },
         {
           "name": "OUN | Nikita",
@@ -177,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 46,
-      "donations": 26896,
+      "donations": 27440,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -199,17 +199,17 @@
         {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
-          "value": 2684
+          "value": 2686
+        },
+        {
+          "name": "OUN┃Mr.Kostul 2",
+          "clan": "Символ Життя",
+          "value": 1747
         },
         {
           "name": "TEXAS",
           "clan": "Символ Життя",
           "value": 1585
-        },
-        {
-          "name": "FANplay",
-          "clan": "Символ Життя",
-          "value": 1480
         }
       ],
       "topTrophies": [
@@ -244,7 +244,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 45,
-      "donations": 37099,
+      "donations": 37147,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -274,9 +274,9 @@
           "value": 2354
         },
         {
-          "name": "NX | ERKOSHV",
+          "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 2124
+          "value": 2143
         }
       ],
       "topTrophies": [
