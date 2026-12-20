@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T16:42:08Z",
-  "donations": 96009,
+  "updated": "2026-12-20T17:42:03Z",
+  "donations": 96236,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -43,21 +43,21 @@
       "value": 2688
     },
     {
+      "name": "_AntRD_",
+      "clan": "[AzOv]_UA._.",
+      "value": 2508
+    },
+    {
       "name": "OUN | Nikita",
       "clan": "Ukraine",
       "value": 2377
-    },
-    {
-      "name": "_AntRD_",
-      "clan": "[AzOv]_UA._.",
-      "value": 2354
     }
   ],
   "topTrophies": [
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1315
+      "value": 1329
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -97,7 +97,7 @@
     {
       "name": "tenico_mi",
       "clan": "Ukraine",
-      "value": 765
+      "value": 785
     },
     {
       "name": "一ＣＬムＳＨ一",
@@ -148,7 +148,7 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1315
+          "value": 1329
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -175,13 +175,13 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 46,
-      "donations": 28228,
+      "members": 45,
+      "donations": 28202,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
         "leader": 1,
-        "admin": 32,
+        "admin": 31,
         "member": 1
       },
       "topDonors": [
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 45,
-      "donations": 37639,
+      "donations": 37892,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -270,7 +270,7 @@
         {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
-          "value": 2354
+          "value": 2508
         },
         {
           "name": "@_@",
