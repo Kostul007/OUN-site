@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T19:12:02Z",
-  "donations": 96831,
+  "updated": "2026-12-20T20:42:02Z",
+  "donations": 96728,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -30,7 +30,7 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 2845
+      "value": 2939
     },
     {
       "name": "OUN┃Mr.Kostul",
@@ -45,7 +45,7 @@
     {
       "name": "_AntRD_",
       "clan": "[AzOv]_UA._.",
-      "value": 2508
+      "value": 2585
     },
     {
       "name": "OUN | Nikita",
@@ -56,13 +56,13 @@
   "topTrophies": [
     {
       "name": "OUN | VLAD",
-      "clan": "Ukraine",
+      "clan": "Символ Життя",
       "value": 1344
     },
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 1313
+      "value": 1329
     },
     {
       "name": "OUN / VoidClaw",
@@ -82,7 +82,7 @@
     {
       "name": "FatPanda",
       "clan": "Ukraine",
-      "value": 898
+      "value": 914
     },
     {
       "name": "OUN | Demchezz",
@@ -109,11 +109,11 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 40,
-      "donations": 30420,
+      "members": 39,
+      "donations": 29971,
       "warStreak": 11,
       "roles": {
-        "coLeader": 9,
+        "coLeader": 8,
         "admin": 30,
         "leader": 1
       },
@@ -146,14 +146,9 @@
       ],
       "topTrophies": [
         {
-          "name": "OUN | VLAD",
-          "clan": "Ukraine",
-          "value": 1344
-        },
-        {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 1313
+          "value": 1329
         },
         {
           "name": "OUN / VoidClaw",
@@ -168,21 +163,25 @@
         {
           "name": "FatPanda",
           "clan": "Ukraine",
-          "value": 898
+          "value": 914
+        },
+        {
+          "name": "OUN | Demchezz",
+          "clan": "Ukraine",
+          "value": 857
         }
       ]
     },
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 45,
-      "donations": 28202,
+      "members": 47,
+      "donations": 28254,
       "warStreak": 5,
       "roles": {
-        "coLeader": 12,
+        "coLeader": 13,
         "leader": 1,
-        "admin": 31,
-        "member": 1
+        "admin": 33
       },
       "topDonors": [
         {
@@ -208,14 +207,24 @@
         {
           "name": "TEXAS",
           "clan": "Символ Життя",
-          "value": 1585
+          "value": 1602
         }
       ],
       "topTrophies": [
         {
+          "name": "OUN | VLAD",
+          "clan": "Символ Життя",
+          "value": 1344
+        },
+        {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
           "value": 834
+        },
+        {
+          "name": "OUN/K9",
+          "clan": "Символ Життя",
+          "value": 619
         },
         {
           "name": "OUN | Khome",
@@ -223,33 +232,23 @@
           "value": 617
         },
         {
-          "name": "OUN/K9",
-          "clan": "Символ Життя",
-          "value": 600
-        },
-        {
           "name": "розрив 04ка",
           "clan": "Символ Життя",
           "value": 550
-        },
-        {
-          "name": "Dim@s",
-          "clan": "Символ Життя",
-          "value": 531
         }
       ]
     },
     {
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
-      "members": 45,
-      "donations": 38209,
+      "members": 44,
+      "donations": 38503,
       "warStreak": 12,
       "roles": {
         "leader": 1,
         "admin": 33,
         "coLeader": 4,
-        "member": 7
+        "member": 6
       },
       "topDonors": [
         {
@@ -265,17 +264,17 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 2845
+          "value": 2939
         },
         {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
-          "value": 2508
+          "value": 2585
         },
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 2271
+          "value": 2349
         }
       ],
       "topTrophies": [
