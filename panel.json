@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T05:42:06Z",
-  "donations": 95939,
+  "updated": "2026-12-21T07:12:03Z",
+  "donations": 96145,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -10,7 +10,7 @@
     {
       "name": "NoMercy",
       "clan": "[AzOv]_UA._.",
-      "value": 4978
+      "value": 4981
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -53,58 +53,7 @@
       "value": 2444
     }
   ],
-  "topTrophies": [
-    {
-      "name": "Anastasiia",
-      "clan": "Ukraine",
-      "value": 593
-    },
-    {
-      "name": "Dim@s",
-      "clan": "Символ Життя",
-      "value": 559
-    },
-    {
-      "name": "JustQyu",
-      "clan": "[AzOv]_UA._.",
-      "value": 559
-    },
-    {
-      "name": "розрив 04ка",
-      "clan": "Символ Життя",
-      "value": 550
-    },
-    {
-      "name": "ЖиВу_БеЗ_сТрАХа",
-      "clan": "Ukraine",
-      "value": 549
-    },
-    {
-      "name": "PasKuda",
-      "clan": "[AzOv]_UA._.",
-      "value": 529
-    },
-    {
-      "name": "C1NOF",
-      "clan": "Символ Життя",
-      "value": 527
-    },
-    {
-      "name": "TEXAS",
-      "clan": "Символ Життя",
-      "value": 497
-    },
-    {
-      "name": "OUN | Форевчик",
-      "clan": "Символ Життя",
-      "value": 488
-    },
-    {
-      "name": "OUN | KurwoBobr",
-      "clan": "Ukraine",
-      "value": 472
-    }
-  ],
+  "topTrophies": [],
   "clans": [
     {
       "tag": "#2LQ0J8PYQ",
@@ -144,33 +93,7 @@
           "value": 1987
         }
       ],
-      "topTrophies": [
-        {
-          "name": "Anastasiia",
-          "clan": "Ukraine",
-          "value": 593
-        },
-        {
-          "name": "ЖиВу_БеЗ_сТрАХа",
-          "clan": "Ukraine",
-          "value": 549
-        },
-        {
-          "name": "OUN | KurwoBobr",
-          "clan": "Ukraine",
-          "value": 472
-        },
-        {
-          "name": "Nekyl",
-          "clan": "Ukraine",
-          "value": 402
-        },
-        {
-          "name": "Руслан",
-          "clan": "Ukraine",
-          "value": 401
-        }
-      ]
+      "topTrophies": []
     },
     {
       "tag": "#2QYPGQ8VU",
@@ -181,8 +104,7 @@
       "roles": {
         "coLeader": 12,
         "leader": 1,
-        "admin": 33,
-        "member": 1
+        "admin": 34
       },
       "topDonors": [
         {
@@ -211,39 +133,13 @@
           "value": 1602
         }
       ],
-      "topTrophies": [
-        {
-          "name": "Dim@s",
-          "clan": "Символ Життя",
-          "value": 559
-        },
-        {
-          "name": "розрив 04ка",
-          "clan": "Символ Життя",
-          "value": 550
-        },
-        {
-          "name": "C1NOF",
-          "clan": "Символ Життя",
-          "value": 527
-        },
-        {
-          "name": "TEXAS",
-          "clan": "Символ Життя",
-          "value": 497
-        },
-        {
-          "name": "OUN | Форевчик",
-          "clan": "Символ Життя",
-          "value": 488
-        }
-      ]
+      "topTrophies": []
     },
     {
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 39026,
+      "donations": 39232,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -260,7 +156,7 @@
         {
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
-          "value": 4978
+          "value": 4981
         },
         {
           "name": "mark",
@@ -278,33 +174,7 @@
           "value": 2444
         }
       ],
-      "topTrophies": [
-        {
-          "name": "JustQyu",
-          "clan": "[AzOv]_UA._.",
-          "value": 559
-        },
-        {
-          "name": "PasKuda",
-          "clan": "[AzOv]_UA._.",
-          "value": 529
-        },
-        {
-          "name": "OwerplaneS",
-          "clan": "[AzOv]_UA._.",
-          "value": 451
-        },
-        {
-          "name": "NX l Чахлик",
-          "clan": "[AzOv]_UA._.",
-          "value": 420
-        },
-        {
-          "name": "Winston",
-          "clan": "[AzOv]_UA._.",
-          "value": 413
-        }
-      ]
+      "topTrophies": []
     }
   ]
 }
