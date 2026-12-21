@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T16:42:05Z",
-  "donations": 98276,
+  "updated": "2026-12-21T17:12:15Z",
+  "donations": 98547,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 6746
+      "value": 6901
     },
     {
       "name": "NoMercy",
@@ -25,7 +25,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 4204
+      "value": 4206
     },
     {
       "name": "mark",
@@ -33,14 +33,14 @@
       "value": 3077
     },
     {
+      "name": "OUN┃Mr.Kostul 3",
+      "clan": "Символ Життя",
+      "value": 2760
+    },
+    {
       "name": "OUN┃Mr.Kostul",
       "clan": "Символ Життя",
       "value": 2726
-    },
-    {
-      "name": "OUN┃Mr.Kostul 3",
-      "clan": "Символ Життя",
-      "value": 2688
     },
     {
       "name": "_AntRD_",
@@ -53,13 +53,19 @@
       "value": 2499
     }
   ],
-  "topTrophies": [],
+  "topTrophies": [
+    {
+      "name": "OUN[DARK_M1SHA]",
+      "clan": "Символ Життя",
+      "value": 29
+    }
+  ],
   "clans": [
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 29110,
+      "donations": 29112,
       "warStreak": 11,
       "roles": {
         "admin": 31,
@@ -75,7 +81,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 4204
+          "value": 4206
         },
         {
           "name": "OUN | Nikita",
@@ -99,7 +105,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 29357,
+      "donations": 29429,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -113,14 +119,14 @@
           "value": 4952
         },
         {
+          "name": "OUN┃Mr.Kostul 3",
+          "clan": "Символ Життя",
+          "value": 2760
+        },
+        {
           "name": "OUN┃Mr.Kostul",
           "clan": "Символ Життя",
           "value": 2726
-        },
-        {
-          "name": "OUN┃Mr.Kostul 3",
-          "clan": "Символ Життя",
-          "value": 2688
         },
         {
           "name": "OUN┃Mr.Kostul 2",
@@ -133,13 +139,19 @@
           "value": 1789
         }
       ],
-      "topTrophies": []
+      "topTrophies": [
+        {
+          "name": "OUN[DARK_M1SHA]",
+          "clan": "Символ Життя",
+          "value": 29
+        }
+      ]
     },
     {
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 39809,
+      "donations": 40006,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -151,7 +163,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 6746
+          "value": 6901
         },
         {
           "name": "NoMercy",
