@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T18:42:05Z",
-  "donations": 101479,
+  "updated": "2026-12-21T19:42:03Z",
+  "donations": 102847,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -25,7 +25,7 @@
     {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
-      "value": 4518
+      "value": 4638
     },
     {
       "name": "mark",
@@ -43,14 +43,14 @@
       "value": 2726
     },
     {
+      "name": "OUN | Nikita",
+      "clan": "Ukraine",
+      "value": 2588
+    },
+    {
       "name": "_AntRD_",
       "clan": "[AzOv]_UA._.",
       "value": 2585
-    },
-    {
-      "name": "@_@",
-      "clan": "[AzOv]_UA._.",
-      "value": 2499
     }
   ],
   "topTrophies": [
@@ -60,9 +60,14 @@
       "value": 720
     },
     {
+      "name": "FatPanda",
+      "clan": "Ukraine",
+      "value": 560
+    },
+    {
       "name": "GGLOLTOP1 亗 OUN",
       "clan": "Ukraine",
-      "value": 286
+      "value": 326
     },
     {
       "name": "OUN•Morti25",
@@ -77,7 +82,7 @@
     {
       "name": "OUN I STALKER",
       "clan": "Ukraine",
-      "value": 202
+      "value": 212
     },
     {
       "name": "OUN亗Лолокошко",
@@ -90,31 +95,26 @@
       "value": 151
     },
     {
+      "name": "ЖиВу_БеЗ_сТрАХа",
+      "clan": "Ukraine",
+      "value": 126
+    },
+    {
       "name": "OUN/K9",
       "clan": "Символ Життя",
       "value": 92
-    },
-    {
-      "name": "OUN / VoidClaw",
-      "clan": "Ukraine",
-      "value": 40
-    },
-    {
-      "name": "p_Limb",
-      "clan": "Символ Життя",
-      "value": 28
     }
   ],
   "clans": [
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 39,
-      "donations": 31829,
+      "members": 40,
+      "donations": 32671,
       "warStreak": 11,
       "roles": {
+        "coLeader": 8,
         "admin": 31,
-        "coLeader": 7,
         "leader": 1
       },
       "topDonors": [
@@ -126,22 +126,22 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 4518
+          "value": 4638
         },
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 2472
+          "value": 2588
+        },
+        {
+          "name": "『OUN』Biba⟡Pirat",
+          "clan": "Ukraine",
+          "value": 2279
         },
         {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
           "value": 2275
-        },
-        {
-          "name": "OUN | Demchezz",
-          "clan": "Ukraine",
-          "value": 2108
         }
       ],
       "topTrophies": [
@@ -151,24 +151,24 @@
           "value": 720
         },
         {
+          "name": "FatPanda",
+          "clan": "Ukraine",
+          "value": 560
+        },
+        {
           "name": "GGLOLTOP1 亗 OUN",
           "clan": "Ukraine",
-          "value": 286
+          "value": 326
         },
         {
           "name": "OUN I STALKER",
           "clan": "Ukraine",
-          "value": 202
+          "value": 212
         },
         {
           "name": "OUN亗Лолокошко",
           "clan": "Ukraine",
           "value": 160
-        },
-        {
-          "name": "OUN / VoidClaw",
-          "clan": "Ukraine",
-          "value": 40
         }
       ]
     },
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 29644,
+      "donations": 29948,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -232,9 +232,9 @@
           "value": 92
         },
         {
-          "name": "p_Limb",
+          "name": "Dim@s",
           "clan": "Символ Життя",
-          "value": 28
+          "value": 80
         }
       ]
     },
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 40006,
+      "donations": 40228,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -279,9 +279,24 @@
       ],
       "topTrophies": [
         {
+          "name": "PasKuda",
+          "clan": "[AzOv]_UA._.",
+          "value": 28
+        },
+        {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
           "value": 26
+        },
+        {
+          "name": "Сталь",
+          "clan": "[AzOv]_UA._.",
+          "value": 26
+        },
+        {
+          "name": "♡■☆Walkiria♡¥♧",
+          "clan": "[AzOv]_UA._.",
+          "value": 8
         }
       ]
     }
