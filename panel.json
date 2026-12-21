@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T10:42:02Z",
-  "donations": 96606,
+  "updated": "2026-12-21T11:42:02Z",
+  "donations": 96958,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -30,7 +30,7 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 2950
+      "value": 2952
     },
     {
       "name": "OUN┃Mr.Kostul",
@@ -59,7 +59,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 28612,
+      "donations": 28700,
       "warStreak": 11,
       "roles": {
         "admin": 31,
@@ -99,7 +99,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 46,
-      "donations": 28728,
+      "donations": 28822,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -130,7 +130,7 @@
         {
           "name": "TEXAS",
           "clan": "Символ Життя",
-          "value": 1635
+          "value": 1682
         }
       ],
       "topTrophies": []
@@ -139,7 +139,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 39266,
+      "donations": 39436,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -161,7 +161,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 2950
+          "value": 2952
         },
         {
           "name": "_AntRD_",
