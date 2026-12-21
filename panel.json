@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-21T17:12:15Z",
-  "donations": 98547,
+  "updated": "2026-12-21T18:42:05Z",
+  "donations": 101479,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
       "value": 6901
+    },
+    {
+      "name": "OUN / VoidClaw",
+      "clan": "Ukraine",
+      "value": 5503
     },
     {
       "name": "NoMercy",
@@ -20,12 +25,7 @@
     {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
-      "value": 4208
-    },
-    {
-      "name": "OUN / VoidClaw",
-      "clan": "Ukraine",
-      "value": 4206
+      "value": 4518
     },
     {
       "name": "mark",
@@ -55,9 +55,54 @@
   ],
   "topTrophies": [
     {
+      "name": "OUN | Demchezz",
+      "clan": "Ukraine",
+      "value": 720
+    },
+    {
+      "name": "GGLOLTOP1 亗 OUN",
+      "clan": "Ukraine",
+      "value": 286
+    },
+    {
+      "name": "OUN•Morti25",
+      "clan": "Символ Життя",
+      "value": 261
+    },
+    {
       "name": "OUN[DARK_M1SHA]",
       "clan": "Символ Життя",
-      "value": 29
+      "value": 227
+    },
+    {
+      "name": "OUN I STALKER",
+      "clan": "Ukraine",
+      "value": 202
+    },
+    {
+      "name": "OUN亗Лолокошко",
+      "clan": "Ukraine",
+      "value": 160
+    },
+    {
+      "name": "TEXAS",
+      "clan": "Символ Життя",
+      "value": 151
+    },
+    {
+      "name": "OUN/K9",
+      "clan": "Символ Життя",
+      "value": 92
+    },
+    {
+      "name": "OUN / VoidClaw",
+      "clan": "Ukraine",
+      "value": 40
+    },
+    {
+      "name": "p_Limb",
+      "clan": "Символ Життя",
+      "value": 28
     }
   ],
   "clans": [
@@ -65,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 29112,
+      "donations": 31829,
       "warStreak": 11,
       "roles": {
         "admin": 31,
@@ -74,14 +119,14 @@
       },
       "topDonors": [
         {
-          "name": "OUN┃Kostul",
-          "clan": "Ukraine",
-          "value": 4208
-        },
-        {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 4206
+          "value": 5503
+        },
+        {
+          "name": "OUN┃Kostul",
+          "clan": "Ukraine",
+          "value": 4518
         },
         {
           "name": "OUN | Nikita",
@@ -94,18 +139,44 @@
           "value": 2275
         },
         {
-          "name": "『OUN』Biba⟡Pirat",
+          "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 2097
+          "value": 2108
         }
       ],
-      "topTrophies": []
+      "topTrophies": [
+        {
+          "name": "OUN | Demchezz",
+          "clan": "Ukraine",
+          "value": 720
+        },
+        {
+          "name": "GGLOLTOP1 亗 OUN",
+          "clan": "Ukraine",
+          "value": 286
+        },
+        {
+          "name": "OUN I STALKER",
+          "clan": "Ukraine",
+          "value": 202
+        },
+        {
+          "name": "OUN亗Лолокошко",
+          "clan": "Ukraine",
+          "value": 160
+        },
+        {
+          "name": "OUN / VoidClaw",
+          "clan": "Ukraine",
+          "value": 40
+        }
+      ]
     },
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 29429,
+      "donations": 29644,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -141,9 +212,29 @@
       ],
       "topTrophies": [
         {
+          "name": "OUN•Morti25",
+          "clan": "Символ Життя",
+          "value": 261
+        },
+        {
           "name": "OUN[DARK_M1SHA]",
           "clan": "Символ Життя",
-          "value": 29
+          "value": 227
+        },
+        {
+          "name": "TEXAS",
+          "clan": "Символ Життя",
+          "value": 151
+        },
+        {
+          "name": "OUN/K9",
+          "clan": "Символ Життя",
+          "value": 92
+        },
+        {
+          "name": "p_Limb",
+          "clan": "Символ Життя",
+          "value": 28
         }
       ]
     },
@@ -186,7 +277,13 @@
           "value": 2499
         }
       ],
-      "topTrophies": []
+      "topTrophies": [
+        {
+          "name": "一ＣＬムＳＨ一",
+          "clan": "[AzOv]_UA._.",
+          "value": 26
+        }
+      ]
     }
   ]
 }
