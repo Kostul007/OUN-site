@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T19:42:03Z",
-  "donations": 102847,
+  "updated": "2026-12-21T20:12:02Z",
+  "donations": 103175,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -55,14 +55,14 @@
   ],
   "topTrophies": [
     {
+      "name": "FatPanda",
+      "clan": "Ukraine",
+      "value": 728
+    },
+    {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
       "value": 720
-    },
-    {
-      "name": "FatPanda",
-      "clan": "Ukraine",
-      "value": 560
     },
     {
       "name": "GGLOLTOP1 亗 OUN",
@@ -85,24 +85,24 @@
       "value": 212
     },
     {
+      "name": "TEXAS",
+      "clan": "Символ Життя",
+      "value": 173
+    },
+    {
       "name": "OUN亗Лолокошко",
       "clan": "Ukraine",
       "value": 160
     },
     {
-      "name": "TEXAS",
+      "name": "meliodas",
       "clan": "Символ Життя",
-      "value": 151
+      "value": 148
     },
     {
       "name": "ЖиВу_БеЗ_сТрАХа",
       "clan": "Ukraine",
       "value": 126
-    },
-    {
-      "name": "OUN/K9",
-      "clan": "Символ Життя",
-      "value": 92
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 32671,
+      "donations": 32916,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -136,24 +136,24 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 2279
+          "value": 2404
         },
         {
-          "name": "OUN | OneMoment",
+          "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 2275
+          "value": 2292
         }
       ],
       "topTrophies": [
         {
+          "name": "FatPanda",
+          "clan": "Ukraine",
+          "value": 728
+        },
+        {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
           "value": 720
-        },
-        {
-          "name": "FatPanda",
-          "clan": "Ukraine",
-          "value": 560
         },
         {
           "name": "GGLOLTOP1 亗 OUN",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 29948,
+      "donations": 30031,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -224,17 +224,17 @@
         {
           "name": "TEXAS",
           "clan": "Символ Життя",
-          "value": 151
+          "value": 173
+        },
+        {
+          "name": "meliodas",
+          "clan": "Символ Життя",
+          "value": 148
         },
         {
           "name": "OUN/K9",
           "clan": "Символ Життя",
           "value": 92
-        },
-        {
-          "name": "Dim@s",
-          "clan": "Символ Життя",
-          "value": 80
         }
       ]
     },
@@ -294,9 +294,14 @@
           "value": 26
         },
         {
-          "name": "♡■☆Walkiria♡¥♧",
+          "name": "DenSer",
           "clan": "[AzOv]_UA._.",
-          "value": 8
+          "value": 19
+        },
+        {
+          "name": "mark",
+          "clan": "[AzOv]_UA._.",
+          "value": 14
         }
       ]
     }
