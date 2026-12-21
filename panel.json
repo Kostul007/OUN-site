@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T22:12:05Z",
-  "donations": 104383,
+  "updated": "2026-12-21T23:12:03Z",
+  "donations": 106284,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -25,7 +25,7 @@
     {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
-      "value": 4696
+      "value": 4866
     },
     {
       "name": "mark",
@@ -43,14 +43,14 @@
       "value": 2735
     },
     {
+      "name": "OUN | Nikita",
+      "clan": "Ukraine",
+      "value": 2733
+    },
+    {
       "name": "OUN┃Mr.Kostul",
       "clan": "Символ Життя",
       "value": 2726
-    },
-    {
-      "name": "OUN | Nikita",
-      "clan": "Ukraine",
-      "value": 2588
     }
   ],
   "topTrophies": [
@@ -63,6 +63,16 @@
       "name": "FatPanda",
       "clan": "Ukraine",
       "value": 728
+    },
+    {
+      "name": "『OUN』Biba⟡Pirat",
+      "clan": "Ukraine",
+      "value": 588
+    },
+    {
+      "name": "OUN | VLAD",
+      "clan": "Ukraine",
+      "value": 523
     },
     {
       "name": "mark",
@@ -90,19 +100,9 @@
       "value": 271
     },
     {
-      "name": "『OUN』Biba⟡Pirat",
-      "clan": "Ukraine",
-      "value": 250
-    },
-    {
       "name": "OUN[DARK_M1SHA]",
       "clan": "Символ Життя",
       "value": 227
-    },
-    {
-      "name": "TEXAS",
-      "clan": "Символ Життя",
-      "value": 213
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 33168,
+      "donations": 34855,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -126,22 +126,22 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 4696
+          "value": 4866
         },
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 2588
-        },
-        {
-          "name": "『OUN』Biba⟡Pirat",
-          "clan": "Ukraine",
-          "value": 2487
+          "value": 2733
         },
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 2292
+          "value": 2647
+        },
+        {
+          "name": "『OUN』Biba⟡Pirat",
+          "clan": "Ukraine",
+          "value": 2502
         }
       ],
       "topTrophies": [
@@ -156,19 +156,19 @@
           "value": 728
         },
         {
+          "name": "『OUN』Biba⟡Pirat",
+          "clan": "Ukraine",
+          "value": 588
+        },
+        {
+          "name": "OUN | VLAD",
+          "clan": "Ukraine",
+          "value": 523
+        },
+        {
           "name": "OUN I STALKER",
           "clan": "Ukraine",
           "value": 371
-        },
-        {
-          "name": "GGLOLTOP1 亗 OUN",
-          "clan": "Ukraine",
-          "value": 326
-        },
-        {
-          "name": "『OUN』Biba⟡Pirat",
-          "clan": "Ukraine",
-          "value": 250
         }
       ]
     },
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 30199,
+      "donations": 30365,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -232,9 +232,9 @@
           "value": 213
         },
         {
-          "name": "meliodas",
+          "name": "OUN/Sherlock",
           "clan": "Символ Життя",
-          "value": 148
+          "value": 164
         }
       ]
     },
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 41016,
+      "donations": 41064,
       "warStreak": 12,
       "roles": {
         "leader": 1,
