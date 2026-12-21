@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T20:12:02Z",
-  "donations": 103175,
+  "updated": "2026-12-21T21:12:10Z",
+  "donations": 103890,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -25,17 +25,22 @@
     {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
-      "value": 4638
+      "value": 4696
     },
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 3077
+      "value": 3144
     },
     {
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
       "value": 2760
+    },
+    {
+      "name": "_AntRD_",
+      "clan": "[AzOv]_UA._.",
+      "value": 2735
     },
     {
       "name": "OUN┃Mr.Kostul",
@@ -46,11 +51,6 @@
       "name": "OUN | Nikita",
       "clan": "Ukraine",
       "value": 2588
-    },
-    {
-      "name": "_AntRD_",
-      "clan": "[AzOv]_UA._.",
-      "value": 2585
     }
   ],
   "topTrophies": [
@@ -65,9 +65,19 @@
       "value": 720
     },
     {
+      "name": "OUN I STALKER",
+      "clan": "Ukraine",
+      "value": 363
+    },
+    {
       "name": "GGLOLTOP1 亗 OUN",
       "clan": "Ukraine",
       "value": 326
+    },
+    {
+      "name": "aiko",
+      "clan": "Символ Життя",
+      "value": 307
     },
     {
       "name": "OUN•Morti25",
@@ -75,34 +85,24 @@
       "value": 261
     },
     {
+      "name": "mark",
+      "clan": "[AzOv]_UA._.",
+      "value": 254
+    },
+    {
+      "name": "『OUN』Biba⟡Pirat",
+      "clan": "Ukraine",
+      "value": 250
+    },
+    {
       "name": "OUN[DARK_M1SHA]",
       "clan": "Символ Життя",
       "value": 227
     },
     {
-      "name": "OUN I STALKER",
-      "clan": "Ukraine",
-      "value": 212
-    },
-    {
       "name": "TEXAS",
       "clan": "Символ Життя",
       "value": 173
-    },
-    {
-      "name": "OUN亗Лолокошко",
-      "clan": "Ukraine",
-      "value": 160
-    },
-    {
-      "name": "meliodas",
-      "clan": "Символ Життя",
-      "value": 148
-    },
-    {
-      "name": "ЖиВу_БеЗ_сТрАХа",
-      "clan": "Ukraine",
-      "value": 126
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 32916,
+      "donations": 33168,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -126,7 +126,7 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 4638
+          "value": 4696
         },
         {
           "name": "OUN | Nikita",
@@ -136,7 +136,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 2404
+          "value": 2487
         },
         {
           "name": "OUN | Demchezz",
@@ -156,19 +156,19 @@
           "value": 720
         },
         {
+          "name": "OUN I STALKER",
+          "clan": "Ukraine",
+          "value": 363
+        },
+        {
           "name": "GGLOLTOP1 亗 OUN",
           "clan": "Ukraine",
           "value": 326
         },
         {
-          "name": "OUN I STALKER",
+          "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 212
-        },
-        {
-          "name": "OUN亗Лолокошко",
-          "clan": "Ukraine",
-          "value": 160
+          "value": 250
         }
       ]
     },
@@ -212,6 +212,11 @@
       ],
       "topTrophies": [
         {
+          "name": "aiko",
+          "clan": "Символ Життя",
+          "value": 307
+        },
+        {
           "name": "OUN•Morti25",
           "clan": "Символ Життя",
           "value": 261
@@ -230,11 +235,6 @@
           "name": "meliodas",
           "clan": "Символ Життя",
           "value": 148
-        },
-        {
-          "name": "OUN/K9",
-          "clan": "Символ Життя",
-          "value": 92
         }
       ]
     },
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 40228,
+      "donations": 40691,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -264,12 +264,12 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 3077
+          "value": 3144
         },
         {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
-          "value": 2585
+          "value": 2735
         },
         {
           "name": "@_@",
@@ -278,6 +278,11 @@
         }
       ],
       "topTrophies": [
+        {
+          "name": "mark",
+          "clan": "[AzOv]_UA._.",
+          "value": 254
+        },
         {
           "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
@@ -297,11 +302,6 @@
           "name": "DenSer",
           "clan": "[AzOv]_UA._.",
           "value": 19
-        },
-        {
-          "name": "mark",
-          "clan": "[AzOv]_UA._.",
-          "value": 14
         }
       ]
     }
