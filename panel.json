@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T21:12:10Z",
-  "donations": 103890,
+  "updated": "2026-12-21T22:12:05Z",
+  "donations": 104383,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 6901
+      "value": 6941
     },
     {
       "name": "OUN / VoidClaw",
@@ -30,7 +30,7 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 3144
+      "value": 3217
     },
     {
       "name": "OUN┃Mr.Kostul 3",
@@ -55,19 +55,24 @@
   ],
   "topTrophies": [
     {
+      "name": "OUN | Demchezz",
+      "clan": "Ukraine",
+      "value": 731
+    },
+    {
       "name": "FatPanda",
       "clan": "Ukraine",
       "value": 728
     },
     {
-      "name": "OUN | Demchezz",
-      "clan": "Ukraine",
-      "value": 720
+      "name": "mark",
+      "clan": "[AzOv]_UA._.",
+      "value": 494
     },
     {
       "name": "OUN I STALKER",
       "clan": "Ukraine",
-      "value": 363
+      "value": 371
     },
     {
       "name": "GGLOLTOP1 亗 OUN",
@@ -82,12 +87,7 @@
     {
       "name": "OUN•Morti25",
       "clan": "Символ Життя",
-      "value": 261
-    },
-    {
-      "name": "mark",
-      "clan": "[AzOv]_UA._.",
-      "value": 254
+      "value": 271
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -102,7 +102,7 @@
     {
       "name": "TEXAS",
       "clan": "Символ Життя",
-      "value": 173
+      "value": 213
     }
   ],
   "clans": [
@@ -146,19 +146,19 @@
       ],
       "topTrophies": [
         {
+          "name": "OUN | Demchezz",
+          "clan": "Ukraine",
+          "value": 731
+        },
+        {
           "name": "FatPanda",
           "clan": "Ukraine",
           "value": 728
         },
         {
-          "name": "OUN | Demchezz",
-          "clan": "Ukraine",
-          "value": 720
-        },
-        {
           "name": "OUN I STALKER",
           "clan": "Ukraine",
-          "value": 363
+          "value": 371
         },
         {
           "name": "GGLOLTOP1 亗 OUN",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 30031,
+      "donations": 30199,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -207,7 +207,7 @@
         {
           "name": "TEXAS",
           "clan": "Символ Життя",
-          "value": 1789
+          "value": 1819
         }
       ],
       "topTrophies": [
@@ -219,7 +219,7 @@
         {
           "name": "OUN•Morti25",
           "clan": "Символ Життя",
-          "value": 261
+          "value": 271
         },
         {
           "name": "OUN[DARK_M1SHA]",
@@ -229,7 +229,7 @@
         {
           "name": "TEXAS",
           "clan": "Символ Життя",
-          "value": 173
+          "value": 213
         },
         {
           "name": "meliodas",
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 40691,
+      "donations": 41016,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -254,7 +254,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 6901
+          "value": 6941
         },
         {
           "name": "NoMercy",
@@ -264,7 +264,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 3144
+          "value": 3217
         },
         {
           "name": "_AntRD_",
@@ -281,7 +281,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 254
+          "value": 494
         },
         {
           "name": "PasKuda",
