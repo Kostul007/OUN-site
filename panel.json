@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T15:42:03Z",
-  "donations": 97955,
+  "updated": "2026-12-21T16:42:05Z",
+  "donations": 98276,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -58,12 +58,12 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 40,
-      "donations": 28872,
+      "members": 39,
+      "donations": 29110,
       "warStreak": 11,
       "roles": {
         "admin": 31,
-        "coLeader": 8,
+        "coLeader": 7,
         "leader": 1
       },
       "topDonors": [
@@ -80,7 +80,7 @@
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 2437
+          "value": 2472
         },
         {
           "name": "OUN | OneMoment",
@@ -90,7 +90,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 2005
+          "value": 2097
         }
       ],
       "topTrophies": []
@@ -99,7 +99,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 29274,
+      "donations": 29357,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
