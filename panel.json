@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T14:42:05Z",
-  "donations": 97316,
+  "updated": "2026-12-21T15:42:03Z",
+  "donations": 97955,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -30,7 +30,7 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 2952
+      "value": 3077
     },
     {
       "name": "OUN┃Mr.Kostul",
@@ -50,7 +50,7 @@
     {
       "name": "@_@",
       "clan": "[AzOv]_UA._.",
-      "value": 2444
+      "value": 2499
     }
   ],
   "topTrophies": [],
@@ -98,13 +98,13 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 46,
-      "donations": 29008,
+      "members": 47,
+      "donations": 29274,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
         "leader": 1,
-        "admin": 33
+        "admin": 34
       },
       "topDonors": [
         {
@@ -130,7 +130,7 @@
         {
           "name": "TEXAS",
           "clan": "Символ Життя",
-          "value": 1714
+          "value": 1789
         }
       ],
       "topTrophies": []
@@ -139,7 +139,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 39436,
+      "donations": 39809,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -161,7 +161,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 2952
+          "value": 3077
         },
         {
           "name": "_AntRD_",
@@ -171,7 +171,7 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 2444
+          "value": 2499
         }
       ],
       "topTrophies": []
