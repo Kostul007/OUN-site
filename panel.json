@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T03:42:03Z",
-  "donations": 95465,
+  "updated": "2026-12-21T04:42:04Z",
+  "donations": 95772,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -48,16 +48,16 @@
       "value": 2585
     },
     {
-      "name": "OUN | Nikita",
-      "clan": "Ukraine",
-      "value": 2407
+      "name": "@_@",
+      "clan": "[AzOv]_UA._.",
+      "value": 2444
     }
   ],
   "topTrophies": [
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1344
+      "value": 1357
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -72,7 +72,7 @@
     {
       "name": "OUN | VORTEX◼️",
       "clan": "Ukraine",
-      "value": 1080
+      "value": 1101
     },
     {
       "name": "Сталь",
@@ -85,14 +85,14 @@
       "value": 914
     },
     {
+      "name": "OUN┃Mr.Kostul 3",
+      "clan": "Символ Життя",
+      "value": 871
+    },
+    {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
       "value": 857
-    },
-    {
-      "name": "OUN┃Mr.Kostul 3",
-      "clan": "Символ Життя",
-      "value": 845
     },
     {
       "name": "tenico_mi",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 28430,
+      "donations": 28494,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -148,7 +148,7 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1344
+          "value": 1357
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -163,7 +163,7 @@
         {
           "name": "OUN | VORTEX◼️",
           "clan": "Ukraine",
-          "value": 1080
+          "value": 1101
         },
         {
           "name": "FatPanda",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 46,
-      "donations": 28234,
+      "donations": 28317,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
@@ -214,7 +214,7 @@
         {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
-          "value": 845
+          "value": 871
         },
         {
           "name": "OUN/K9",
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 38801,
+      "donations": 38961,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -274,7 +274,7 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 2349
+          "value": 2444
         }
       ],
       "topTrophies": [
