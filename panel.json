@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T20:12:08Z",
-  "donations": 118231,
+  "updated": "2026-12-22T21:12:05Z",
+  "donations": 118642,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -10,7 +10,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 5826
+      "value": 5975
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -30,7 +30,7 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 3618
+      "value": 3620
     },
     {
       "name": "OUN | Nikita",
@@ -40,7 +40,7 @@
     {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
-      "value": 3123
+      "value": 3153
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -65,14 +65,14 @@
       "value": 1145
     },
     {
+      "name": "『OUN』Biba⟡Pirat",
+      "clan": "Ukraine",
+      "value": 780
+    },
+    {
       "name": "FatPanda",
       "clan": "Ukraine",
       "value": 744
-    },
-    {
-      "name": "『OUN』Biba⟡Pirat",
-      "clan": "Ukraine",
-      "value": 740
     },
     {
       "name": "UKG •REQUIEM•",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 41011,
+      "donations": 41217,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -121,7 +121,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 5826
+          "value": 5975
         },
         {
           "name": "OUN┃Kostul",
@@ -136,7 +136,7 @@
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 3123
+          "value": 3153
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -156,14 +156,14 @@
           "value": 1145
         },
         {
+          "name": "『OUN』Biba⟡Pirat",
+          "clan": "Ukraine",
+          "value": 780
+        },
+        {
           "name": "FatPanda",
           "clan": "Ukraine",
           "value": 744
-        },
-        {
-          "name": "『OUN』Biba⟡Pirat",
-          "clan": "Ukraine",
-          "value": 740
         },
         {
           "name": "OUN | Demchezz",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 33279,
+      "donations": 33446,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 43941,
+      "donations": 43979,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -265,7 +265,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 3618
+          "value": 3620
         },
         {
           "name": "@_@",
