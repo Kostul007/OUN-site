@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T06:42:05Z",
-  "donations": 108253,
+  "updated": "2026-12-22T07:42:04Z",
+  "donations": 108513,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -18,14 +18,14 @@
       "value": 4983
     },
     {
+      "name": "OUN┃Kostul",
+      "clan": "Ukraine",
+      "value": 4960
+    },
+    {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
       "value": 4952
-    },
-    {
-      "name": "OUN┃Kostul",
-      "clan": "Ukraine",
-      "value": 4866
     },
     {
       "name": "mark",
@@ -85,6 +85,11 @@
       "value": 371
     },
     {
+      "name": "OUN / VoidClaw",
+      "clan": "Ukraine",
+      "value": 337
+    },
+    {
       "name": "aiko",
       "clan": "Символ Життя",
       "value": 336
@@ -98,11 +103,6 @@
       "name": "OUN•Morti25",
       "clan": "Символ Життя",
       "value": 271
-    },
-    {
-      "name": "OUN[DARK_M1SHA]",
-      "clan": "Символ Життя",
-      "value": 227
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 36549,
+      "donations": 36739,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -126,7 +126,7 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 4866
+          "value": 4960
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -176,8 +176,8 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 30495,
-      "warStreak": 5,
+      "donations": 30513,
+      "warStreak": 6,
       "roles": {
         "coLeader": 12,
         "leader": 1,
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 41209,
+      "donations": 41261,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -275,7 +275,7 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 2499
+          "value": 2501
         }
       ],
       "topTrophies": [
@@ -283,6 +283,11 @@
           "name": "mark",
           "clan": "[AzOv]_UA._.",
           "value": 494
+        },
+        {
+          "name": "ловерлорд",
+          "clan": "[AzOv]_UA._.",
+          "value": 164
         },
         {
           "name": "JustQyu",
@@ -295,14 +300,9 @@
           "value": 40
         },
         {
-          "name": "PasKuda",
+          "name": "Positiv",
           "clan": "[AzOv]_UA._.",
-          "value": 28
-        },
-        {
-          "name": "一ＣＬムＳＨ一",
-          "clan": "[AzOv]_UA._.",
-          "value": 26
+          "value": 29
         }
       ]
     }
