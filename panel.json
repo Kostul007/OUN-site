@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T04:42:03Z",
-  "donations": 108223,
+  "updated": "2026-12-22T05:42:05Z",
+  "donations": 108253,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -57,17 +57,17 @@
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1092
+      "value": 1104
+    },
+    {
+      "name": "FatPanda",
+      "clan": "Ukraine",
+      "value": 744
     },
     {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
       "value": 731
-    },
-    {
-      "name": "FatPanda",
-      "clan": "Ukraine",
-      "value": 728
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -148,17 +148,17 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1092
+          "value": 1104
+        },
+        {
+          "name": "FatPanda",
+          "clan": "Ukraine",
+          "value": 744
         },
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
           "value": 731
-        },
-        {
-          "name": "FatPanda",
-          "clan": "Ukraine",
-          "value": 728
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 30465,
+      "donations": 30495,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
