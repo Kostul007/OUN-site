@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T16:42:10Z",
-  "donations": 115390,
+  "updated": "2026-12-22T17:12:03Z",
+  "donations": 115660,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 39098,
+      "donations": 39240,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 43292,
+      "donations": 43420,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -289,14 +289,14 @@
           "value": 481
         },
         {
+          "name": "\"-,ZEUS,-\"",
+          "clan": "[AzOv]_UA._.",
+          "value": 219
+        },
+        {
           "name": "ловерлорд",
           "clan": "[AzOv]_UA._.",
           "value": 191
-        },
-        {
-          "name": "\"-,ZEUS,-\"",
-          "clan": "[AzOv]_UA._.",
-          "value": 88
         },
         {
           "name": "PasKuda",
