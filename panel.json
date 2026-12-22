@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T03:42:04Z",
-  "donations": 108096,
+  "updated": "2026-12-22T04:42:03Z",
+  "donations": 108223,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -38,6 +38,11 @@
       "value": 2784
     },
     {
+      "name": "OUN | Nikita",
+      "clan": "Ukraine",
+      "value": 2763
+    },
+    {
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
       "value": 2761
@@ -46,18 +51,13 @@
       "name": "_AntRD_",
       "clan": "[AzOv]_UA._.",
       "value": 2735
-    },
-    {
-      "name": "OUN | Nikita",
-      "clan": "Ukraine",
-      "value": 2733
     }
   ],
   "topTrophies": [
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1083
+      "value": 1092
     },
     {
       "name": "OUN | Demchezz",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 36519,
+      "donations": 36549,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -136,7 +136,7 @@
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 2733
+          "value": 2763
         },
         {
           "name": "OUN | Demchezz",
@@ -148,7 +148,7 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1083
+          "value": 1092
         },
         {
           "name": "OUN | Demchezz",
@@ -175,13 +175,14 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 47,
+      "members": 48,
       "donations": 30465,
       "warStreak": 5,
       "roles": {
         "coLeader": 12,
         "leader": 1,
-        "admin": 34
+        "admin": 34,
+        "member": 1
       },
       "topDonors": [
         {
@@ -242,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 41112,
+      "donations": 41209,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -284,6 +285,16 @@
           "value": 494
         },
         {
+          "name": "JustQyu",
+          "clan": "[AzOv]_UA._.",
+          "value": 62
+        },
+        {
+          "name": "Bellion",
+          "clan": "[AzOv]_UA._.",
+          "value": 40
+        },
+        {
           "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
           "value": 28
@@ -292,16 +303,6 @@
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
           "value": 26
-        },
-        {
-          "name": "Сталь",
-          "clan": "[AzOv]_UA._.",
-          "value": 26
-        },
-        {
-          "name": "DenSer",
-          "clan": "[AzOv]_UA._.",
-          "value": 19
         }
       ]
     }
