@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T09:12:04Z",
-  "donations": 110434,
+  "updated": "2026-12-22T10:12:10Z",
+  "donations": 111302,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -10,7 +10,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 5717
+      "value": 5795
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -30,7 +30,7 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 3217
+      "value": 3284
     },
     {
       "name": "OUN┃Mr.Kostul",
@@ -40,7 +40,7 @@
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 2784
+      "value": 2788
     },
     {
       "name": "OUN | Nikita",
@@ -70,14 +70,14 @@
       "value": 731
     },
     {
+      "name": "OUN / VoidClaw",
+      "clan": "Ukraine",
+      "value": 680
+    },
+    {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
       "value": 668
-    },
-    {
-      "name": "OUN / VoidClaw",
-      "clan": "Ukraine",
-      "value": 534
     },
     {
       "name": "mark",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 37395,
+      "donations": 37855,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -121,7 +121,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 5717
+          "value": 5795
         },
         {
           "name": "OUN┃Kostul",
@@ -131,7 +131,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 2784
+          "value": 2788
         },
         {
           "name": "OUN | Nikita",
@@ -161,14 +161,14 @@
           "value": 731
         },
         {
+          "name": "OUN / VoidClaw",
+          "clan": "Ukraine",
+          "value": 680
+        },
+        {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
           "value": 668
-        },
-        {
-          "name": "OUN / VoidClaw",
-          "clan": "Ukraine",
-          "value": 534
         }
       ]
     },
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 31590,
+      "donations": 31881,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
@@ -207,7 +207,7 @@
         {
           "name": "TEXAS",
           "clan": "Символ Життя",
-          "value": 1819
+          "value": 1836
         }
       ],
       "topTrophies": [
@@ -227,14 +227,14 @@
           "value": 271
         },
         {
-          "name": "OUN[DARK_M1SHA]",
+          "name": "OUN/Sherlock",
           "clan": "Символ Життя",
           "value": 227
         },
         {
-          "name": "TEXAS",
+          "name": "OUN[DARK_M1SHA]",
           "clan": "Символ Життя",
-          "value": 213
+          "value": 227
         }
       ]
     },
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 41449,
+      "donations": 41566,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -264,17 +264,17 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 3217
+          "value": 3284
+        },
+        {
+          "name": "@_@",
+          "clan": "[AzOv]_UA._.",
+          "value": 2739
         },
         {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
           "value": 2735
-        },
-        {
-          "name": "@_@",
-          "clan": "[AzOv]_UA._.",
-          "value": 2689
         }
       ],
       "topTrophies": [
@@ -289,14 +289,14 @@
           "value": 164
         },
         {
+          "name": "JustQyu",
+          "clan": "[AzOv]_UA._.",
+          "value": 92
+        },
+        {
           "name": "\"-,ZEUS,-\"",
           "clan": "[AzOv]_UA._.",
           "value": 88
-        },
-        {
-          "name": "JustQyu",
-          "clan": "[AzOv]_UA._.",
-          "value": 62
         },
         {
           "name": "Bellion",
