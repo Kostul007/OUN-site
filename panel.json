@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T01:42:03Z",
-  "donations": 108008,
+  "updated": "2026-12-22T02:42:02Z",
+  "donations": 108080,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -85,14 +85,14 @@
       "value": 371
     },
     {
+      "name": "aiko",
+      "clan": "Символ Життя",
+      "value": 336
+    },
+    {
       "name": "GGLOLTOP1 亗 OUN",
       "clan": "Ukraine",
       "value": 326
-    },
-    {
-      "name": "aiko",
-      "clan": "Символ Життя",
-      "value": 307
     },
     {
       "name": "OUN•Morti25",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 36447,
+      "donations": 36519,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -214,7 +214,7 @@
         {
           "name": "aiko",
           "clan": "Символ Життя",
-          "value": 307
+          "value": 336
         },
         {
           "name": "OUN•Morti25",
