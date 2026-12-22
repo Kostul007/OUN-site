@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T17:12:03Z",
-  "donations": 115660,
+  "updated": "2026-12-22T18:42:02Z",
+  "donations": 117229,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -10,7 +10,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 5796
+      "value": 5826
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -35,7 +35,7 @@
     {
       "name": "OUN | Nikita",
       "clan": "Ukraine",
-      "value": 3045
+      "value": 3336
     },
     {
       "name": "@_@",
@@ -43,14 +43,14 @@
       "value": 2968
     },
     {
-      "name": "『OUN』Biba⟡Pirat",
+      "name": "OUN | OneMoment",
       "clan": "Ukraine",
-      "value": 2867
+      "value": 2916
     },
     {
-      "name": "_AntRD_",
-      "clan": "[AzOv]_UA._.",
-      "value": 2812
+      "name": "OUN | Demchezz",
+      "clan": "Ukraine",
+      "value": 2899
     }
   ],
   "topTrophies": [
@@ -62,12 +62,17 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 891
+      "value": 1105
     },
     {
       "name": "FatPanda",
       "clan": "Ukraine",
       "value": 744
+    },
+    {
+      "name": "UKG •REQUIEM•",
+      "clan": "Символ Життя",
+      "value": 733
     },
     {
       "name": "OUN | Demchezz",
@@ -98,11 +103,6 @@
       "name": "OUN/Sherlock",
       "clan": "Символ Життя",
       "value": 405
-    },
-    {
-      "name": "OUN I STALKER",
-      "clan": "Ukraine",
-      "value": 404
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 39240,
+      "donations": 40418,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -121,7 +121,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 5796
+          "value": 5826
         },
         {
           "name": "OUN┃Kostul",
@@ -131,17 +131,17 @@
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 3045
-        },
-        {
-          "name": "『OUN』Biba⟡Pirat",
-          "clan": "Ukraine",
-          "value": 2867
+          "value": 3336
         },
         {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
-          "value": 2765
+          "value": 2916
+        },
+        {
+          "name": "OUN | Demchezz",
+          "clan": "Ukraine",
+          "value": 2899
         }
       ],
       "topTrophies": [
@@ -153,7 +153,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 891
+          "value": 1105
         },
         {
           "name": "FatPanda",
@@ -175,11 +175,12 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 47,
-      "donations": 33000,
+      "members": 48,
+      "donations": 33087,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
+        "member": 1,
         "leader": 1,
         "admin": 34
       },
@@ -212,6 +213,11 @@
       ],
       "topTrophies": [
         {
+          "name": "UKG •REQUIEM•",
+          "clan": "Символ Життя",
+          "value": 733
+        },
+        {
           "name": "Dim@s",
           "clan": "Символ Життя",
           "value": 475
@@ -227,14 +233,9 @@
           "value": 365
         },
         {
-          "name": "OUN•Morti25",
+          "name": "p_Limb",
           "clan": "Символ Життя",
-          "value": 271
-        },
-        {
-          "name": "Arsen-2",
-          "clan": "Символ Життя",
-          "value": 232
+          "value": 278
         }
       ]
     },
@@ -242,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 43420,
+      "donations": 43724,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -291,7 +292,7 @@
         {
           "name": "\"-,ZEUS,-\"",
           "clan": "[AzOv]_UA._.",
-          "value": 219
+          "value": 243
         },
         {
           "name": "ловерлорд",
@@ -299,9 +300,9 @@
           "value": 191
         },
         {
-          "name": "PasKuda",
+          "name": "نهاد¶",
           "clan": "[AzOv]_UA._.",
-          "value": 75
+          "value": 78
         }
       ]
     }
