@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T10:12:10Z",
-  "donations": 111302,
+  "updated": "2026-12-22T11:12:10Z",
+  "donations": 111721,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -33,14 +33,14 @@
       "value": 3284
     },
     {
+      "name": "『OUN』Biba⟡Pirat",
+      "clan": "Ukraine",
+      "value": 2812
+    },
+    {
       "name": "OUN┃Mr.Kostul",
       "clan": "Символ Життя",
       "value": 2809
-    },
-    {
-      "name": "『OUN』Biba⟡Pirat",
-      "clan": "Ukraine",
-      "value": 2788
     },
     {
       "name": "OUN | Nikita",
@@ -57,7 +57,12 @@
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1104
+      "value": 1115
+    },
+    {
+      "name": "OUN / VoidClaw",
+      "clan": "Ukraine",
+      "value": 800
     },
     {
       "name": "FatPanda",
@@ -68,11 +73,6 @@
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
       "value": 731
-    },
-    {
-      "name": "OUN / VoidClaw",
-      "clan": "Ukraine",
-      "value": 680
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 37855,
+      "donations": 38073,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -131,7 +131,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 2788
+          "value": 2812
         },
         {
           "name": "OUN | Nikita",
@@ -148,7 +148,12 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1104
+          "value": 1115
+        },
+        {
+          "name": "OUN / VoidClaw",
+          "clan": "Ukraine",
+          "value": 800
         },
         {
           "name": "FatPanda",
@@ -161,11 +166,6 @@
           "value": 731
         },
         {
-          "name": "OUN / VoidClaw",
-          "clan": "Ukraine",
-          "value": 680
-        },
-        {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
           "value": 668
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 31881,
+      "donations": 32082,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
