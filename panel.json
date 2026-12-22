@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T23:12:03Z",
-  "donations": 106284,
+  "updated": "2026-12-22T00:42:04Z",
+  "donations": 107625,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -15,7 +15,7 @@
     {
       "name": "NoMercy",
       "clan": "[AzOv]_UA._.",
-      "value": 4981
+      "value": 4983
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -33,6 +33,11 @@
       "value": 3217
     },
     {
+      "name": "『OUN』Biba⟡Pirat",
+      "clan": "Ukraine",
+      "value": 2784
+    },
+    {
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
       "value": 2760
@@ -46,14 +51,14 @@
       "name": "OUN | Nikita",
       "clan": "Ukraine",
       "value": 2733
-    },
-    {
-      "name": "OUN┃Mr.Kostul",
-      "clan": "Символ Життя",
-      "value": 2726
     }
   ],
   "topTrophies": [
+    {
+      "name": "OUN | VLAD",
+      "clan": "Ukraine",
+      "value": 1083
+    },
     {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
@@ -67,12 +72,7 @@
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 588
-    },
-    {
-      "name": "OUN | VLAD",
-      "clan": "Ukraine",
-      "value": 523
+      "value": 668
     },
     {
       "name": "mark",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 34855,
+      "donations": 36164,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -129,6 +129,11 @@
           "value": 4866
         },
         {
+          "name": "『OUN』Biba⟡Pirat",
+          "clan": "Ukraine",
+          "value": 2784
+        },
+        {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
           "value": 2733
@@ -137,14 +142,14 @@
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
           "value": 2647
-        },
-        {
-          "name": "『OUN』Biba⟡Pirat",
-          "clan": "Ukraine",
-          "value": 2502
         }
       ],
       "topTrophies": [
+        {
+          "name": "OUN | VLAD",
+          "clan": "Ukraine",
+          "value": 1083
+        },
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
@@ -158,12 +163,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 588
-        },
-        {
-          "name": "OUN | VLAD",
-          "clan": "Ukraine",
-          "value": 523
+          "value": 668
         },
         {
           "name": "OUN I STALKER",
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 41064,
+      "donations": 41096,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -259,7 +259,7 @@
         {
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
-          "value": 4981
+          "value": 4983
         },
         {
           "name": "mark",
