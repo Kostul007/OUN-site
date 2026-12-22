@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-22T14:42:10Z",
-  "donations": 113449,
+  "updated": "2026-12-22T15:42:05Z",
+  "donations": 114320,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 6972
+      "value": 7070
     },
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 5795
+      "value": 5796
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -30,17 +30,17 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 3384
+      "value": 3540
     },
     {
       "name": "OUN | Nikita",
       "clan": "Ukraine",
-      "value": 2934
+      "value": 3045
     },
     {
       "name": "@_@",
       "clan": "[AzOv]_UA._.",
-      "value": 2886
+      "value": 2968
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 38556,
+      "donations": 38815,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -121,7 +121,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 5795
+          "value": 5796
         },
         {
           "name": "OUN┃Kostul",
@@ -131,7 +131,7 @@
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 2934
+          "value": 3045
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -232,9 +232,9 @@
           "value": 271
         },
         {
-          "name": "TEXAS",
+          "name": "Arsen-2",
           "clan": "Символ Життя",
-          "value": 228
+          "value": 232
         }
       ]
     },
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 42026,
+      "donations": 42638,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -254,7 +254,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 6972
+          "value": 7070
         },
         {
           "name": "NoMercy",
@@ -264,12 +264,12 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 3384
+          "value": 3540
         },
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 2886
+          "value": 2968
         },
         {
           "name": "_AntRD_",
@@ -284,14 +284,14 @@
           "value": 494
         },
         {
+          "name": "JustQyu",
+          "clan": "[AzOv]_UA._.",
+          "value": 281
+        },
+        {
           "name": "ловерлорд",
           "clan": "[AzOv]_UA._.",
           "value": 191
-        },
-        {
-          "name": "JustQyu",
-          "clan": "[AzOv]_UA._.",
-          "value": 92
         },
         {
           "name": "\"-,ZEUS,-\"",
