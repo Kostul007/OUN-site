@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T11:12:10Z",
-  "donations": 111721,
+  "updated": "2026-12-22T12:12:05Z",
+  "donations": 112258,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -30,7 +30,7 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 3284
+      "value": 3320
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -45,7 +45,7 @@
     {
       "name": "OUN | Nikita",
       "clan": "Ukraine",
-      "value": 2763
+      "value": 2798
     },
     {
       "name": "OUN┃Mr.Kostul 3",
@@ -57,12 +57,12 @@
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1115
+      "value": 1124
     },
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 800
+      "value": 850
     },
     {
       "name": "FatPanda",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 38073,
+      "donations": 38205,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -136,7 +136,7 @@
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 2763
+          "value": 2798
         },
         {
           "name": "OUN | Demchezz",
@@ -148,12 +148,12 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1115
+          "value": 1124
         },
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 800
+          "value": 850
         },
         {
           "name": "FatPanda",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 32082,
+      "donations": 32409,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
@@ -222,14 +222,14 @@
           "value": 336
         },
         {
+          "name": "OUN/Sherlock",
+          "clan": "Символ Життя",
+          "value": 307
+        },
+        {
           "name": "OUN•Morti25",
           "clan": "Символ Життя",
           "value": 271
-        },
-        {
-          "name": "OUN/Sherlock",
-          "clan": "Символ Життя",
-          "value": 227
         },
         {
           "name": "OUN[DARK_M1SHA]",
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 41566,
+      "donations": 41644,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -264,7 +264,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 3284
+          "value": 3320
         },
         {
           "name": "@_@",
@@ -299,9 +299,9 @@
           "value": 88
         },
         {
-          "name": "Bellion",
+          "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
-          "value": 55
+          "value": 75
         }
       ]
     }
