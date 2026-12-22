@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T12:12:05Z",
-  "donations": 112258,
+  "updated": "2026-12-22T13:12:05Z",
+  "donations": 112696,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 6941
+      "value": 6972
     },
     {
       "name": "OUN / VoidClaw",
@@ -15,7 +15,7 @@
     {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
-      "value": 5052
+      "value": 5120
     },
     {
       "name": "NoMercy",
@@ -30,12 +30,17 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 3320
+      "value": 3384
+    },
+    {
+      "name": "OUN | Nikita",
+      "clan": "Ukraine",
+      "value": 2913
     },
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 2812
+      "value": 2867
     },
     {
       "name": "OUN┃Mr.Kostul",
@@ -43,14 +48,9 @@
       "value": 2809
     },
     {
-      "name": "OUN | Nikita",
-      "clan": "Ukraine",
-      "value": 2798
-    },
-    {
-      "name": "OUN┃Mr.Kostul 3",
-      "clan": "Символ Життя",
-      "value": 2761
+      "name": "@_@",
+      "clan": "[AzOv]_UA._.",
+      "value": 2791
     }
   ],
   "topTrophies": [
@@ -62,7 +62,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 850
+      "value": 880
     },
     {
       "name": "FatPanda",
@@ -77,7 +77,7 @@
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 668
+      "value": 684
     },
     {
       "name": "mark",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 38205,
+      "donations": 38428,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -129,19 +129,19 @@
           "value": 4960
         },
         {
-          "name": "『OUN』Biba⟡Pirat",
-          "clan": "Ukraine",
-          "value": 2812
-        },
-        {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 2798
+          "value": 2913
+        },
+        {
+          "name": "『OUN』Biba⟡Pirat",
+          "clan": "Ukraine",
+          "value": 2867
         },
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 2647
+          "value": 2667
         }
       ],
       "topTrophies": [
@@ -153,7 +153,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 850
+          "value": 880
         },
         {
           "name": "FatPanda",
@@ -168,7 +168,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 668
+          "value": 684
         }
       ]
     },
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 32409,
+      "donations": 32477,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
@@ -187,7 +187,7 @@
         {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 5052
+          "value": 5120
         },
         {
           "name": "OUN┃Mr.Kostul",
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 41644,
+      "donations": 41791,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -254,7 +254,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 6941
+          "value": 6972
         },
         {
           "name": "NoMercy",
@@ -264,12 +264,12 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 3320
+          "value": 3384
         },
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 2739
+          "value": 2791
         },
         {
           "name": "_AntRD_",
@@ -286,7 +286,7 @@
         {
           "name": "ловерлорд",
           "clan": "[AzOv]_UA._.",
-          "value": 164
+          "value": 191
         },
         {
           "name": "JustQyu",
