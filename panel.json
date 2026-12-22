@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T15:42:05Z",
-  "donations": 114320,
+  "updated": "2026-12-22T16:42:10Z",
+  "donations": 115390,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 7070
+      "value": 7103
     },
     {
       "name": "OUN / VoidClaw",
@@ -30,7 +30,7 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 3540
+      "value": 3618
     },
     {
       "name": "OUN | Nikita",
@@ -48,21 +48,21 @@
       "value": 2867
     },
     {
-      "name": "OUN┃Mr.Kostul",
-      "clan": "Символ Життя",
-      "value": 2809
+      "name": "_AntRD_",
+      "clan": "[AzOv]_UA._.",
+      "value": 2812
     }
   ],
   "topTrophies": [
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1139
+      "value": 1156
     },
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 880
+      "value": 891
     },
     {
       "name": "FatPanda",
@@ -85,6 +85,11 @@
       "value": 494
     },
     {
+      "name": "JustQyu",
+      "clan": "[AzOv]_UA._.",
+      "value": 481
+    },
+    {
       "name": "Dim@s",
       "clan": "Символ Життя",
       "value": 475
@@ -98,11 +103,6 @@
       "name": "OUN I STALKER",
       "clan": "Ukraine",
       "value": 404
-    },
-    {
-      "name": "aiko",
-      "clan": "Символ Життя",
-      "value": 365
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 38815,
+      "donations": 39098,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -139,21 +139,21 @@
           "value": 2867
         },
         {
-          "name": "OUN | Demchezz",
+          "name": "OUN | OneMoment",
           "clan": "Ukraine",
-          "value": 2667
+          "value": 2765
         }
       ],
       "topTrophies": [
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1139
+          "value": 1156
         },
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 880
+          "value": 891
         },
         {
           "name": "FatPanda",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 32867,
+      "donations": 33000,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
@@ -207,7 +207,7 @@
         {
           "name": "TEXAS",
           "clan": "Символ Життя",
-          "value": 1836
+          "value": 1868
         }
       ],
       "topTrophies": [
@@ -242,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 42638,
+      "donations": 43292,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -254,7 +254,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 7070
+          "value": 7103
         },
         {
           "name": "NoMercy",
@@ -264,7 +264,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 3540
+          "value": 3618
         },
         {
           "name": "@_@",
@@ -274,7 +274,7 @@
         {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
-          "value": 2735
+          "value": 2812
         }
       ],
       "topTrophies": [
@@ -286,7 +286,7 @@
         {
           "name": "JustQyu",
           "clan": "[AzOv]_UA._.",
-          "value": 281
+          "value": 481
         },
         {
           "name": "ловерлорд",
