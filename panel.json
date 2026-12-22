@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T22:12:02Z",
-  "donations": 118971,
+  "updated": "2026-12-22T23:12:03Z",
+  "donations": 115615,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -33,14 +33,9 @@
       "value": 3670
     },
     {
-      "name": "OUN | Nikita",
-      "clan": "Ukraine",
-      "value": 3433
-    },
-    {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
-      "value": 3153
+      "value": 3212
     },
     {
       "name": "@_@",
@@ -51,6 +46,11 @@
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
       "value": 3054
+    },
+    {
+      "name": "OUN | OneMoment",
+      "clan": "Ukraine",
+      "value": 3033
     }
   ],
   "topTrophies": [
@@ -110,11 +110,12 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 41247,
+      "donations": 37879,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
-        "admin": 31,
+        "admin": 30,
+        "member": 1,
         "leader": 1
       },
       "topDonors": [
@@ -129,19 +130,19 @@
           "value": 4960
         },
         {
-          "name": "OUN | Nikita",
-          "clan": "Ukraine",
-          "value": 3433
-        },
-        {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 3153
+          "value": 3212
         },
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
           "value": 3054
+        },
+        {
+          "name": "OUN | OneMoment",
+          "clan": "Ukraine",
+          "value": 3033
         }
       ],
       "topTrophies": [
@@ -243,7 +244,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 44082,
+      "donations": 44094,
       "warStreak": 12,
       "roles": {
         "leader": 1,
