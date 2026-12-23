@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T14:42:05Z",
-  "donations": 120072,
+  "updated": "2026-12-23T15:42:03Z",
+  "donations": 120217,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -70,14 +70,14 @@
       "value": 965
     },
     {
+      "name": "OUN | Demchezz",
+      "clan": "Ukraine",
+      "value": 786
+    },
+    {
       "name": "FatPanda",
       "clan": "Ukraine",
       "value": 783
-    },
-    {
-      "name": "OUN | Demchezz",
-      "clan": "Ukraine",
-      "value": 758
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 39913,
+      "donations": 39920,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -161,14 +161,14 @@
           "value": 965
         },
         {
+          "name": "OUN | Demchezz",
+          "clan": "Ukraine",
+          "value": 786
+        },
+        {
           "name": "FatPanda",
           "clan": "Ukraine",
           "value": 783
-        },
-        {
-          "name": "OUN | Demchezz",
-          "clan": "Ukraine",
-          "value": 758
         }
       ]
     },
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 49,
-      "donations": 35358,
+      "donations": 35496,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
@@ -208,7 +208,7 @@
         {
           "name": "OUN┃Mr.Kostul 4",
           "clan": "Символ Життя",
-          "value": 1956
+          "value": 1997
         }
       ],
       "topTrophies": [
@@ -228,14 +228,14 @@
           "value": 487
         },
         {
+          "name": "OUN | Khome",
+          "clan": "Символ Життя",
+          "value": 462
+        },
+        {
           "name": "OUN/Sherlock",
           "clan": "Символ Життя",
           "value": 448
-        },
-        {
-          "name": "C1NOF",
-          "clan": "Символ Життя",
-          "value": 421
         }
       ]
     },
@@ -300,9 +300,9 @@
           "value": 336
         },
         {
-          "name": "Shadow",
+          "name": "نهاد¶",
           "clan": "[AzOv]_UA._.",
-          "value": 195
+          "value": 298
         }
       ]
     }
