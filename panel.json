@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T16:42:10Z",
-  "donations": 120533,
+  "updated": "2026-12-23T17:42:04Z",
+  "donations": 120714,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -20,7 +20,7 @@
     {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
-      "value": 5235
+      "value": 5237
     },
     {
       "name": "NoMercy",
@@ -35,7 +35,7 @@
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 3550
+      "value": 3643
     },
     {
       "name": "OUN | Demchezz",
@@ -67,7 +67,7 @@
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 965
+      "value": 978
     },
     {
       "name": "OUN | Demchezz",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 40196,
+      "donations": 40289,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -131,7 +131,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 3550
+          "value": 3643
         },
         {
           "name": "OUN | Demchezz",
@@ -158,7 +158,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 965
+          "value": 978
         },
         {
           "name": "OUN | Demchezz",
@@ -175,20 +175,19 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 49,
-      "donations": 35536,
+      "members": 48,
+      "donations": 35624,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
         "admin": 35,
-        "leader": 1,
-        "member": 1
+        "leader": 1
       },
       "topDonors": [
         {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 5235
+          "value": 5237
         },
         {
           "name": "OUN┃Mr.Kostul 3",
@@ -203,12 +202,12 @@
         {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 2713
+          "value": 2795
         },
         {
           "name": "OUN┃Mr.Kostul 4",
           "clan": "Символ Життя",
-          "value": 1997
+          "value": 1999
         }
       ],
       "topTrophies": [
