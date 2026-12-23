@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T18:42:09Z",
-  "donations": 120772,
+  "updated": "2026-12-23T19:42:10Z",
+  "donations": 120866,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -95,14 +95,14 @@
       "value": 675
     },
     {
+      "name": "OUN┃Mr.Kostul 4",
+      "clan": "Символ Життя",
+      "value": 614
+    },
+    {
       "name": "OUN I NETROX",
       "clan": "Ukraine",
       "value": 561
-    },
-    {
-      "name": "mark",
-      "clan": "[AzOv]_UA._.",
-      "value": 542
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 40289,
+      "donations": 40383,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -223,6 +223,11 @@
           "value": 733
         },
         {
+          "name": "OUN┃Mr.Kostul 4",
+          "clan": "Символ Життя",
+          "value": 614
+        },
+        {
           "name": "Dim@s",
           "clan": "Символ Життя",
           "value": 487
@@ -231,11 +236,6 @@
           "name": "OUN | Khome",
           "clan": "Символ Життя",
           "value": 462
-        },
-        {
-          "name": "OUN/Sherlock",
-          "clan": "Символ Життя",
-          "value": 448
         }
       ]
     },
