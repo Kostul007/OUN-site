@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T11:12:04Z",
-  "donations": 118304,
+  "updated": "2026-12-23T12:12:06Z",
+  "donations": 118804,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -80,6 +80,11 @@
       "value": 758
     },
     {
+      "name": "OUN┃Kostul 4.0",
+      "clan": "Символ Життя",
+      "value": 752
+    },
+    {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
       "value": 733
@@ -98,11 +103,6 @@
       "name": "JustQyu",
       "clan": "[AzOv]_UA._.",
       "value": 501
-    },
-    {
-      "name": "Dim@s",
-      "clan": "Символ Життя",
-      "value": 487
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 39119,
+      "donations": 39619,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -212,6 +212,11 @@
       ],
       "topTrophies": [
         {
+          "name": "OUN┃Kostul 4.0",
+          "clan": "Символ Життя",
+          "value": 752
+        },
+        {
           "name": "UKG •REQUIEM•",
           "clan": "Символ Життя",
           "value": 733
@@ -224,17 +229,12 @@
         {
           "name": "OUN/Sherlock",
           "clan": "Символ Життя",
-          "value": 422
+          "value": 448
         },
         {
           "name": "aiko",
           "clan": "Символ Життя",
           "value": 375
-        },
-        {
-          "name": "OUN┃Kostul 4.0",
-          "clan": "Символ Життя",
-          "value": 346
         }
       ]
     },
@@ -296,7 +296,7 @@
         {
           "name": "OwerplaneS",
           "clan": "[AzOv]_UA._.",
-          "value": 322
+          "value": 336
         },
         {
           "name": "Shadow",
