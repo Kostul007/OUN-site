@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T17:42:04Z",
-  "donations": 120714,
+  "updated": "2026-12-23T18:42:09Z",
+  "donations": 120772,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -67,7 +67,7 @@
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 978
+      "value": 994
     },
     {
       "name": "OUN | Demchezz",
@@ -95,14 +95,14 @@
       "value": 675
     },
     {
+      "name": "OUN I NETROX",
+      "clan": "Ukraine",
+      "value": 561
+    },
+    {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
       "value": 542
-    },
-    {
-      "name": "OUN I NETROX",
-      "clan": "Ukraine",
-      "value": 521
     }
   ],
   "clans": [
@@ -158,7 +158,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 978
+          "value": 994
         },
         {
           "name": "OUN | Demchezz",
@@ -175,13 +175,14 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 48,
+      "members": 49,
       "donations": 35624,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
         "admin": 35,
-        "leader": 1
+        "leader": 1,
+        "member": 1
       },
       "topDonors": [
         {
@@ -242,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 44801,
+      "donations": 44859,
       "warStreak": 12,
       "roles": {
         "leader": 1,
