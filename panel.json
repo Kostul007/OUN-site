@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T23:12:03Z",
-  "donations": 115615,
+  "updated": "2026-12-23T00:42:05Z",
+  "donations": 116272,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -18,14 +18,14 @@
       "value": 5158
     },
     {
+      "name": "OUN┃Kostul",
+      "clan": "Ukraine",
+      "value": 5020
+    },
+    {
       "name": "NoMercy",
       "clan": "[AzOv]_UA._.",
       "value": 4983
-    },
-    {
-      "name": "OUN┃Kostul",
-      "clan": "Ukraine",
-      "value": 4960
     },
     {
       "name": "mark",
@@ -38,14 +38,14 @@
       "value": 3212
     },
     {
+      "name": "『OUN』Biba⟡Pirat",
+      "clan": "Ukraine",
+      "value": 3113
+    },
+    {
       "name": "@_@",
       "clan": "[AzOv]_UA._.",
       "value": 3063
-    },
-    {
-      "name": "『OUN』Biba⟡Pirat",
-      "clan": "Ukraine",
-      "value": 3054
     },
     {
       "name": "OUN | OneMoment",
@@ -67,7 +67,7 @@
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 780
+      "value": 957
     },
     {
       "name": "FatPanda",
@@ -110,12 +110,11 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 37879,
+      "donations": 38506,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
-        "admin": 30,
-        "member": 1,
+        "admin": 31,
         "leader": 1
       },
       "topDonors": [
@@ -127,7 +126,7 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 4960
+          "value": 5020
         },
         {
           "name": "OUN | Demchezz",
@@ -137,7 +136,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 3054
+          "value": 3113
         },
         {
           "name": "OUN | OneMoment",
@@ -159,7 +158,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 780
+          "value": 957
         },
         {
           "name": "FatPanda",
@@ -177,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 33642,
+      "donations": 33672,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
@@ -231,7 +230,7 @@
         {
           "name": "aiko",
           "clan": "Символ Життя",
-          "value": 365
+          "value": 375
         },
         {
           "name": "p_Limb",
