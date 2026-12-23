@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T07:42:01Z",
-  "donations": 117638,
+  "updated": "2026-12-23T09:12:03Z",
+  "donations": 117976,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -30,7 +30,7 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 3670
+      "value": 3681
     },
     {
       "name": "OUN | Demchezz",
@@ -57,7 +57,7 @@
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1180
+      "value": 1193
     },
     {
       "name": "OUN / VoidClaw",
@@ -75,14 +75,14 @@
       "value": 783
     },
     {
+      "name": "OUN | Demchezz",
+      "clan": "Ukraine",
+      "value": 758
+    },
+    {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
       "value": 733
-    },
-    {
-      "name": "OUN | Demchezz",
-      "clan": "Ukraine",
-      "value": 731
     },
     {
       "name": "mark",
@@ -90,19 +90,19 @@
       "value": 512
     },
     {
+      "name": "JustQyu",
+      "clan": "[AzOv]_UA._.",
+      "value": 501
+    },
+    {
       "name": "Dim@s",
       "clan": "Символ Життя",
       "value": 487
     },
     {
-      "name": "JustQyu",
-      "clan": "[AzOv]_UA._.",
-      "value": 481
-    },
-    {
       "name": "OUN/Sherlock",
       "clan": "Символ Життя",
-      "value": 405
+      "value": 422
     }
   ],
   "clans": [
@@ -148,7 +148,7 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1180
+          "value": 1193
         },
         {
           "name": "OUN / VoidClaw",
@@ -168,7 +168,7 @@
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 731
+          "value": 758
         }
       ]
     },
@@ -176,13 +176,12 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 33831,
+      "donations": 34105,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
-        "member": 1,
-        "leader": 1,
-        "admin": 34
+        "admin": 35,
+        "leader": 1
       },
       "topDonors": [
         {
@@ -191,19 +190,19 @@
           "value": 5235
         },
         {
+          "name": "OUN┃Mr.Kostul",
+          "clan": "Символ Життя",
+          "value": 2852
+        },
+        {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
           "value": 2843
         },
         {
-          "name": "OUN┃Mr.Kostul",
-          "clan": "Символ Життя",
-          "value": 2809
-        },
-        {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 2346
+          "value": 2449
         },
         {
           "name": "TEXAS",
@@ -225,7 +224,7 @@
         {
           "name": "OUN/Sherlock",
           "clan": "Символ Життя",
-          "value": 405
+          "value": 422
         },
         {
           "name": "aiko",
@@ -243,7 +242,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 44472,
+      "donations": 44536,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -265,7 +264,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 3670
+          "value": 3681
         },
         {
           "name": "@_@",
@@ -287,12 +286,12 @@
         {
           "name": "JustQyu",
           "clan": "[AzOv]_UA._.",
-          "value": 481
+          "value": 501
         },
         {
           "name": "\"-,ZEUS,-\"",
           "clan": "[AzOv]_UA._.",
-          "value": 295
+          "value": 378
         },
         {
           "name": "ловерлорд",
