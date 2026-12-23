@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T09:12:03Z",
-  "donations": 117976,
+  "updated": "2026-12-23T10:12:05Z",
+  "donations": 118338,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -90,6 +90,11 @@
       "value": 512
     },
     {
+      "name": "OUN I NETROX",
+      "clan": "Ukraine",
+      "value": 507
+    },
+    {
       "name": "JustQyu",
       "clan": "[AzOv]_UA._.",
       "value": 501
@@ -98,11 +103,6 @@
       "name": "Dim@s",
       "clan": "Символ Життя",
       "value": 487
-    },
-    {
-      "name": "OUN/Sherlock",
-      "clan": "Символ Життя",
-      "value": 422
     }
   ],
   "clans": [
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 34105,
+      "donations": 34467,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
@@ -192,7 +192,7 @@
         {
           "name": "OUN┃Mr.Kostul",
           "clan": "Символ Життя",
-          "value": 2852
+          "value": 2887
         },
         {
           "name": "OUN┃Mr.Kostul 3",
@@ -202,7 +202,7 @@
         {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 2449
+          "value": 2589
         },
         {
           "name": "TEXAS",
@@ -291,7 +291,7 @@
         {
           "name": "\"-,ZEUS,-\"",
           "clan": "[AzOv]_UA._.",
-          "value": 378
+          "value": 418
         },
         {
           "name": "ловерлорд",
@@ -299,9 +299,9 @@
           "value": 191
         },
         {
-          "name": "I’m A之A之EL。卜",
+          "name": "Shadow",
           "clan": "[AzOv]_UA._.",
-          "value": 134
+          "value": 165
         }
       ]
     }
