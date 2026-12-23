@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T13:12:04Z",
-  "donations": 119580,
+  "updated": "2026-12-23T14:42:05Z",
+  "donations": 120072,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -90,6 +90,11 @@
       "value": 733
     },
     {
+      "name": "OUN | FOXY",
+      "clan": "Ukraine",
+      "value": 675
+    },
+    {
       "name": "OUN I NETROX",
       "clan": "Ukraine",
       "value": 521
@@ -98,11 +103,6 @@
       "name": "mark",
       "clan": "[AzOv]_UA._.",
       "value": 512
-    },
-    {
-      "name": "JustQyu",
-      "clan": "[AzOv]_UA._.",
-      "value": 501
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 39856,
+      "donations": 39913,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -175,13 +175,14 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 48,
-      "donations": 35006,
+      "members": 49,
+      "donations": 35358,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
         "admin": 35,
-        "leader": 1
+        "leader": 1,
+        "member": 1
       },
       "topDonors": [
         {
@@ -202,12 +203,12 @@
         {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 2632
+          "value": 2713
         },
         {
-          "name": "TEXAS",
+          "name": "OUN┃Mr.Kostul 4",
           "clan": "Символ Життя",
-          "value": 1868
+          "value": 1956
         }
       ],
       "topTrophies": [
@@ -242,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 44718,
+      "donations": 44801,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -274,7 +275,7 @@
         {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
-          "value": 2902
+          "value": 2952
         }
       ],
       "topTrophies": [
