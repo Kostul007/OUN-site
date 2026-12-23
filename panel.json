@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23T04:42:05Z",
-  "donations": 117226,
+  "updated": "2026-12-23T05:42:05Z",
+  "donations": 117403,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 7133
+      "value": 7218
     },
     {
       "name": "OUN / VoidClaw",
@@ -15,7 +15,7 @@
     {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
-      "value": 5343
+      "value": 5435
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 39236,
+      "donations": 39328,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -126,7 +126,7 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 5343
+          "value": 5435
         },
         {
           "name": "OUN | Demchezz",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 44236,
+      "donations": 44321,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -255,7 +255,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 7133
+          "value": 7218
         },
         {
           "name": "NoMercy",
