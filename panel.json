@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T02:42:02Z",
-  "donations": 116857,
+  "updated": "2026-12-23T03:42:08Z",
+  "donations": 117079,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -15,7 +15,7 @@
     {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
-      "value": 5169
+      "value": 5256
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -90,14 +90,14 @@
       "value": 512
     },
     {
+      "name": "Dim@s",
+      "clan": "Символ Життя",
+      "value": 487
+    },
+    {
       "name": "JustQyu",
       "clan": "[AzOv]_UA._.",
       "value": 481
-    },
-    {
-      "name": "Dim@s",
-      "clan": "Символ Життя",
-      "value": 475
     },
     {
       "name": "OUN/Sherlock",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 39009,
+      "donations": 39149,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -126,7 +126,7 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 5169
+          "value": 5256
         },
         {
           "name": "OUN | Demchezz",
@@ -220,7 +220,7 @@
         {
           "name": "Dim@s",
           "clan": "Символ Життя",
-          "value": 475
+          "value": 487
         },
         {
           "name": "OUN/Sherlock",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 44094,
+      "donations": 44176,
       "warStreak": 12,
       "roles": {
         "leader": 1,
