@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T15:42:03Z",
-  "donations": 120217,
+  "updated": "2026-12-23T16:42:10Z",
+  "donations": 120533,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -35,7 +35,7 @@
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 3289
+      "value": 3550
     },
     {
       "name": "OUN | Demchezz",
@@ -82,7 +82,7 @@
     {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
-      "value": 752
+      "value": 778
     },
     {
       "name": "UKG •REQUIEM•",
@@ -95,14 +95,14 @@
       "value": 675
     },
     {
+      "name": "mark",
+      "clan": "[AzOv]_UA._.",
+      "value": 542
+    },
+    {
       "name": "OUN I NETROX",
       "clan": "Ukraine",
       "value": 521
-    },
-    {
-      "name": "mark",
-      "clan": "[AzOv]_UA._.",
-      "value": 512
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 39920,
+      "donations": 40196,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -131,7 +131,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 3289
+          "value": 3550
         },
         {
           "name": "OUN | Demchezz",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 49,
-      "donations": 35496,
+      "donations": 35536,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
@@ -215,7 +215,7 @@
         {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 752
+          "value": 778
         },
         {
           "name": "UKG •REQUIEM•",
@@ -282,7 +282,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 512
+          "value": 542
         },
         {
           "name": "JustQyu",
