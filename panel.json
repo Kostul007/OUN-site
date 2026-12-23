@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T10:12:05Z",
-  "donations": 118338,
+  "updated": "2026-12-23T11:12:04Z",
+  "donations": 118304,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -109,12 +109,12 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 40,
-      "donations": 39335,
+      "members": 39,
+      "donations": 39119,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
-        "admin": 31,
+        "admin": 30,
         "leader": 1
       },
       "topDonors": [
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 34467,
+      "donations": 34649,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
@@ -190,19 +190,19 @@
           "value": 5235
         },
         {
+          "name": "OUN┃Mr.Kostul 3",
+          "clan": "Символ Життя",
+          "value": 2913
+        },
+        {
           "name": "OUN┃Mr.Kostul",
           "clan": "Символ Життя",
           "value": 2887
         },
         {
-          "name": "OUN┃Mr.Kostul 3",
-          "clan": "Символ Життя",
-          "value": 2843
-        },
-        {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 2589
+          "value": 2595
         },
         {
           "name": "TEXAS",
@@ -232,9 +232,9 @@
           "value": 375
         },
         {
-          "name": "p_Limb",
+          "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 318
+          "value": 346
         }
       ]
     },
@@ -294,14 +294,14 @@
           "value": 418
         },
         {
-          "name": "ловерлорд",
+          "name": "OwerplaneS",
           "clan": "[AzOv]_UA._.",
-          "value": 191
+          "value": 322
         },
         {
           "name": "Shadow",
           "clan": "[AzOv]_UA._.",
-          "value": 165
+          "value": 195
         }
       ]
     }
