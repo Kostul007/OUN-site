@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T18:12:09Z",
-  "donations": 119766,
+  "updated": "2026-12-24T19:12:09Z",
+  "donations": 119818,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -80,19 +80,19 @@
       "value": 820
     },
     {
+      "name": "OUN┃Kostul 4.0",
+      "clan": "Символ Життя",
+      "value": 820
+    },
+    {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
       "value": 812
     },
     {
-      "name": "OUN┃Kostul 4.0",
-      "clan": "Символ Життя",
-      "value": 795
-    },
-    {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
-      "value": 733
+      "value": 745
     },
     {
       "name": "OUN | FOXY",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 38,
-      "donations": 36310,
+      "donations": 36362,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -179,10 +179,10 @@
       "donations": 36983,
       "warStreak": 6,
       "roles": {
-        "member": 3,
+        "admin": 35,
         "coLeader": 12,
-        "admin": 34,
-        "leader": 1
+        "leader": 1,
+        "member": 2
       },
       "topDonors": [
         {
@@ -220,12 +220,12 @@
         {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 795
+          "value": 820
         },
         {
           "name": "UKG •REQUIEM•",
           "clan": "Символ Життя",
-          "value": 733
+          "value": 745
         },
         {
           "name": "OUN┃Mr.Kostul 4",
