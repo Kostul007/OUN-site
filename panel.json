@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T15:42:05Z",
-  "donations": 118917,
+  "updated": "2026-12-24T16:42:10Z",
+  "donations": 119307,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -15,7 +15,7 @@
     {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
-      "value": 5319
+      "value": 5343
     },
     {
       "name": "NoMercy",
@@ -80,14 +80,14 @@
       "value": 820
     },
     {
+      "name": "OUN | Demchezz",
+      "clan": "Ukraine",
+      "value": 812
+    },
+    {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
       "value": 795
-    },
-    {
-      "name": "OUN | Demchezz",
-      "clan": "Ukraine",
-      "value": 786
     },
     {
       "name": "UKG •REQUIEM•",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 38,
-      "donations": 35898,
+      "donations": 35928,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -168,7 +168,7 @@
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 786
+          "value": 812
         }
       ]
     },
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 50,
-      "donations": 36768,
+      "donations": 36983,
       "warStreak": 6,
       "roles": {
         "member": 3,
@@ -188,7 +188,7 @@
         {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 5319
+          "value": 5343
         },
         {
           "name": "OUN┃Mr.Kostul 2",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 46251,
+      "donations": 46396,
       "warStreak": 12,
       "roles": {
         "leader": 1,
