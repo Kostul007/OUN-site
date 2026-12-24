@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T00:42:01Z",
-  "donations": 122092,
+  "updated": "2026-12-24T01:42:05Z",
+  "donations": 122492,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -70,6 +70,11 @@
       "value": 994
     },
     {
+      "name": "OUN | BANDERA",
+      "clan": "Ukraine",
+      "value": 826
+    },
+    {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
       "value": 786
@@ -97,12 +102,7 @@
     {
       "name": "OUN┃Mr.Kostul 4",
       "clan": "Символ Життя",
-      "value": 614
-    },
-    {
-      "name": "OUN亗Лолокошко",
-      "clan": "Ukraine",
-      "value": 574
+      "value": 630
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 40662,
+      "donations": 41062,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -161,14 +161,14 @@
           "value": 994
         },
         {
+          "name": "OUN | BANDERA",
+          "clan": "Ukraine",
+          "value": 826
+        },
+        {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
           "value": 786
-        },
-        {
-          "name": "FatPanda",
-          "clan": "Ukraine",
-          "value": 783
         }
       ]
     },
@@ -225,7 +225,7 @@
         {
           "name": "OUN┃Mr.Kostul 4",
           "clan": "Символ Життя",
-          "value": 614
+          "value": 630
         },
         {
           "name": "Dim@s",
@@ -302,7 +302,7 @@
         {
           "name": "نهاد¶",
           "clan": "[AzOv]_UA._.",
-          "value": 298
+          "value": 316
         }
       ]
     }
