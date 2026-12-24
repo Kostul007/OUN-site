@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T21:12:01Z",
-  "donations": 120667,
+  "updated": "2026-12-24T22:12:02Z",
+  "donations": 120876,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -15,7 +15,7 @@
     {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
-      "value": 5343
+      "value": 5373
     },
     {
       "name": "NoMercy",
@@ -40,7 +40,7 @@
     {
       "name": "@_@",
       "clan": "[AzOv]_UA._.",
-      "value": 3191
+      "value": 3221
     },
     {
       "name": "OUN | OneMoment",
@@ -75,13 +75,13 @@
       "value": 855
     },
     {
-      "name": "FatPanda",
-      "clan": "Ukraine",
-      "value": 820
-    },
-    {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
+      "value": 833
+    },
+    {
+      "name": "FatPanda",
+      "clan": "Ukraine",
       "value": 820
     },
     {
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 38,
-      "donations": 37131,
+      "donations": 37225,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 50,
-      "donations": 36983,
+      "donations": 37018,
       "warStreak": 6,
       "roles": {
         "admin": 35,
@@ -188,7 +188,7 @@
         {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 5343
+          "value": 5373
         },
         {
           "name": "OUN┃Mr.Kostul 2",
@@ -220,7 +220,7 @@
         {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 820
+          "value": 833
         },
         {
           "name": "UKG •REQUIEM•",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 46553,
+      "donations": 46633,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -270,7 +270,7 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 3191
+          "value": 3221
         },
         {
           "name": "_AntRD_",
