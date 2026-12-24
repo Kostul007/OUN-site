@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:12:05Z",
+  "updated": "2026-12-24T11:12:10Z",
   "donations": 123352,
   "topDonors": [
     {
@@ -175,14 +175,14 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 49,
+      "members": 50,
       "donations": 36452,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
         "admin": 35,
         "leader": 1,
-        "member": 1
+        "member": 2
       },
       "topDonors": [
         {
