@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-24T20:12:22Z",
-  "donations": 119973,
+  "updated": "2026-12-24T21:12:01Z",
+  "donations": 120667,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 7404
+      "value": 7434
     },
     {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
-      "value": 5548
+      "value": 5814
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -95,14 +95,14 @@
       "value": 745
     },
     {
+      "name": "OUN┃Kostul 3.0",
+      "clan": "Ukraine",
+      "value": 720
+    },
+    {
       "name": "OUN | FOXY",
       "clan": "Ukraine",
       "value": 698
-    },
-    {
-      "name": "OUN┃Mr.Kostul 4",
-      "clan": "Символ Життя",
-      "value": 668
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 38,
-      "donations": 36467,
+      "donations": 37131,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -121,7 +121,7 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 5548
+          "value": 5814
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 46523,
+      "donations": 46553,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -255,7 +255,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 7404
+          "value": 7434
         },
         {
           "name": "NoMercy",
