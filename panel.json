@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:42:06Z",
+  "updated": "2026-12-24T05:42:10Z",
   "donations": 122626,
   "topDonors": [
     {
@@ -75,6 +75,11 @@
       "value": 826
     },
     {
+      "name": "OUN┃Kostul 4.0",
+      "clan": "Символ Життя",
+      "value": 795
+    },
+    {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
       "value": 786
@@ -83,11 +88,6 @@
       "name": "FatPanda",
       "clan": "Ukraine",
       "value": 783
-    },
-    {
-      "name": "OUN┃Kostul 4.0",
-      "clan": "Символ Життя",
-      "value": 778
     },
     {
       "name": "UKG •REQUIEM•",
@@ -215,7 +215,7 @@
         {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 778
+          "value": 795
         },
         {
           "name": "UKG •REQUIEM•",
