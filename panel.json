@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T13:12:01Z",
-  "donations": 124096,
+  "updated": "2026-12-24T14:42:10Z",
+  "donations": 124589,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -15,7 +15,7 @@
     {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
-      "value": 5531
+      "value": 5548
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -40,7 +40,7 @@
     {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
-      "value": 3288
+      "value": 3438
     },
     {
       "name": "@_@",
@@ -48,9 +48,9 @@
       "value": 3191
     },
     {
-      "name": "_AntRD_",
-      "clan": "[AzOv]_UA._.",
-      "value": 3109
+      "name": "OUN | OneMoment",
+      "clan": "Ukraine",
+      "value": 3159
     }
   ],
   "topTrophies": [
@@ -62,7 +62,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 1186
+      "value": 1194
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -77,7 +77,7 @@
     {
       "name": "FatPanda",
       "clan": "Ukraine",
-      "value": 808
+      "value": 820
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 41432,
+      "donations": 41777,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -126,7 +126,7 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 5531
+          "value": 5548
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -136,12 +136,12 @@
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 3288
+          "value": 3438
         },
         {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
-          "value": 3033
+          "value": 3159
         }
       ],
       "topTrophies": [
@@ -153,7 +153,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 1186
+          "value": 1194
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -168,21 +168,21 @@
         {
           "name": "FatPanda",
           "clan": "Ukraine",
-          "value": 808
+          "value": 820
         }
       ]
     },
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 48,
-      "donations": 36491,
+      "members": 49,
+      "donations": 36597,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
         "admin": 34,
         "leader": 1,
-        "member": 1
+        "member": 2
       },
       "topDonors": [
         {
@@ -191,14 +191,14 @@
           "value": 5319
         },
         {
+          "name": "OUN┃Mr.Kostul 2",
+          "clan": "Символ Життя",
+          "value": 3055
+        },
+        {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
           "value": 3033
-        },
-        {
-          "name": "OUN┃Mr.Kostul 2",
-          "clan": "Символ Життя",
-          "value": 3032
         },
         {
           "name": "OUN┃Mr.Kostul",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 46173,
+      "donations": 46215,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -290,19 +290,19 @@
           "value": 525
         },
         {
+          "name": "@_@",
+          "clan": "[AzOv]_UA._.",
+          "value": 476
+        },
+        {
           "name": "\"-,ZEUS,-\"",
           "clan": "[AzOv]_UA._.",
           "value": 418
         },
         {
-          "name": "Winston",
+          "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
-          "value": 371
-        },
-        {
-          "name": "Shadow",
-          "clan": "[AzOv]_UA._.",
-          "value": 355
+          "value": 414
         }
       ]
     }
