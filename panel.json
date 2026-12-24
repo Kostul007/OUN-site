@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T07:42:02Z",
-  "donations": 122949,
+  "updated": "2026-12-24T09:12:02Z",
+  "donations": 123118,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -75,6 +75,11 @@
       "value": 837
     },
     {
+      "name": "FatPanda",
+      "clan": "Ukraine",
+      "value": 808
+    },
+    {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
       "value": 795
@@ -83,11 +88,6 @@
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
       "value": 786
-    },
-    {
-      "name": "FatPanda",
-      "clan": "Ukraine",
-      "value": 783
     },
     {
       "name": "UKG •REQUIEM•",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 41285,
+      "donations": 41368,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -166,22 +166,23 @@
           "value": 837
         },
         {
-          "name": "OUN | Demchezz",
+          "name": "FatPanda",
           "clan": "Ukraine",
-          "value": 786
+          "value": 808
         }
       ]
     },
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 48,
-      "donations": 36209,
+      "members": 49,
+      "donations": 36295,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
         "admin": 35,
-        "leader": 1
+        "leader": 1,
+        "member": 1
       },
       "topDonors": [
         {
@@ -207,7 +208,7 @@
         {
           "name": "OUN┃Mr.Kostul 4",
           "clan": "Символ Життя",
-          "value": 2039
+          "value": 2069
         }
       ],
       "topTrophies": [
@@ -227,14 +228,14 @@
           "value": 630
         },
         {
+          "name": "TEXAS",
+          "clan": "Символ Життя",
+          "value": 544
+        },
+        {
           "name": "Dim@s",
           "clan": "Символ Життя",
           "value": 487
-        },
-        {
-          "name": "OUN | Форевчик",
-          "clan": "Символ Життя",
-          "value": 480
         }
       ]
     },
