@@ -1,16 +1,11 @@
 {
-  "updated": "2026-12-24T14:42:10Z",
-  "donations": 124589,
+  "updated": "2026-12-24T15:42:05Z",
+  "donations": 118917,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 7291
-    },
-    {
-      "name": "OUN / VoidClaw",
-      "clan": "Ukraine",
-      "value": 5975
+      "value": 7327
     },
     {
       "name": "OUN┃Kostul",
@@ -35,12 +30,12 @@
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 3698
+      "value": 3730
     },
     {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
-      "value": 3438
+      "value": 3447
     },
     {
       "name": "@_@",
@@ -51,6 +46,11 @@
       "name": "OUN | OneMoment",
       "clan": "Ukraine",
       "value": 3159
+    },
+    {
+      "name": "_AntRD_",
+      "clan": "[AzOv]_UA._.",
+      "value": 3109
     }
   ],
   "topTrophies": [
@@ -61,7 +61,7 @@
     },
     {
       "name": "OUN / VoidClaw",
-      "clan": "Ukraine",
+      "clan": "Символ Життя",
       "value": 1194
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "OUN | BANDERA",
       "clan": "Ukraine",
-      "value": 837
+      "value": 855
     },
     {
       "name": "FatPanda",
@@ -109,20 +109,15 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 39,
-      "donations": 41777,
+      "members": 38,
+      "donations": 35898,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
-        "admin": 31,
+        "admin": 30,
         "leader": 1
       },
       "topDonors": [
-        {
-          "name": "OUN / VoidClaw",
-          "clan": "Ukraine",
-          "value": 5975
-        },
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
@@ -131,17 +126,22 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 3698
+          "value": 3730
         },
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 3438
+          "value": 3447
         },
         {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
           "value": 3159
+        },
+        {
+          "name": "『OUN』Biba♥Pirat",
+          "clan": "Ukraine",
+          "value": 2251
         }
       ],
       "topTrophies": [
@@ -151,11 +151,6 @@
           "value": 1225
         },
         {
-          "name": "OUN / VoidClaw",
-          "clan": "Ukraine",
-          "value": 1194
-        },
-        {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
           "value": 994
@@ -163,26 +158,31 @@
         {
           "name": "OUN | BANDERA",
           "clan": "Ukraine",
-          "value": 837
+          "value": 855
         },
         {
           "name": "FatPanda",
           "clan": "Ukraine",
           "value": 820
+        },
+        {
+          "name": "OUN | Demchezz",
+          "clan": "Ukraine",
+          "value": 786
         }
       ]
     },
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 49,
-      "donations": 36597,
+      "members": 50,
+      "donations": 36768,
       "warStreak": 6,
       "roles": {
+        "member": 3,
         "coLeader": 12,
         "admin": 34,
-        "leader": 1,
-        "member": 2
+        "leader": 1
       },
       "topDonors": [
         {
@@ -193,7 +193,7 @@
         {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 3055
+          "value": 3092
         },
         {
           "name": "OUN┃Mr.Kostul 3",
@@ -213,6 +213,11 @@
       ],
       "topTrophies": [
         {
+          "name": "OUN / VoidClaw",
+          "clan": "Символ Життя",
+          "value": 1194
+        },
+        {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
           "value": 795
@@ -231,11 +236,6 @@
           "name": "TEXAS",
           "clan": "Символ Життя",
           "value": 544
-        },
-        {
-          "name": "Dim@s",
-          "clan": "Символ Життя",
-          "value": 487
         }
       ]
     },
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 46215,
+      "donations": 46251,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -255,7 +255,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 7291
+          "value": 7327
         },
         {
           "name": "NoMercy",
