@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T05:42:18Z",
-  "donations": 121511,
+  "updated": "2026-12-25T06:42:27Z",
+  "donations": 121541,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -20,7 +20,7 @@
     {
       "name": "NoMercy",
       "clan": "[AzOv]_UA._.",
-      "value": 4983
+      "value": 5013
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -75,19 +75,19 @@
       "value": 855
     },
     {
+      "name": "FatPanda",
+      "clan": "Ukraine",
+      "value": 842
+    },
+    {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
       "value": 833
     },
     {
-      "name": "FatPanda",
-      "clan": "Ukraine",
-      "value": 820
-    },
-    {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
-      "value": 812
+      "value": 824
     },
     {
       "name": "UKG •REQUIEM•",
@@ -163,12 +163,12 @@
         {
           "name": "FatPanda",
           "clan": "Ukraine",
-          "value": 820
+          "value": 842
         },
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 812
+          "value": 824
         }
       ]
     },
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 46683,
+      "donations": 46713,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -260,7 +260,7 @@
         {
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
-          "value": 4983
+          "value": 5013
         },
         {
           "name": "mark",
@@ -282,7 +282,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 571
+          "value": 591
         },
         {
           "name": "JustQyu",
