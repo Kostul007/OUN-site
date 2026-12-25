@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T10:12:06Z",
-  "donations": 122496,
+  "updated": "2026-12-25T11:12:14Z",
+  "donations": 123149,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -25,22 +25,22 @@
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 4180
+      "value": 4268
     },
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 3856
+      "value": 3926
     },
     {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
-      "value": 3447
+      "value": 3509
     },
     {
       "name": "@_@",
       "clan": "[AzOv]_UA._.",
-      "value": 3271
+      "value": 3321
     },
     {
       "name": "OUN┃Mr.Kostul 2",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 38207,
+      "donations": 38387,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -126,12 +126,12 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 4180
+          "value": 4268
         },
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 3447
+          "value": 3509
         },
         {
           "name": "OUN | OneMoment",
@@ -175,14 +175,14 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 49,
-      "donations": 37366,
+      "members": 50,
+      "donations": 37657,
       "warStreak": 6,
       "roles": {
         "coLeader": 12,
         "admin": 34,
         "leader": 1,
-        "member": 2
+        "member": 3
       },
       "topDonors": [
         {
@@ -203,7 +203,7 @@
         {
           "name": "OUN┃Mr.Kostul",
           "clan": "Символ Життя",
-          "value": 2993
+          "value": 3024
         },
         {
           "name": "OUN┃Mr.Kostul 4",
@@ -230,7 +230,7 @@
         {
           "name": "OUN┃Mr.Kostul 4",
           "clan": "Символ Життя",
-          "value": 668
+          "value": 700
         },
         {
           "name": "TEXAS",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 46923,
+      "donations": 47105,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -265,12 +265,12 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 3856
+          "value": 3926
         },
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 3271
+          "value": 3321
         },
         {
           "name": "_AntRD_",
