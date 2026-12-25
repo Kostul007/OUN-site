@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T23:12:01Z",
-  "donations": 121008,
+  "updated": "2026-12-25T00:42:10Z",
+  "donations": 121511,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -23,14 +23,14 @@
       "value": 4983
     },
     {
+      "name": "『OUN』Biba⟡Pirat",
+      "clan": "Ukraine",
+      "value": 4180
+    },
+    {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
       "value": 3840
-    },
-    {
-      "name": "『OUN』Biba⟡Pirat",
-      "clan": "Ukraine",
-      "value": 3730
     },
     {
       "name": "OUN | Demchezz",
@@ -100,9 +100,9 @@
       "value": 720
     },
     {
-      "name": "OUN | FOXY",
+      "name": "『OUN』Biba♥Pirat",
       "clan": "Ukraine",
-      "value": 698
+      "value": 706
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 38,
-      "donations": 37307,
+      "donations": 37810,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -126,7 +126,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 3730
+          "value": 4180
         },
         {
           "name": "OUN | Demchezz",
@@ -141,7 +141,7 @@
         {
           "name": "『OUN』Biba♥Pirat",
           "clan": "Ukraine",
-          "value": 2251
+          "value": 2304
         }
       ],
       "topTrophies": [
@@ -282,7 +282,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 542
+          "value": 571
         },
         {
           "name": "JustQyu",
