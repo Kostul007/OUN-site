@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T07:42:04Z",
-  "donations": 121825,
+  "updated": "2026-12-25T09:12:09Z",
+  "donations": 122510,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -43,14 +43,14 @@
       "value": 3271
     },
     {
-      "name": "OUN | OneMoment",
-      "clan": "Ukraine",
-      "value": 3179
+      "name": "OUN┃Mr.Kostul 2",
+      "clan": "Символ Життя",
+      "value": 3209
     },
     {
       "name": "_AntRD_",
       "clan": "[AzOv]_UA._.",
-      "value": 3109
+      "value": 3186
     }
   ],
   "topTrophies": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 38,
-      "donations": 38019,
+      "donations": 38145,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 50,
-      "donations": 37093,
+      "donations": 37499,
       "warStreak": 6,
       "roles": {
         "admin": 35,
@@ -193,7 +193,7 @@
         {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 3092
+          "value": 3209
         },
         {
           "name": "OUN┃Mr.Kostul 3",
@@ -203,7 +203,7 @@
         {
           "name": "OUN┃Mr.Kostul",
           "clan": "Символ Життя",
-          "value": 2887
+          "value": 2993
         },
         {
           "name": "OUN┃Mr.Kostul 4",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 46713,
+      "donations": 46866,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -275,7 +275,7 @@
         {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
-          "value": 3109
+          "value": 3186
         }
       ],
       "topTrophies": [
@@ -287,7 +287,7 @@
         {
           "name": "JustQyu",
           "clan": "[AzOv]_UA._.",
-          "value": 525
+          "value": 539
         },
         {
           "name": "@_@",
