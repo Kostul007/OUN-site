@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T21:42:02Z",
-  "donations": 128317,
+  "updated": "2026-12-26T22:42:03Z",
+  "donations": 128461,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -10,7 +10,7 @@
     {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
-      "value": 5907
+      "value": 5909
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -35,7 +35,7 @@
     {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
-      "value": 3509
+      "value": 3511
     },
     {
       "name": "OUN┃Mr.Kostul 2",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 40845,
+      "donations": 40936,
       "warStreak": 11,
       "roles": {
         "admin": 31,
@@ -121,7 +121,7 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 5907
+          "value": 5909
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -131,7 +131,7 @@
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 3509
+          "value": 3511
         },
         {
           "name": "OUN | OneMoment",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 48857,
+      "donations": 48910,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -295,14 +295,14 @@
           "value": 539
         },
         {
+          "name": "makss",
+          "clan": "[AzOv]_UA._.",
+          "value": 491
+        },
+        {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
           "value": 476
-        },
-        {
-          "name": "I’m A之A之EL。卜",
-          "clan": "[AzOv]_UA._.",
-          "value": 466
         }
       ]
     }
