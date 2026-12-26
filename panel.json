@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T17:42:02Z",
-  "donations": 127473,
+  "updated": "2026-12-26T18:42:14Z",
+  "donations": 127856,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -67,17 +67,17 @@
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 1038
+      "value": 1047
+    },
+    {
+      "name": "OUN┃Mr.Kostul 3",
+      "clan": "Символ Життя",
+      "value": 932
     },
     {
       "name": "FatPanda",
       "clan": "Ukraine",
       "value": 914
-    },
-    {
-      "name": "OUN┃Mr.Kostul 3",
-      "clan": "Символ Життя",
-      "value": 911
     },
     {
       "name": "OUN | BANDERA",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 40628,
+      "donations": 40681,
       "warStreak": 11,
       "roles": {
         "admin": 32,
@@ -158,7 +158,7 @@
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 1038
+          "value": 1047
         },
         {
           "name": "FatPanda",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 45,
-      "donations": 38460,
+      "donations": 38543,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
@@ -203,7 +203,7 @@
         {
           "name": "OUN┃Mr.Kostul",
           "clan": "Символ Життя",
-          "value": 3112
+          "value": 3195
         },
         {
           "name": "OUN┃Mr.Kostul 4",
@@ -215,7 +215,7 @@
         {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
-          "value": 911
+          "value": 932
         },
         {
           "name": "OUN┃Kostul 4.0",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 48385,
+      "donations": 48632,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -295,14 +295,14 @@
           "value": 476
         },
         {
+          "name": "I’m A之A之EL。卜",
+          "clan": "[AzOv]_UA._.",
+          "value": 466
+        },
+        {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
           "value": 437
-        },
-        {
-          "name": "I’m A之A之EL。卜",
-          "clan": "[AzOv]_UA._.",
-          "value": 426
         }
       ]
     }
