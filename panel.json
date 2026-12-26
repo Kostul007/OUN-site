@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T19:12:03Z",
-  "donations": 128014,
+  "updated": "2026-12-26T20:12:25Z",
+  "donations": 128178,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -110,11 +110,11 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 40681,
+      "donations": 40845,
       "warStreak": 11,
       "roles": {
-        "admin": 32,
-        "coLeader": 7,
+        "admin": 31,
+        "coLeader": 8,
         "leader": 1
       },
       "topDonors": [
@@ -233,9 +233,9 @@
           "value": 745
         },
         {
-          "name": "OUN/K9",
+          "name": "TEXAS",
           "clan": "Символ Життя",
-          "value": 600
+          "value": 617
         }
       ]
     },
