@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T08:12:19Z",
-  "donations": 124849,
+  "updated": "2026-12-26T09:12:02Z",
+  "donations": 124967,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -87,7 +87,7 @@
     {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
-      "value": 850
+      "value": 862
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 38933,
+      "donations": 39051,
       "warStreak": 11,
       "roles": {
         "admin": 32,
@@ -175,14 +175,13 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 47,
+      "members": 43,
       "donations": 38380,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
-        "admin": 32,
-        "leader": 1,
-        "member": 3
+        "admin": 31,
+        "leader": 1
       },
       "topDonors": [
         {
@@ -297,7 +296,7 @@
         {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
-          "value": 429
+          "value": 437
         },
         {
           "name": "\"-,ZEUS,-\"",
