@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T09:12:02Z",
-  "donations": 124967,
+  "updated": "2026-12-26T10:12:10Z",
+  "donations": 124976,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 39051,
+      "donations": 39057,
       "warStreak": 11,
       "roles": {
         "admin": 32,
@@ -175,13 +175,14 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 43,
+      "members": 44,
       "donations": 38380,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
         "admin": 31,
-        "leader": 1
+        "leader": 1,
+        "member": 1
       },
       "topDonors": [
         {
@@ -242,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 47536,
+      "donations": 47539,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -274,7 +275,7 @@
         {
           "name": "_AntRD_",
           "clan": "[AzOv]_UA._.",
-          "value": 3236
+          "value": 3237
         }
       ],
       "topTrophies": [
