@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T23:42:02Z",
-  "donations": 125194,
+  "updated": "2026-12-26T00:42:13Z",
+  "donations": 124472,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -175,12 +175,12 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 50,
-      "donations": 38902,
+      "members": 47,
+      "donations": 38180,
       "warStreak": 6,
       "roles": {
-        "coLeader": 12,
-        "admin": 34,
+        "coLeader": 11,
+        "admin": 32,
         "leader": 1,
         "member": 3
       },
@@ -230,7 +230,7 @@
         {
           "name": "OUN┃Mr.Kostul 4",
           "clan": "Символ Життя",
-          "value": 700
+          "value": 719
         },
         {
           "name": "TEXAS",
@@ -295,14 +295,14 @@
           "value": 476
         },
         {
+          "name": "_AntRD_",
+          "clan": "[AzOv]_UA._.",
+          "value": 429
+        },
+        {
           "name": "\"-,ZEUS,-\"",
           "clan": "[AzOv]_UA._.",
           "value": 418
-        },
-        {
-          "name": "_AntRD_",
-          "clan": "[AzOv]_UA._.",
-          "value": 414
         }
       ]
     }
