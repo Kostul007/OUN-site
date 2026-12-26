@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T16:42:02Z",
-  "donations": 126918,
+  "updated": "2026-12-26T17:42:02Z",
+  "donations": 127473,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -10,7 +10,7 @@
     {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
-      "value": 5877
+      "value": 5907
     },
     {
       "name": "OUN┃Kostul 4.0",
@@ -30,7 +30,7 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 3929
+      "value": 3996
     },
     {
       "name": "OUN | Demchezz",
@@ -70,14 +70,14 @@
       "value": 1038
     },
     {
+      "name": "FatPanda",
+      "clan": "Ukraine",
+      "value": 914
+    },
+    {
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
       "value": 911
-    },
-    {
-      "name": "FatPanda",
-      "clan": "Ukraine",
-      "value": 888
     },
     {
       "name": "OUN | BANDERA",
@@ -92,7 +92,7 @@
     {
       "name": "OUN┃Kostul 4.0",
       "clan": "Символ Життя",
-      "value": 833
+      "value": 843
     },
     {
       "name": "OUN┃Mr.Kostul 4",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 40325,
+      "donations": 40628,
       "warStreak": 11,
       "roles": {
         "admin": 32,
@@ -121,7 +121,7 @@
         {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
-          "value": 5877
+          "value": 5907
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -163,7 +163,7 @@
         {
           "name": "FatPanda",
           "clan": "Ukraine",
-          "value": 888
+          "value": 914
         },
         {
           "name": "OUN | BANDERA",
@@ -220,7 +220,7 @@
         {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
-          "value": 833
+          "value": 843
         },
         {
           "name": "OUN┃Mr.Kostul 4",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 48133,
+      "donations": 48385,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -265,7 +265,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 3929
+          "value": 3996
         },
         {
           "name": "@_@",
