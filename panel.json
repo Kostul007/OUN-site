@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:42:02Z",
+  "updated": "2026-12-26T02:42:02Z",
   "donations": 124472,
   "topDonors": [
     {
@@ -75,14 +75,14 @@
       "value": 891
     },
     {
+      "name": "FatPanda",
+      "clan": "Ukraine",
+      "value": 888
+    },
+    {
       "name": "OUN | BANDERA",
       "clan": "Ukraine",
       "value": 872
-    },
-    {
-      "name": "FatPanda",
-      "clan": "Ukraine",
-      "value": 870
     },
     {
       "name": "OUN | Demchezz",
@@ -161,14 +161,14 @@
           "value": 1038
         },
         {
+          "name": "FatPanda",
+          "clan": "Ukraine",
+          "value": 888
+        },
+        {
           "name": "OUN | BANDERA",
           "clan": "Ukraine",
           "value": 872
-        },
-        {
-          "name": "FatPanda",
-          "clan": "Ukraine",
-          "value": 870
         }
       ]
     },
