@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T10:12:10Z",
-  "donations": 124976,
+  "updated": "2026-12-26T11:12:03Z",
+  "donations": 125058,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -82,7 +82,7 @@
     {
       "name": "OUN | BANDERA",
       "clan": "Ukraine",
-      "value": 872
+      "value": 880
     },
     {
       "name": "OUN | Demchezz",
@@ -168,7 +168,7 @@
         {
           "name": "OUN | BANDERA",
           "clan": "Ukraine",
-          "value": 872
+          "value": 880
         }
       ]
     },
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 47539,
+      "donations": 47621,
       "warStreak": 12,
       "roles": {
         "leader": 1,
