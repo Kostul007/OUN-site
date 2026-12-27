@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T21:42:12Z",
-  "donations": 130105,
+  "updated": "2026-12-27T22:42:02Z",
+  "donations": 130209,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -95,14 +95,14 @@
       "value": 851
     },
     {
+      "name": "Сталь",
+      "clan": "[AzOv]_UA._.",
+      "value": 817
+    },
+    {
       "name": "OUN┃Mr.Kostul 4",
       "clan": "Символ Життя",
       "value": 800
-    },
-    {
-      "name": "OUN | FOXY",
-      "clan": "Ukraine",
-      "value": 773
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 41795,
+      "donations": 41884,
       "warStreak": 11,
       "roles": {
         "admin": 31,
@@ -139,9 +139,9 @@
           "value": 3421
         },
         {
-          "name": "OUN | VLAD",
+          "name": "『OUN』Biba♥Pirat",
           "clan": "Ukraine",
-          "value": 2330
+          "value": 2348
         }
       ],
       "topTrophies": [
@@ -176,13 +176,13 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 45,
-      "donations": 37921,
+      "donations": 37936,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
-        "admin": 31,
+        "admin": 32,
         "leader": 1,
-        "member": 2
+        "member": 1
       },
       "topDonors": [
         {
@@ -280,6 +280,11 @@
       ],
       "topTrophies": [
         {
+          "name": "Сталь",
+          "clan": "[AzOv]_UA._.",
+          "value": 817
+        },
+        {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
           "value": 614
@@ -298,11 +303,6 @@
           "name": "makss",
           "clan": "[AzOv]_UA._.",
           "value": 491
-        },
-        {
-          "name": "@_@",
-          "clan": "[AzOv]_UA._.",
-          "value": 488
         }
       ]
     }
