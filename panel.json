@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T12:42:02Z",
-  "donations": 128788,
+  "updated": "2026-12-27T13:42:02Z",
+  "donations": 128819,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -33,14 +33,14 @@
       "value": 4238
     },
     {
-      "name": "OUN┃Mr.Kostul 2",
-      "clan": "Символ Життя",
-      "value": 3566
-    },
-    {
       "name": "@_@",
       "clan": "[AzOv]_UA._.",
-      "value": 3560
+      "value": 3590
+    },
+    {
+      "name": "OUN┃Mr.Kostul 2",
+      "clan": "Символ Життя",
+      "value": 3567
     },
     {
       "name": "OUN | Demchezz",
@@ -102,7 +102,7 @@
     {
       "name": "OUN | FOXY",
       "clan": "Ukraine",
-      "value": 750
+      "value": 763
     }
   ],
   "clans": [
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 45,
-      "donations": 37440,
+      "donations": 37441,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
@@ -193,7 +193,7 @@
         {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 3566
+          "value": 3567
         },
         {
           "name": "OUN┃Mr.Kostul 3",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 49904,
+      "donations": 49934,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -270,7 +270,7 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 3560
+          "value": 3590
         },
         {
           "name": "_AntRD_",
