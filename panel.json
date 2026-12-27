@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27T10:12:16Z",
-  "donations": 129831,
+  "updated": "2026-12-27T11:12:15Z",
+  "donations": 130233,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 7517
+      "value": 7547
     },
     {
       "name": "OUN┃Kostul",
@@ -33,19 +33,19 @@
       "value": 4238
     },
     {
-      "name": "OUN | Demchezz",
-      "clan": "Ukraine",
-      "value": 3511
+      "name": "@_@",
+      "clan": "[AzOv]_UA._.",
+      "value": 3543
     },
     {
       "name": "OUN┃Mr.Kostul 2",
       "clan": "Символ Життя",
-      "value": 3510
+      "value": 3517
     },
     {
-      "name": "@_@",
-      "clan": "[AzOv]_UA._.",
-      "value": 3418
+      "name": "OUN | Demchezz",
+      "clan": "Ukraine",
+      "value": 3511
     },
     {
       "name": "OUN | OneMoment",
@@ -57,7 +57,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 1267
+      "value": 1275
     },
     {
       "name": "OUN | VLAD",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 41329,
+      "donations": 41444,
       "warStreak": 11,
       "roles": {
         "admin": 31,
@@ -148,7 +148,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 1267
+          "value": 1275
         },
         {
           "name": "OUN | VLAD",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 45,
-      "donations": 39071,
+      "donations": 39201,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
@@ -193,7 +193,7 @@
         {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 3510
+          "value": 3517
         },
         {
           "name": "OUN┃Mr.Kostul 3",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 49431,
+      "donations": 49588,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -255,7 +255,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 7517
+          "value": 7547
         },
         {
           "name": "NoMercy",
@@ -270,7 +270,7 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 3418
+          "value": 3543
         },
         {
           "name": "_AntRD_",
