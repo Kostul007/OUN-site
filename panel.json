@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T06:42:03Z",
-  "donations": 129023,
+  "updated": "2026-12-27T07:42:06Z",
+  "donations": 129287,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -20,7 +20,7 @@
     {
       "name": "NoMercy",
       "clan": "[AzOv]_UA._.",
-      "value": 5013
+      "value": 5043
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -30,7 +30,7 @@
     {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
-      "value": 4152
+      "value": 4238
     },
     {
       "name": "OUN | Demchezz",
@@ -43,14 +43,14 @@
       "value": 3469
     },
     {
+      "name": "OUN | OneMoment",
+      "clan": "Ukraine",
+      "value": 3356
+    },
+    {
       "name": "@_@",
       "clan": "[AzOv]_UA._.",
       "value": 3336
-    },
-    {
-      "name": "OUN┃Mr.Kostul 3",
-      "clan": "Символ Життя",
-      "value": 3245
     }
   ],
   "topTrophies": [
@@ -97,7 +97,7 @@
     {
       "name": "OUN┃Mr.Kostul 4",
       "clan": "Символ Життя",
-      "value": 759
+      "value": 770
     },
     {
       "name": "UKG •REQUIEM•",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 41175,
+      "donations": 41323,
       "warStreak": 11,
       "roles": {
         "admin": 31,
@@ -136,7 +136,7 @@
         {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
-          "value": 3210
+          "value": 3356
         },
         {
           "name": "『OUN』Biba♥Pirat",
@@ -225,7 +225,7 @@
         {
           "name": "OUN┃Mr.Kostul 4",
           "clan": "Символ Життя",
-          "value": 759
+          "value": 770
         },
         {
           "name": "UKG •REQUIEM•",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 49233,
+      "donations": 49349,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -260,12 +260,12 @@
         {
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
-          "value": 5013
+          "value": 5043
         },
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 4152
+          "value": 4238
         },
         {
           "name": "@_@",
