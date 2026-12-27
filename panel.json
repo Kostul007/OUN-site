@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T21:12:02Z",
-  "donations": 130233,
+  "updated": "2026-12-27T21:42:12Z",
+  "donations": 130105,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 45,
-      "donations": 37853,
+      "donations": 37921,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
@@ -196,14 +196,14 @@
           "value": 3590
         },
         {
+          "name": "OUN┃Mr.Kostul",
+          "clan": "Символ Життя",
+          "value": 3263
+        },
+        {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
           "value": 3245
-        },
-        {
-          "name": "OUN┃Mr.Kostul",
-          "clan": "Символ Життя",
-          "value": 3195
         },
         {
           "name": "OUN┃Mr.Kostul 4",
@@ -242,12 +242,12 @@
     {
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
-      "members": 44,
-      "donations": 50585,
+      "members": 43,
+      "donations": 50389,
       "warStreak": 13,
       "roles": {
         "leader": 1,
-        "admin": 33,
+        "admin": 32,
         "coLeader": 4,
         "member": 6
       },
