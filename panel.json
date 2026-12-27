@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T07:42:06Z",
-  "donations": 129287,
+  "updated": "2026-12-27T08:12:14Z",
+  "donations": 129414,
   "topDonors": [
     {
       "name": "一ＣＬムＳＨ一",
@@ -43,14 +43,14 @@
       "value": 3469
     },
     {
+      "name": "@_@",
+      "clan": "[AzOv]_UA._.",
+      "value": 3418
+    },
+    {
       "name": "OUN | OneMoment",
       "clan": "Ukraine",
       "value": 3356
-    },
-    {
-      "name": "@_@",
-      "clan": "[AzOv]_UA._.",
-      "value": 3336
     }
   ],
   "topTrophies": [
@@ -100,9 +100,9 @@
       "value": 770
     },
     {
-      "name": "UKG •REQUIEM•",
-      "clan": "Символ Життя",
-      "value": 745
+      "name": "OUN | FOXY",
+      "clan": "Ukraine",
+      "value": 750
     }
   ],
   "clans": [
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 45,
-      "donations": 38615,
+      "donations": 38660,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 44,
-      "donations": 49349,
+      "donations": 49431,
       "warStreak": 12,
       "roles": {
         "leader": 1,
@@ -270,7 +270,7 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 3336
+          "value": 3418
         },
         {
           "name": "_AntRD_",
