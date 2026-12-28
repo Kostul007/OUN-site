@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-28T07:12:16Z",
-  "donations": 0,
-  "topDonors": [],
+  "updated": "2026-12-28T08:42:02Z",
+  "donations": 125,
+  "topDonors": [
+    {
+      "name": "JustQyu",
+      "clan": "[AzOv]_UA._.",
+      "value": 75
+    },
+    {
+      "name": "@_@",
+      "clan": "[AzOv]_UA._.",
+      "value": 50
+    }
+  ],
   "topTrophies": [],
   "clans": [
     {
@@ -36,7 +47,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 0,
+      "donations": 125,
       "warStreak": 13,
       "roles": {
         "admin": 32,
@@ -44,7 +55,18 @@
         "coLeader": 4,
         "member": 6
       },
-      "topDonors": [],
+      "topDonors": [
+        {
+          "name": "JustQyu",
+          "clan": "[AzOv]_UA._.",
+          "value": 75
+        },
+        {
+          "name": "@_@",
+          "clan": "[AzOv]_UA._.",
+          "value": 50
+        }
+      ],
       "topTrophies": []
     }
   ]
