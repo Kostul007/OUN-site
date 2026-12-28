@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-28T12:42:03Z",
-  "donations": 610,
+  "updated": "2026-12-28T13:42:02Z",
+  "donations": 1041,
   "topDonors": [
+    {
+      "name": "OUN | VLAD",
+      "clan": "Ukraine",
+      "value": 119
+    },
     {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
@@ -11,6 +16,11 @@
       "name": "OUN┃Mr.Kostul 2",
       "clan": "Символ Життя",
       "value": 108
+    },
+    {
+      "name": "OUN | KurwoBobr",
+      "clan": "Ukraine",
+      "value": 94
     },
     {
       "name": "BRUNHIL'DA",
@@ -23,34 +33,24 @@
       "value": 75
     },
     {
-      "name": "OUN | Nikita",
+      "name": "Balamut",
+      "clan": "Ukraine",
+      "value": 64
+    },
+    {
+      "name": "OwerplaneS",
+      "clan": "[AzOv]_UA._.",
+      "value": 62
+    },
+    {
+      "name": "OUN | BANDERA",
       "clan": "Ukraine",
       "value": 60
     },
     {
-      "name": "valera",
-      "clan": "[AzOv]_UA._.",
-      "value": 51
-    },
-    {
-      "name": "@_@",
-      "clan": "[AzOv]_UA._.",
-      "value": 50
-    },
-    {
-      "name": "GT KING",
-      "clan": "[AzOv]_UA._.",
-      "value": 30
-    },
-    {
-      "name": "ĂK҈Tep",
-      "clan": "Символ Життя",
-      "value": 17
-    },
-    {
-      "name": "ДЖАНГО",
-      "clan": "Символ Життя",
-      "value": 16
+      "name": "OUN | Nikita",
+      "clan": "Ukraine",
+      "value": 60
     }
   ],
   "topTrophies": [],
@@ -59,7 +59,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 60,
+      "donations": 397,
       "warStreak": 11,
       "roles": {
         "admin": 30,
@@ -67,6 +67,26 @@
         "leader": 1
       },
       "topDonors": [
+        {
+          "name": "OUN | VLAD",
+          "clan": "Ukraine",
+          "value": 119
+        },
+        {
+          "name": "OUN | KurwoBobr",
+          "clan": "Ukraine",
+          "value": 94
+        },
+        {
+          "name": "Balamut",
+          "clan": "Ukraine",
+          "value": 64
+        },
+        {
+          "name": "OUN | BANDERA",
+          "clan": "Ukraine",
+          "value": 60
+        },
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
@@ -78,13 +98,14 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 49,
+      "members": 50,
       "donations": 341,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
         "admin": 37,
-        "leader": 1
+        "leader": 1,
+        "member": 1
       },
       "topDonors": [
         {
@@ -119,7 +140,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 209,
+      "donations": 303,
       "warStreak": 13,
       "roles": {
         "admin": 32,
@@ -134,6 +155,11 @@
           "value": 75
         },
         {
+          "name": "OwerplaneS",
+          "clan": "[AzOv]_UA._.",
+          "value": 62
+        },
+        {
           "name": "valera",
           "clan": "[AzOv]_UA._.",
           "value": 51
@@ -144,14 +170,9 @@
           "value": 50
         },
         {
-          "name": "GT KING",
+          "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
           "value": 30
-        },
-        {
-          "name": "oleg",
-          "clan": "[AzOv]_UA._.",
-          "value": 3
         }
       ],
       "topTrophies": []
