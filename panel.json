@@ -1,59 +1,8 @@
 {
-  "updated": "2026-12-28T05:42:02Z",
+  "updated": "2026-12-28T07:12:16Z",
   "donations": 0,
   "topDonors": [],
-  "topTrophies": [
-    {
-      "name": "OUN | BANDERA",
-      "clan": "Ukraine",
-      "value": 930
-    },
-    {
-      "name": "OUN┃Kostul 4.0",
-      "clan": "Символ Життя",
-      "value": 851
-    },
-    {
-      "name": "OUN┃Mr.Kostul 4",
-      "clan": "Символ Життя",
-      "value": 800
-    },
-    {
-      "name": "OUN亗Лолокошко",
-      "clan": "Ukraine",
-      "value": 669
-    },
-    {
-      "name": "OUN/K9",
-      "clan": "Символ Життя",
-      "value": 623
-    },
-    {
-      "name": "TEXAS",
-      "clan": "Символ Життя",
-      "value": 617
-    },
-    {
-      "name": "mark",
-      "clan": "[AzOv]_UA._.",
-      "value": 614
-    },
-    {
-      "name": "tenico_mi",
-      "clan": "Ukraine",
-      "value": 600
-    },
-    {
-      "name": "OUN I NETROX",
-      "clan": "Ukraine",
-      "value": 595
-    },
-    {
-      "name": "OUN/Sherlock",
-      "clan": "Символ Життя",
-      "value": 541
-    }
-  ],
+  "topTrophies": [],
   "clans": [
     {
       "tag": "#2LQ0J8PYQ",
@@ -67,33 +16,7 @@
         "leader": 1
       },
       "topDonors": [],
-      "topTrophies": [
-        {
-          "name": "OUN | BANDERA",
-          "clan": "Ukraine",
-          "value": 930
-        },
-        {
-          "name": "OUN亗Лолокошко",
-          "clan": "Ukraine",
-          "value": 669
-        },
-        {
-          "name": "tenico_mi",
-          "clan": "Ukraine",
-          "value": 600
-        },
-        {
-          "name": "OUN I NETROX",
-          "clan": "Ukraine",
-          "value": 595
-        },
-        {
-          "name": "OUN | Demchezz",
-          "clan": "Ukraine",
-          "value": 421
-        }
-      ]
+      "topTrophies": []
     },
     {
       "tag": "#2QYPGQ8VU",
@@ -107,33 +30,7 @@
         "leader": 1
       },
       "topDonors": [],
-      "topTrophies": [
-        {
-          "name": "OUN┃Kostul 4.0",
-          "clan": "Символ Життя",
-          "value": 851
-        },
-        {
-          "name": "OUN┃Mr.Kostul 4",
-          "clan": "Символ Життя",
-          "value": 800
-        },
-        {
-          "name": "OUN/K9",
-          "clan": "Символ Життя",
-          "value": 623
-        },
-        {
-          "name": "TEXAS",
-          "clan": "Символ Життя",
-          "value": 617
-        },
-        {
-          "name": "OUN/Sherlock",
-          "clan": "Символ Життя",
-          "value": 541
-        }
-      ]
+      "topTrophies": []
     },
     {
       "tag": "#2CPQ8CYV2",
@@ -148,33 +45,7 @@
         "member": 6
       },
       "topDonors": [],
-      "topTrophies": [
-        {
-          "name": "mark",
-          "clan": "[AzOv]_UA._.",
-          "value": 614
-        },
-        {
-          "name": "JustQyu",
-          "clan": "[AzOv]_UA._.",
-          "value": 539
-        },
-        {
-          "name": "I’m A之A之EL。卜",
-          "clan": "[AzOv]_UA._.",
-          "value": 503
-        },
-        {
-          "name": "makss",
-          "clan": "[AzOv]_UA._.",
-          "value": 491
-        },
-        {
-          "name": "PasKuda",
-          "clan": "[AzOv]_UA._.",
-          "value": 478
-        }
-      ]
+      "topTrophies": []
     }
   ]
 }
