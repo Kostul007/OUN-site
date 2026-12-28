@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-28T10:42:04Z",
-  "donations": 497,
+  "updated": "2026-12-28T11:42:02Z",
+  "donations": 550,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
       "value": 116
+    },
+    {
+      "name": "OUN┃Mr.Kostul 2",
+      "clan": "Символ Життя",
+      "value": 108
     },
     {
       "name": "BRUNHIL'DA",
@@ -16,11 +21,6 @@
       "name": "JustQyu",
       "clan": "[AzOv]_UA._.",
       "value": 75
-    },
-    {
-      "name": "OUN┃Mr.Kostul 2",
-      "clan": "Символ Життя",
-      "value": 70
     },
     {
       "name": "valera",
@@ -38,6 +38,11 @@
       "value": 30
     },
     {
+      "name": "ĂK҈Tep",
+      "clan": "Символ Життя",
+      "value": 17
+    },
+    {
       "name": "ДЖАНГО",
       "clan": "Символ Життя",
       "value": 16
@@ -46,11 +51,6 @@
       "name": "Пабло Ескобар",
       "clan": "Символ Життя",
       "value": 4
-    },
-    {
-      "name": "oleg",
-      "clan": "[AzOv]_UA._.",
-      "value": 3
     }
   ],
   "topTrophies": [],
@@ -58,11 +58,11 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 40,
+      "members": 39,
       "donations": 0,
       "warStreak": 11,
       "roles": {
-        "admin": 31,
+        "admin": 30,
         "coLeader": 8,
         "leader": 1
       },
@@ -73,7 +73,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 49,
-      "donations": 288,
+      "donations": 341,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
@@ -87,24 +87,24 @@
           "value": 116
         },
         {
+          "name": "OUN┃Mr.Kostul 2",
+          "clan": "Символ Життя",
+          "value": 108
+        },
+        {
           "name": "BRUNHIL'DA",
           "clan": "Символ Життя",
           "value": 78
         },
         {
-          "name": "OUN┃Mr.Kostul 2",
+          "name": "ĂK҈Tep",
           "clan": "Символ Життя",
-          "value": 70
+          "value": 17
         },
         {
           "name": "ДЖАНГО",
           "clan": "Символ Життя",
           "value": 16
-        },
-        {
-          "name": "Пабло Ескобар",
-          "clan": "Символ Життя",
-          "value": 4
         }
       ],
       "topTrophies": []
