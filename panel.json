@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:42:04Z",
+  "updated": "2026-12-28T02:12:10Z",
   "donations": 131574,
   "topDonors": [
     {
@@ -72,7 +72,7 @@
     {
       "name": "OUN┃Mr.Kostul 3",
       "clan": "Символ Життя",
-      "value": 1013
+      "value": 1039
     },
     {
       "name": "FatPanda",
@@ -214,7 +214,7 @@
         {
           "name": "OUN┃Mr.Kostul 3",
           "clan": "Символ Життя",
-          "value": 1013
+          "value": 1039
         },
         {
           "name": "OUN┃Kostul 4.0",
@@ -232,9 +232,9 @@
           "value": 745
         },
         {
-          "name": "TEXAS",
+          "name": "OUN/K9",
           "clan": "Символ Життя",
-          "value": 617
+          "value": 623
         }
       ]
     },
@@ -284,6 +284,11 @@
           "value": 827
         },
         {
+          "name": "一ＣＬムＳＨ一",
+          "clan": "[AzOv]_UA._.",
+          "value": 743
+        },
+        {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
           "value": 614
@@ -297,11 +302,6 @@
           "name": "JustQyu",
           "clan": "[AzOv]_UA._.",
           "value": 539
-        },
-        {
-          "name": "一ＣＬムＳＨ一",
-          "clan": "[AzOv]_UA._.",
-          "value": 524
         }
       ]
     }
