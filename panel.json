@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:12:10Z",
+  "updated": "2026-12-28T03:12:17Z",
   "donations": 131574,
   "topDonors": [
     {
@@ -55,14 +55,14 @@
   ],
   "topTrophies": [
     {
+      "name": "OUN | VLAD",
+      "clan": "Ukraine",
+      "value": 1288
+    },
+    {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
       "value": 1283
-    },
-    {
-      "name": "OUN | VLAD",
-      "clan": "Ukraine",
-      "value": 1277
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -113,8 +113,8 @@
       "donations": 41976,
       "warStreak": 11,
       "roles": {
-        "admin": 31,
         "coLeader": 8,
+        "admin": 31,
         "leader": 1
       },
       "topDonors": [
@@ -146,14 +146,14 @@
       ],
       "topTrophies": [
         {
+          "name": "OUN | VLAD",
+          "clan": "Ukraine",
+          "value": 1288
+        },
+        {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
           "value": 1283
-        },
-        {
-          "name": "OUN | VLAD",
-          "clan": "Ukraine",
-          "value": 1277
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -296,7 +296,7 @@
         {
           "name": "valera",
           "clan": "[AzOv]_UA._.",
-          "value": 563
+          "value": 581
         },
         {
           "name": "JustQyu",
