@@ -1,16 +1,21 @@
 {
-  "updated": "2026-12-28T21:42:03Z",
-  "donations": 3735,
+  "updated": "2026-12-28T23:12:05Z",
+  "donations": 4182,
   "topDonors": [
     {
-      "name": "OUN | Nikita",
+      "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 326
+      "value": 374
     },
     {
       "name": "@_@",
       "clan": "[AzOv]_UA._.",
-      "value": 325
+      "value": 363
+    },
+    {
+      "name": "OUN | Nikita",
+      "clan": "Ukraine",
+      "value": 326
     },
     {
       "name": "『OUN』Biba♥Pirat",
@@ -23,9 +28,9 @@
       "value": 278
     },
     {
-      "name": "OUN | VLAD",
+      "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 243
+      "value": 265
     },
     {
       "name": "☠БЕЗСМЕРТНИЙ☠",
@@ -46,23 +51,28 @@
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
       "value": 158
-    },
-    {
-      "name": "OUN | KurwoBobr",
-      "clan": "Ukraine",
-      "value": 156
     }
   ],
   "topTrophies": [
     {
-      "name": "mark",
-      "clan": "[AzOv]_UA._.",
-      "value": 429
+      "name": "wefs1",
+      "clan": "Ukraine",
+      "value": 695
+    },
+    {
+      "name": "Arsen",
+      "clan": "Ukraine",
+      "value": 640
     },
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 418
+      "value": 483
+    },
+    {
+      "name": "mark",
+      "clan": "[AzOv]_UA._.",
+      "value": 429
     },
     {
       "name": "tenico_mi",
@@ -72,12 +82,12 @@
     {
       "name": "sunset",
       "clan": "Символ Життя",
-      "value": 357
+      "value": 373
     },
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 345
+      "value": 354
     },
     {
       "name": "OUN[DARK_M1SHA]",
@@ -85,39 +95,35 @@
       "value": 331
     },
     {
-      "name": "Arsen",
-      "clan": "Ukraine",
-      "value": 330
-    },
-    {
       "name": "OUN | VORTEX◻️",
       "clan": "Ukraine",
       "value": 222
     },
     {
-      "name": "TEXAS",
-      "clan": "Символ Життя",
-      "value": 182
-    },
-    {
-      "name": "☠БЕЗСМЕРТНИЙ☠",
-      "clan": "Ukraine",
-      "value": 127
+      "name": "ловерлорд",
+      "clan": "[AzOv]_UA._.",
+      "value": 183
     }
   ],
   "clans": [
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 39,
-      "donations": 2541,
+      "members": 40,
+      "donations": 2904,
       "warStreak": 11,
       "roles": {
         "coLeader": 9,
         "admin": 29,
+        "member": 1,
         "leader": 1
       },
       "topDonors": [
+        {
+          "name": "OUN | VLAD",
+          "clan": "Ukraine",
+          "value": 374
+        },
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
@@ -134,21 +140,26 @@
           "value": 278
         },
         {
-          "name": "OUN | VLAD",
+          "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 243
-        },
-        {
-          "name": "☠БЕЗСМЕРТНИЙ☠",
-          "clan": "Ukraine",
-          "value": 188
+          "value": 265
         }
       ],
       "topTrophies": [
         {
+          "name": "wefs1",
+          "clan": "Ukraine",
+          "value": 695
+        },
+        {
+          "name": "Arsen",
+          "clan": "Ukraine",
+          "value": 640
+        },
+        {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 418
+          "value": 483
         },
         {
           "name": "tenico_mi",
@@ -158,17 +169,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 345
-        },
-        {
-          "name": "Arsen",
-          "clan": "Ukraine",
-          "value": 330
-        },
-        {
-          "name": "OUN | VORTEX◻️",
-          "clan": "Ukraine",
-          "value": 222
+          "value": 354
         }
       ]
     },
@@ -176,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 363,
+      "donations": 408,
       "warStreak": 7,
       "roles": {
         "coLeader": 9,
@@ -201,21 +202,21 @@
           "value": 78
         },
         {
+          "name": "OUN | Khome",
+          "clan": "Символ Життя",
+          "value": 45
+        },
+        {
           "name": "ĂK҈Tep",
           "clan": "Символ Життя",
           "value": 17
-        },
-        {
-          "name": "OUN_Oues_02.10_",
-          "clan": "Символ Життя",
-          "value": 2
         }
       ],
       "topTrophies": [
         {
           "name": "sunset",
           "clan": "Символ Життя",
-          "value": 357
+          "value": 373
         },
         {
           "name": "OUN[DARK_M1SHA]",
@@ -228,14 +229,14 @@
           "value": 182
         },
         {
-          "name": "ĂK҈Tep",
+          "name": "OUN/Sherlock",
           "clan": "Символ Життя",
-          "value": 40
+          "value": 109
         },
         {
-          "name": "OUN | Demchezz",
+          "name": "OUN_Oues_02.10_",
           "clan": "Символ Життя",
-          "value": 27
+          "value": 95
         }
       ]
     },
@@ -243,7 +244,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 831,
+      "donations": 870,
       "warStreak": 13,
       "roles": {
         "admin": 32,
@@ -255,7 +256,7 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 325
+          "value": 363
         },
         {
           "name": "一ＣＬムＳＨ一",
@@ -285,22 +286,22 @@
           "value": 429
         },
         {
+          "name": "ловерлорд",
+          "clan": "[AzOv]_UA._.",
+          "value": 183
+        },
+        {
+          "name": "JustQyu",
+          "clan": "[AzOv]_UA._.",
+          "value": 181
+        },
+        {
           "name": "Сталь",
           "clan": "[AzOv]_UA._.",
           "value": 44
         },
         {
           "name": "FIRE",
-          "clan": "[AzOv]_UA._.",
-          "value": 40
-        },
-        {
-          "name": "♡■☆Walkiria♡¥♧",
-          "clan": "[AzOv]_UA._.",
-          "value": 40
-        },
-        {
-          "name": "OwerplaneS",
           "clan": "[AzOv]_UA._.",
           "value": 40
         }
