@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-28T19:12:05Z",
-  "donations": 1995,
+  "updated": "2026-12-28T19:42:07Z",
+  "donations": 2178,
   "topDonors": [
     {
       "name": "OUN | Nikita",
       "clan": "Ukraine",
-      "value": 212
+      "value": 266
     },
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 204
+      "value": 243
     },
     {
       "name": "Balamut",
@@ -38,17 +38,17 @@
       "value": 108
     },
     {
+      "name": "Sava",
+      "clan": "Ukraine",
+      "value": 95
+    },
+    {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
       "value": 91
     },
     {
       "name": "『OUN』Biba♥Pirat",
-      "clan": "Ukraine",
-      "value": 85
-    },
-    {
-      "name": "Anastasiia",
       "clan": "Ukraine",
       "value": 85
     }
@@ -75,6 +75,16 @@
       "value": 124
     },
     {
+      "name": "OUN | VORTEX◻️",
+      "clan": "Ukraine",
+      "value": 62
+    },
+    {
+      "name": "『OUN』Biba⟡Pirat",
+      "clan": "Ukraine",
+      "value": 40
+    },
+    {
       "name": "☠БЕЗСМЕРТНИЙ☠",
       "clan": "Ukraine",
       "value": 40
@@ -93,16 +103,6 @@
       "name": "OwerplaneS",
       "clan": "[AzOv]_UA._.",
       "value": 40
-    },
-    {
-      "name": "TREEP",
-      "clan": "Символ Життя",
-      "value": 27
-    },
-    {
-      "name": "FatPanda",
-      "clan": "Ukraine",
-      "value": 26
     }
   ],
   "clans": [
@@ -110,23 +110,23 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 1314,
+      "donations": 1497,
       "warStreak": 11,
       "roles": {
-        "admin": 30,
         "coLeader": 8,
+        "admin": 30,
         "leader": 1
       },
       "topDonors": [
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 212
+          "value": 266
         },
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 204
+          "value": 243
         },
         {
           "name": "Balamut",
@@ -156,14 +156,19 @@
           "value": 124
         },
         {
-          "name": "☠БЕЗСМЕРТНИЙ☠",
+          "name": "OUN | VORTEX◻️",
+          "clan": "Ukraine",
+          "value": 62
+        },
+        {
+          "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
           "value": 40
         },
         {
-          "name": "FatPanda",
+          "name": "☠БЕЗСМЕРТНИЙ☠",
           "clan": "Ukraine",
-          "value": 26
+          "value": 40
         }
       ]
     },
@@ -241,8 +246,8 @@
       "donations": 318,
       "warStreak": 13,
       "roles": {
-        "leader": 1,
         "admin": 32,
+        "leader": 1,
         "coLeader": 4,
         "member": 6
       },
@@ -290,14 +295,14 @@
           "value": 18
         },
         {
+          "name": "Сталь",
+          "clan": "[AzOv]_UA._.",
+          "value": 17
+        },
+        {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
           "value": 15
-        },
-        {
-          "name": "mark",
-          "clan": "[AzOv]_UA._.",
-          "value": 13
         }
       ]
     }
