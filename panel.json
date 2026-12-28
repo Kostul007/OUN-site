@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-28T13:42:02Z",
-  "donations": 1041,
+  "updated": "2026-12-28T15:12:04Z",
+  "donations": 1282,
   "topDonors": [
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 119
+      "value": 204
+    },
+    {
+      "name": "OUN | KurwoBobr",
+      "clan": "Ukraine",
+      "value": 156
     },
     {
       "name": "UKG •REQUIEM•",
@@ -13,14 +18,14 @@
       "value": 116
     },
     {
+      "name": "OUN | OneMoment",
+      "clan": "Ukraine",
+      "value": 114
+    },
+    {
       "name": "OUN┃Mr.Kostul 2",
       "clan": "Символ Життя",
       "value": 108
-    },
-    {
-      "name": "OUN | KurwoBobr",
-      "clan": "Ukraine",
-      "value": 94
     },
     {
       "name": "BRUNHIL'DA",
@@ -46,11 +51,6 @@
       "name": "OUN | BANDERA",
       "clan": "Ukraine",
       "value": 60
-    },
-    {
-      "name": "OUN | Nikita",
-      "clan": "Ukraine",
-      "value": 60
     }
   ],
   "topTrophies": [],
@@ -59,7 +59,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 397,
+      "donations": 658,
       "warStreak": 11,
       "roles": {
         "admin": 30,
@@ -70,12 +70,17 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 119
+          "value": 204
         },
         {
           "name": "OUN | KurwoBobr",
           "clan": "Ukraine",
-          "value": 94
+          "value": 156
+        },
+        {
+          "name": "OUN | OneMoment",
+          "clan": "Ukraine",
+          "value": 114
         },
         {
           "name": "Balamut",
@@ -86,11 +91,6 @@
           "name": "OUN | BANDERA",
           "clan": "Ukraine",
           "value": 60
-        },
-        {
-          "name": "OUN | Nikita",
-          "clan": "Ukraine",
-          "value": 60
         }
       ],
       "topTrophies": []
@@ -98,14 +98,14 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 50,
-      "donations": 341,
+      "members": 48,
+      "donations": 321,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
-        "admin": 37,
+        "admin": 34,
         "leader": 1,
-        "member": 1
+        "member": 2
       },
       "topDonors": [
         {
@@ -129,9 +129,9 @@
           "value": 17
         },
         {
-          "name": "ДЖАНГО",
+          "name": "OUN_Oues_02.10_",
           "clan": "Символ Життя",
-          "value": 16
+          "value": 2
         }
       ],
       "topTrophies": []
