@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T15:12:04Z",
-  "donations": 1282,
+  "updated": "2026-12-28T16:12:19Z",
+  "donations": 1370,
   "topDonors": [
     {
       "name": "OUN | VLAD",
@@ -59,7 +59,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 658,
+      "donations": 746,
       "warStreak": 11,
       "roles": {
         "admin": 30,
@@ -98,12 +98,12 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 48,
+      "members": 47,
       "donations": 321,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
-        "admin": 34,
+        "admin": 33,
         "leader": 1,
         "member": 2
       },
