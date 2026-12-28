@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T16:12:19Z",
-  "donations": 1370,
+  "updated": "2026-12-28T17:12:19Z",
+  "donations": 1582,
   "topDonors": [
     {
       "name": "OUN | VLAD",
@@ -11,6 +11,11 @@
       "name": "OUN | KurwoBobr",
       "clan": "Ukraine",
       "value": 156
+    },
+    {
+      "name": "OUN | Nikita",
+      "clan": "Ukraine",
+      "value": 152
     },
     {
       "name": "UKG •REQUIEM•",
@@ -28,6 +33,11 @@
       "value": 108
     },
     {
+      "name": "『OUN』Biba♥Pirat",
+      "clan": "Ukraine",
+      "value": 85
+    },
+    {
       "name": "BRUNHIL'DA",
       "clan": "Символ Життя",
       "value": 78
@@ -41,16 +51,6 @@
       "name": "Balamut",
       "clan": "Ukraine",
       "value": 64
-    },
-    {
-      "name": "OwerplaneS",
-      "clan": "[AzOv]_UA._.",
-      "value": 62
-    },
-    {
-      "name": "OUN | BANDERA",
-      "clan": "Ukraine",
-      "value": 60
     }
   ],
   "topTrophies": [],
@@ -59,7 +59,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 746,
+      "donations": 958,
       "warStreak": 11,
       "roles": {
         "admin": 30,
@@ -78,19 +78,19 @@
           "value": 156
         },
         {
+          "name": "OUN | Nikita",
+          "clan": "Ukraine",
+          "value": 152
+        },
+        {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
           "value": 114
         },
         {
-          "name": "Balamut",
+          "name": "『OUN』Biba♥Pirat",
           "clan": "Ukraine",
-          "value": 64
-        },
-        {
-          "name": "OUN | BANDERA",
-          "clan": "Ukraine",
-          "value": 60
+          "value": 85
         }
       ],
       "topTrophies": []
