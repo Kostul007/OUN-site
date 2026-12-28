@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T11:42:02Z",
-  "donations": 550,
+  "updated": "2026-12-28T12:42:03Z",
+  "donations": 610,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
@@ -21,6 +21,11 @@
       "name": "JustQyu",
       "clan": "[AzOv]_UA._.",
       "value": 75
+    },
+    {
+      "name": "OUN | Nikita",
+      "clan": "Ukraine",
+      "value": 60
     },
     {
       "name": "valera",
@@ -46,11 +51,6 @@
       "name": "ДЖАНГО",
       "clan": "Символ Життя",
       "value": 16
-    },
-    {
-      "name": "Пабло Ескобар",
-      "clan": "Символ Життя",
-      "value": 4
     }
   ],
   "topTrophies": [],
@@ -59,14 +59,20 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 39,
-      "donations": 0,
+      "donations": 60,
       "warStreak": 11,
       "roles": {
         "admin": 30,
         "coLeader": 8,
         "leader": 1
       },
-      "topDonors": [],
+      "topDonors": [
+        {
+          "name": "OUN | Nikita",
+          "clan": "Ukraine",
+          "value": 60
+        }
+      ],
       "topTrophies": []
     },
     {
