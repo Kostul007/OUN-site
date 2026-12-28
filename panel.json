@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-28T09:42:02Z",
-  "donations": 208,
+  "updated": "2026-12-28T10:42:04Z",
+  "donations": 497,
   "topDonors": [
+    {
+      "name": "UKG •REQUIEM•",
+      "clan": "Символ Життя",
+      "value": 116
+    },
     {
       "name": "BRUNHIL'DA",
       "clan": "Символ Життя",
@@ -13,19 +18,39 @@
       "value": 75
     },
     {
+      "name": "OUN┃Mr.Kostul 2",
+      "clan": "Символ Життя",
+      "value": 70
+    },
+    {
+      "name": "valera",
+      "clan": "[AzOv]_UA._.",
+      "value": 51
+    },
+    {
       "name": "@_@",
       "clan": "[AzOv]_UA._.",
       "value": 50
     },
     {
+      "name": "GT KING",
+      "clan": "[AzOv]_UA._.",
+      "value": 30
+    },
+    {
+      "name": "ДЖАНГО",
+      "clan": "Символ Життя",
+      "value": 16
+    },
+    {
+      "name": "Пабло Ескобар",
+      "clan": "Символ Життя",
+      "value": 4
+    },
+    {
       "name": "oleg",
       "clan": "[AzOv]_UA._.",
       "value": 3
-    },
-    {
-      "name": "UKG •REQUIEM•",
-      "clan": "Символ Життя",
-      "value": 2
     }
   ],
   "topTrophies": [],
@@ -48,7 +73,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 49,
-      "donations": 80,
+      "donations": 288,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
@@ -57,14 +82,29 @@
       },
       "topDonors": [
         {
+          "name": "UKG •REQUIEM•",
+          "clan": "Символ Життя",
+          "value": 116
+        },
+        {
           "name": "BRUNHIL'DA",
           "clan": "Символ Життя",
           "value": 78
         },
         {
-          "name": "UKG •REQUIEM•",
+          "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
-          "value": 2
+          "value": 70
+        },
+        {
+          "name": "ДЖАНГО",
+          "clan": "Символ Життя",
+          "value": 16
+        },
+        {
+          "name": "Пабло Ескобар",
+          "clan": "Символ Життя",
+          "value": 4
         }
       ],
       "topTrophies": []
@@ -73,7 +113,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 128,
+      "donations": 209,
       "warStreak": 13,
       "roles": {
         "admin": 32,
@@ -88,9 +128,19 @@
           "value": 75
         },
         {
+          "name": "valera",
+          "clan": "[AzOv]_UA._.",
+          "value": 51
+        },
+        {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
           "value": 50
+        },
+        {
+          "name": "GT KING",
+          "clan": "[AzOv]_UA._.",
+          "value": 30
         },
         {
           "name": "oleg",
