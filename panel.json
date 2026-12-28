@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-28T08:42:02Z",
-  "donations": 125,
+  "updated": "2026-12-28T09:42:02Z",
+  "donations": 208,
   "topDonors": [
+    {
+      "name": "BRUNHIL'DA",
+      "clan": "Символ Життя",
+      "value": 78
+    },
     {
       "name": "JustQyu",
       "clan": "[AzOv]_UA._.",
@@ -11,6 +16,16 @@
       "name": "@_@",
       "clan": "[AzOv]_UA._.",
       "value": 50
+    },
+    {
+      "name": "oleg",
+      "clan": "[AzOv]_UA._.",
+      "value": 3
+    },
+    {
+      "name": "UKG •REQUIEM•",
+      "clan": "Символ Життя",
+      "value": 2
     }
   ],
   "topTrophies": [],
@@ -33,21 +48,32 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 49,
-      "donations": 0,
+      "donations": 80,
       "warStreak": 7,
       "roles": {
         "coLeader": 11,
         "admin": 37,
         "leader": 1
       },
-      "topDonors": [],
+      "topDonors": [
+        {
+          "name": "BRUNHIL'DA",
+          "clan": "Символ Життя",
+          "value": 78
+        },
+        {
+          "name": "UKG •REQUIEM•",
+          "clan": "Символ Життя",
+          "value": 2
+        }
+      ],
       "topTrophies": []
     },
     {
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 125,
+      "donations": 128,
       "warStreak": 13,
       "roles": {
         "admin": 32,
@@ -65,6 +91,11 @@
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
           "value": 50
+        },
+        {
+          "name": "oleg",
+          "clan": "[AzOv]_UA._.",
+          "value": 3
         }
       ],
       "topTrophies": []
