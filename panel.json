@@ -1,26 +1,21 @@
 {
-  "updated": "2026-12-29T15:42:03Z",
-  "donations": 12595,
+  "updated": "2026-12-29T16:42:02Z",
+  "donations": 12161,
   "topDonors": [
+    {
+      "name": "UKG •REQUIEM•",
+      "clan": "Символ Життя",
+      "value": 1499
+    },
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
       "value": 1486
     },
     {
-      "name": "UKG •REQUIEM•",
-      "clan": "Символ Життя",
-      "value": 1366
-    },
-    {
       "name": "A3oB",
       "clan": "Ukraine",
       "value": 1242
-    },
-    {
-      "name": "『OUN』Biba⟡Pirat",
-      "clan": "Ukraine",
-      "value": 807
     },
     {
       "name": "OUN | Nikita",
@@ -33,19 +28,24 @@
       "value": 521
     },
     {
+      "name": "Dim@s",
+      "clan": "Символ Життя",
+      "value": 462
+    },
+    {
       "name": "OUN | OneMoment",
       "clan": "Ukraine",
       "value": 420
     },
     {
+      "name": "@_@",
+      "clan": "[AzOv]_UA._.",
+      "value": 413
+    },
+    {
       "name": "『OUN』Biba♥Pirat",
       "clan": "Ukraine",
       "value": 389
-    },
-    {
-      "name": "@_@",
-      "clan": "[AzOv]_UA._.",
-      "value": 363
     },
     {
       "name": "wefs1",
@@ -58,11 +58,6 @@
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
       "value": 997
-    },
-    {
-      "name": "『OUN』Biba⟡Pirat",
-      "clan": "Ukraine",
-      "value": 985
     },
     {
       "name": "OUN | Demchezz",
@@ -78,6 +73,16 @@
       "name": "Arsen",
       "clan": "Ukraine",
       "value": 652
+    },
+    {
+      "name": "OUN | VORTEX◻️",
+      "clan": "Ukraine",
+      "value": 592
+    },
+    {
+      "name": "PasKuda",
+      "clan": "[AzOv]_UA._.",
+      "value": 586
     },
     {
       "name": "AkaZa ⛩️",
@@ -98,23 +103,18 @@
       "name": "tenico_mi",
       "clan": "Ukraine",
       "value": 516
-    },
-    {
-      "name": "Dim@s",
-      "clan": "Символ Життя",
-      "value": 496
     }
   ],
   "clans": [
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 41,
-      "donations": 7485,
+      "members": 40,
+      "donations": 6678,
       "warStreak": 11,
       "roles": {
         "admin": 31,
-        "coLeader": 9,
+        "coLeader": 8,
         "leader": 1
       },
       "topDonors": [
@@ -129,11 +129,6 @@
           "value": 1242
         },
         {
-          "name": "『OUN』Biba⟡Pirat",
-          "clan": "Ukraine",
-          "value": 807
-        },
-        {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
           "value": 649
@@ -142,6 +137,11 @@
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
           "value": 420
+        },
+        {
+          "name": "『OUN』Biba♥Pirat",
+          "clan": "Ukraine",
+          "value": 389
         }
       ],
       "topTrophies": [
@@ -149,11 +149,6 @@
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
           "value": 997
-        },
-        {
-          "name": "『OUN』Biba⟡Pirat",
-          "clan": "Ukraine",
-          "value": 985
         },
         {
           "name": "OUN | Demchezz",
@@ -169,6 +164,11 @@
           "name": "Arsen",
           "clan": "Ukraine",
           "value": 652
+        },
+        {
+          "name": "OUN | VORTEX◻️",
+          "clan": "Ukraine",
+          "value": 592
         }
       ]
     },
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 2960,
+      "donations": 3251,
       "warStreak": 7,
       "roles": {
         "coLeader": 9,
@@ -188,12 +188,12 @@
         {
           "name": "UKG •REQUIEM•",
           "clan": "Символ Життя",
-          "value": 1366
+          "value": 1499
         },
         {
           "name": "Dim@s",
           "clan": "Символ Життя",
-          "value": 310
+          "value": 462
         },
         {
           "name": "OUN┃Mr.Kostul 2",
@@ -203,10 +203,10 @@
         {
           "name": "OUN/K9",
           "clan": "Символ Життя",
-          "value": 160
+          "value": 166
         },
         {
-          "name": "TREEP",
+          "name": "OUN┃TREEP",
           "clan": "Символ Життя",
           "value": 130
         }
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 2150,
+      "donations": 2232,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -260,12 +260,12 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 363
+          "value": 413
         },
         {
           "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
-          "value": 249
+          "value": 281
         },
         {
           "name": "OwerplaneS",
@@ -280,6 +280,11 @@
       ],
       "topTrophies": [
         {
+          "name": "PasKuda",
+          "clan": "[AzOv]_UA._.",
+          "value": 586
+        },
+        {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
           "value": 517
@@ -292,17 +297,12 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 309
+          "value": 329
         },
         {
           "name": "ловерлорд",
           "clan": "[AzOv]_UA._.",
           "value": 223
-        },
-        {
-          "name": "Сталь",
-          "clan": "[AzOv]_UA._.",
-          "value": 112
         }
       ]
     }
