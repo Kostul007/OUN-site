@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T21:12:05Z",
-  "donations": 12745,
+  "updated": "2026-12-29T22:12:03Z",
+  "donations": 13703,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
@@ -20,7 +20,12 @@
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 609
+      "value": 702
+    },
+    {
+      "name": "Dim@s",
+      "clan": "Символ Життя",
+      "value": 560
     },
     {
       "name": "OUN | Demchezz",
@@ -28,9 +33,9 @@
       "value": 528
     },
     {
-      "name": "Dim@s",
-      "clan": "Символ Життя",
-      "value": 477
+      "name": "OUN / VoidClaw",
+      "clan": "Ukraine",
+      "value": 464
     },
     {
       "name": "OUN | OneMoment",
@@ -43,14 +48,9 @@
       "value": 413
     },
     {
-      "name": "『OUN』Biba♥Pirat",
-      "clan": "Ukraine",
-      "value": 389
-    },
-    {
-      "name": "PasKuda",
+      "name": "NoMercy",
       "clan": "[AzOv]_UA._.",
-      "value": 370
+      "value": 409
     }
   ],
   "topTrophies": [
@@ -80,6 +80,11 @@
       "value": 727
     },
     {
+      "name": "一ＣＬムＳＨ一",
+      "clan": "[AzOv]_UA._.",
+      "value": 667
+    },
+    {
       "name": "Arsen",
       "clan": "Ukraine",
       "value": 652
@@ -98,11 +103,6 @@
       "name": "tenico_mi",
       "clan": "Ukraine",
       "value": 525
-    },
-    {
-      "name": "OUN | Khome",
-      "clan": "Символ Життя",
-      "value": 519
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 6310,
+      "donations": 6774,
       "warStreak": 11,
       "roles": {
         "admin": 31,
@@ -134,14 +134,14 @@
           "value": 528
         },
         {
+          "name": "OUN / VoidClaw",
+          "clan": "Ukraine",
+          "value": 464
+        },
+        {
           "name": "OUN | OneMoment",
           "clan": "Ukraine",
           "value": 420
-        },
-        {
-          "name": "『OUN』Biba♥Pirat",
-          "clan": "Ukraine",
-          "value": 389
         }
       ],
       "topTrophies": [
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 3574,
+      "donations": 3659,
       "warStreak": 7,
       "roles": {
         "member": 5,
@@ -193,7 +193,7 @@
         {
           "name": "Dim@s",
           "clan": "Символ Життя",
-          "value": 477
+          "value": 560
         },
         {
           "name": "OUN┃Mr.Kostul 2",
@@ -208,7 +208,7 @@
         {
           "name": "OUN | Khome",
           "clan": "Символ Життя",
-          "value": 158
+          "value": 160
         }
       ],
       "topTrophies": [
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 2861,
+      "donations": 3270,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -255,7 +255,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 609
+          "value": 702
         },
         {
           "name": "@_@",
@@ -263,22 +263,27 @@
           "value": 413
         },
         {
-          "name": "PasKuda",
-          "clan": "[AzOv]_UA._.",
-          "value": 370
-        },
-        {
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
-          "value": 281
+          "value": 409
         },
         {
           "name": "OwerplaneS",
           "clan": "[AzOv]_UA._.",
-          "value": 256
+          "value": 380
+        },
+        {
+          "name": "PasKuda",
+          "clan": "[AzOv]_UA._.",
+          "value": 370
         }
       ],
       "topTrophies": [
+        {
+          "name": "一ＣＬムＳＨ一",
+          "clan": "[AzOv]_UA._.",
+          "value": 667
+        },
         {
           "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
@@ -288,11 +293,6 @@
           "name": "mark",
           "clan": "[AzOv]_UA._.",
           "value": 517
-        },
-        {
-          "name": "一ＣＬムＳＨ一",
-          "clan": "[AzOv]_UA._.",
-          "value": 502
         },
         {
           "name": "JustQyu",
