@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-29T17:42:02Z",
-  "donations": 11437,
+  "updated": "2026-12-29T18:42:02Z",
+  "donations": 11792,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
-      "value": 1605
+      "value": 1740
     },
     {
       "name": "OUN | VLAD",
@@ -15,12 +15,12 @@
     {
       "name": "OUN | Nikita",
       "clan": "Ukraine",
-      "value": 649
+      "value": 833
     },
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 521
+      "value": 556
     },
     {
       "name": "Dim@s",
@@ -109,12 +109,13 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 39,
-      "donations": 5646,
+      "members": 40,
+      "donations": 5862,
       "warStreak": 11,
       "roles": {
         "admin": 31,
         "coLeader": 7,
+        "member": 1,
         "leader": 1
       },
       "topDonors": [
@@ -126,7 +127,7 @@
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 649
+          "value": 833
         },
         {
           "name": "OUN | Demchezz",
@@ -175,20 +176,20 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 49,
-      "donations": 3470,
+      "members": 47,
+      "donations": 3574,
       "warStreak": 7,
       "roles": {
         "coLeader": 9,
-        "member": 6,
         "admin": 33,
-        "leader": 1
+        "leader": 1,
+        "member": 4
       },
       "topDonors": [
         {
           "name": "UKG •REQUIEM•",
           "clan": "Символ Життя",
-          "value": 1605
+          "value": 1740
         },
         {
           "name": "Dim@s",
@@ -230,7 +231,7 @@
         {
           "name": "OUN/Sherlock",
           "clan": "Символ Життя",
-          "value": 397
+          "value": 454
         },
         {
           "name": "sunset",
@@ -243,7 +244,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 2321,
+      "donations": 2356,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -255,7 +256,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 521
+          "value": 556
         },
         {
           "name": "@_@",
