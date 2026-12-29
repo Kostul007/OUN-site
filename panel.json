@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T06:12:07Z",
-  "donations": 5518,
+  "updated": "2026-12-29T07:42:02Z",
+  "donations": 5578,
   "topDonors": [
     {
       "name": "OUN | Nikita",
@@ -55,6 +55,11 @@
   ],
   "topTrophies": [
     {
+      "name": "OUN / VoidClaw",
+      "clan": "Ukraine",
+      "value": 988
+    },
+    {
       "name": "wefs1",
       "clan": "Ukraine",
       "value": 695
@@ -95,11 +100,6 @@
       "value": 356
     },
     {
-      "name": "OUN / VoidClaw",
-      "clan": "Ukraine",
-      "value": 354
-    },
-    {
       "name": "OUN[DARK_M1SHA]",
       "clan": "Символ Життя",
       "value": 331
@@ -113,8 +113,8 @@
       "donations": 3622,
       "warStreak": 11,
       "roles": {
-        "coLeader": 9,
         "admin": 29,
+        "coLeader": 9,
         "member": 1,
         "leader": 1
       },
@@ -147,6 +147,11 @@
       ],
       "topTrophies": [
         {
+          "name": "OUN / VoidClaw",
+          "clan": "Ukraine",
+          "value": 988
+        },
+        {
           "name": "wefs1",
           "clan": "Ukraine",
           "value": 695
@@ -165,11 +170,6 @@
           "name": "tenico_mi",
           "clan": "Ukraine",
           "value": 516
-        },
-        {
-          "name": "OUN / VoidClaw",
-          "clan": "Ukraine",
-          "value": 354
         }
       ]
     },
@@ -244,7 +244,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 1399,
+      "donations": 1459,
       "warStreak": 13,
       "roles": {
         "admin": 32,
@@ -296,14 +296,14 @@
           "value": 183
         },
         {
+          "name": "Сталь",
+          "clan": "[AzOv]_UA._.",
+          "value": 83
+        },
+        {
           "name": "FIRE",
           "clan": "[AzOv]_UA._.",
           "value": 64
-        },
-        {
-          "name": "Сталь",
-          "clan": "[AzOv]_UA._.",
-          "value": 52
         }
       ]
     }
