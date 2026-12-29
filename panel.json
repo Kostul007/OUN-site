@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T20:12:04Z",
-  "donations": 12477,
+  "updated": "2026-12-29T21:12:05Z",
+  "donations": 12745,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
@@ -10,7 +10,7 @@
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1548
+      "value": 1550
     },
     {
       "name": "OUN | Nikita",
@@ -20,7 +20,7 @@
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 556
+      "value": 609
     },
     {
       "name": "OUN | Demchezz",
@@ -77,7 +77,7 @@
     {
       "name": "wefs1",
       "clan": "Ukraine",
-      "value": 718
+      "value": 727
     },
     {
       "name": "Arsen",
@@ -109,19 +109,19 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 41,
-      "donations": 6188,
+      "members": 40,
+      "donations": 6310,
       "warStreak": 11,
       "roles": {
         "admin": 31,
-        "coLeader": 9,
+        "coLeader": 8,
         "leader": 1
       },
       "topDonors": [
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1548
+          "value": 1550
         },
         {
           "name": "OUN | Nikita",
@@ -168,21 +168,21 @@
         {
           "name": "wefs1",
           "clan": "Ukraine",
-          "value": 718
+          "value": 727
         }
       ]
     },
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 47,
+      "members": 48,
       "donations": 3574,
       "warStreak": 7,
       "roles": {
+        "member": 5,
         "coLeader": 9,
         "admin": 33,
-        "leader": 1,
-        "member": 4
+        "leader": 1
       },
       "topDonors": [
         {
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 2715,
+      "donations": 2861,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -255,7 +255,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 556
+          "value": 609
         },
         {
           "name": "@_@",
@@ -292,7 +292,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 462
+          "value": 502
         },
         {
           "name": "JustQyu",
