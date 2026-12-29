@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T22:12:03Z",
-  "donations": 13703,
+  "updated": "2026-12-29T23:12:04Z",
+  "donations": 13884,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
@@ -33,6 +33,11 @@
       "value": 528
     },
     {
+      "name": "NoMercy",
+      "clan": "[AzOv]_UA._.",
+      "value": 473
+    },
+    {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
       "value": 464
@@ -46,11 +51,6 @@
       "name": "@_@",
       "clan": "[AzOv]_UA._.",
       "value": 413
-    },
-    {
-      "name": "NoMercy",
-      "clan": "[AzOv]_UA._.",
-      "value": 409
     }
   ],
   "topTrophies": [
@@ -82,7 +82,7 @@
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 667
+      "value": 706
     },
     {
       "name": "Arsen",
@@ -95,14 +95,14 @@
       "value": 586
     },
     {
+      "name": "OUN | Khome",
+      "clan": "Символ Життя",
+      "value": 546
+    },
+    {
       "name": "AkaZa ⛩️",
       "clan": "Ukraine",
       "value": 527
-    },
-    {
-      "name": "tenico_mi",
-      "clan": "Ukraine",
-      "value": 525
     }
   ],
   "clans": [
@@ -215,7 +215,7 @@
         {
           "name": "OUN | Khome",
           "clan": "Символ Життя",
-          "value": 519
+          "value": 546
         },
         {
           "name": "Dim@s",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 3270,
+      "donations": 3451,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -258,14 +258,14 @@
           "value": 702
         },
         {
+          "name": "NoMercy",
+          "clan": "[AzOv]_UA._.",
+          "value": 473
+        },
+        {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
           "value": 413
-        },
-        {
-          "name": "NoMercy",
-          "clan": "[AzOv]_UA._.",
-          "value": 409
         },
         {
           "name": "OwerplaneS",
@@ -282,7 +282,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 667
+          "value": 706
         },
         {
           "name": "PasKuda",
