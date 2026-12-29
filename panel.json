@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T04:42:19Z",
-  "donations": 5297,
+  "updated": "2026-12-29T06:12:07Z",
+  "donations": 5518,
   "topDonors": [
     {
       "name": "OUN | Nikita",
@@ -23,6 +23,11 @@
       "value": 333
     },
     {
+      "name": "一ＣＬムＳＨ一",
+      "clan": "[AzOv]_UA._.",
+      "value": 328
+    },
+    {
       "name": "OUN亗Лолокошко",
       "clan": "Ukraine",
       "value": 278
@@ -36,11 +41,6 @@
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
       "value": 265
-    },
-    {
-      "name": "一ＣＬムＳＨ一",
-      "clan": "[AzOv]_UA._.",
-      "value": 195
     },
     {
       "name": "☠БЕЗСМЕРТНИЙ☠",
@@ -236,7 +236,7 @@
         {
           "name": "OUN/Sherlock",
           "clan": "Символ Життя",
-          "value": 109
+          "value": 139
         }
       ]
     },
@@ -244,7 +244,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 1178,
+      "donations": 1399,
       "warStreak": 13,
       "roles": {
         "admin": 32,
@@ -261,7 +261,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 195
+          "value": 328
         },
         {
           "name": "NoMercy",
@@ -274,9 +274,9 @@
           "value": 113
         },
         {
-          "name": "JustQyu",
+          "name": "InKvIzItOr_ID",
           "clan": "[AzOv]_UA._.",
-          "value": 75
+          "value": 88
         }
       ],
       "topTrophies": [
