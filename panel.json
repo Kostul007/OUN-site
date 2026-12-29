@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T02:12:02Z",
-  "donations": 5144,
+  "updated": "2026-12-29T04:42:19Z",
+  "donations": 5297,
   "topDonors": [
     {
       "name": "OUN | Nikita",
@@ -176,14 +176,14 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 47,
+      "members": 46,
       "donations": 497,
       "warStreak": 7,
       "roles": {
         "coLeader": 9,
         "admin": 33,
         "leader": 1,
-        "member": 4
+        "member": 3
       },
       "topDonors": [
         {
@@ -231,7 +231,7 @@
         {
           "name": "TEXAS",
           "clan": "Символ Життя",
-          "value": 182
+          "value": 205
         },
         {
           "name": "OUN/Sherlock",
@@ -244,7 +244,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 1025,
+      "donations": 1178,
       "warStreak": 13,
       "roles": {
         "admin": 32,
@@ -264,6 +264,11 @@
           "value": 195
         },
         {
+          "name": "NoMercy",
+          "clan": "[AzOv]_UA._.",
+          "value": 153
+        },
+        {
           "name": "OwerplaneS",
           "clan": "[AzOv]_UA._.",
           "value": 113
@@ -272,11 +277,6 @@
           "name": "JustQyu",
           "clan": "[AzOv]_UA._.",
           "value": 75
-        },
-        {
-          "name": "PasKuda",
-          "clan": "[AzOv]_UA._.",
-          "value": 64
         }
       ],
       "topTrophies": [
@@ -296,14 +296,14 @@
           "value": 183
         },
         {
-          "name": "Сталь",
-          "clan": "[AzOv]_UA._.",
-          "value": 44
-        },
-        {
           "name": "FIRE",
           "clan": "[AzOv]_UA._.",
-          "value": 40
+          "value": 64
+        },
+        {
+          "name": "Сталь",
+          "clan": "[AzOv]_UA._.",
+          "value": 52
         }
       ]
     }
