@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T23:12:05Z",
-  "donations": 4182,
+  "updated": "2026-12-28T23:42:02Z",
+  "donations": 4322,
   "topDonors": [
     {
       "name": "OUN | VLAD",
@@ -70,6 +70,11 @@
       "value": 483
     },
     {
+      "name": "OUN | Khome",
+      "clan": "Символ Життя",
+      "value": 459
+    },
+    {
       "name": "mark",
       "clan": "[AzOv]_UA._.",
       "value": 429
@@ -98,11 +103,6 @@
       "name": "OUN | VORTEX◻️",
       "clan": "Ukraine",
       "value": 222
-    },
-    {
-      "name": "ловерлорд",
-      "clan": "[AzOv]_UA._.",
-      "value": 183
     }
   ],
   "clans": [
@@ -177,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 408,
+      "donations": 497,
       "warStreak": 7,
       "roles": {
         "coLeader": 9,
@@ -192,6 +192,11 @@
           "value": 158
         },
         {
+          "name": "OUN | Khome",
+          "clan": "Символ Життя",
+          "value": 128
+        },
+        {
           "name": "OUN┃Mr.Kostul 2",
           "clan": "Символ Життя",
           "value": 108
@@ -202,17 +207,17 @@
           "value": 78
         },
         {
-          "name": "OUN | Khome",
-          "clan": "Символ Життя",
-          "value": 45
-        },
-        {
           "name": "ĂK҈Tep",
           "clan": "Символ Життя",
-          "value": 17
+          "value": 19
         }
       ],
       "topTrophies": [
+        {
+          "name": "OUN | Khome",
+          "clan": "Символ Життя",
+          "value": 459
+        },
         {
           "name": "sunset",
           "clan": "Символ Життя",
@@ -232,11 +237,6 @@
           "name": "OUN/Sherlock",
           "clan": "Символ Життя",
           "value": 109
-        },
-        {
-          "name": "OUN_Oues_02.10_",
-          "clan": "Символ Життя",
-          "value": 95
         }
       ]
     },
@@ -244,7 +244,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 870,
+      "donations": 921,
       "warStreak": 13,
       "roles": {
         "admin": 32,
@@ -264,6 +264,11 @@
           "value": 153
         },
         {
+          "name": "OwerplaneS",
+          "clan": "[AzOv]_UA._.",
+          "value": 113
+        },
+        {
           "name": "JustQyu",
           "clan": "[AzOv]_UA._.",
           "value": 75
@@ -272,11 +277,6 @@
           "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
           "value": 64
-        },
-        {
-          "name": "OwerplaneS",
-          "clan": "[AzOv]_UA._.",
-          "value": 62
         }
       ],
       "topTrophies": [
