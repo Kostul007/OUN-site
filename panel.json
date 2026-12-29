@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T07:42:02Z",
-  "donations": 5578,
+  "updated": "2026-12-29T08:42:02Z",
+  "donations": 5656,
   "topDonors": [
     {
       "name": "OUN | Nikita",
@@ -43,14 +43,14 @@
       "value": 265
     },
     {
+      "name": "OwerplaneS",
+      "clan": "[AzOv]_UA._.",
+      "value": 189
+    },
+    {
       "name": "☠БЕЗСМЕРТНИЙ☠",
       "clan": "Ukraine",
       "value": 188
-    },
-    {
-      "name": "Balamut",
-      "clan": "Ukraine",
-      "value": 184
     }
   ],
   "topTrophies": [
@@ -244,7 +244,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 1459,
+      "donations": 1537,
       "warStreak": 13,
       "roles": {
         "admin": 32,
@@ -264,14 +264,14 @@
           "value": 328
         },
         {
+          "name": "OwerplaneS",
+          "clan": "[AzOv]_UA._.",
+          "value": 189
+        },
+        {
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
           "value": 153
-        },
-        {
-          "name": "OwerplaneS",
-          "clan": "[AzOv]_UA._.",
-          "value": 113
         },
         {
           "name": "InKvIzItOr_ID",
