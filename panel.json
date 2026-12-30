@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-30T13:12:05Z",
-  "donations": 16833,
+  "updated": "2026-12-30T14:42:02Z",
+  "donations": 17668,
   "topDonors": [
+    {
+      "name": "OUN | VLAD",
+      "clan": "Ukraine",
+      "value": 1957
+    },
     {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
       "value": 1837
     },
     {
-      "name": "OUN | VLAD",
-      "clan": "Ukraine",
-      "value": 1726
-    },
-    {
       "name": "OUN | Nikita",
       "clan": "Ukraine",
-      "value": 886
+      "value": 975
     },
     {
       "name": "一ＣＬムＳＨ一",
@@ -33,6 +33,11 @@
       "value": 705
     },
     {
+      "name": "OUN | BANDERA",
+      "clan": "Ukraine",
+      "value": 666
+    },
+    {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
       "value": 590
@@ -41,11 +46,6 @@
       "name": "Dim@s",
       "clan": "Символ Життя",
       "value": 560
-    },
-    {
-      "name": "OUN | BANDERA",
-      "clan": "Ukraine",
-      "value": 515
     },
     {
       "name": "OUN | OneMoment",
@@ -75,14 +75,14 @@
       "value": 842
     },
     {
+      "name": "一ＣＬムＳＨ一",
+      "clan": "[AzOv]_UA._.",
+      "value": 793
+    },
+    {
       "name": "wefs1",
       "clan": "Ukraine",
       "value": 744
-    },
-    {
-      "name": "一ＣＬムＳＨ一",
-      "clan": "[AzOv]_UA._.",
-      "value": 736
     },
     {
       "name": "Arsen",
@@ -100,9 +100,9 @@
       "value": 614
     },
     {
-      "name": "OUN | Khome",
-      "clan": "Символ Життя",
-      "value": 546
+      "name": "AkaZa ⛩️",
+      "clan": "Ukraine",
+      "value": 554
     }
   ],
   "clans": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 8613,
+      "donations": 9148,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -122,12 +122,12 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1726
+          "value": 1957
         },
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
-          "value": 886
+          "value": 975
         },
         {
           "name": "OUN┃Kostul",
@@ -140,9 +140,9 @@
           "value": 705
         },
         {
-          "name": "OUN | Demchezz",
+          "name": "OUN | BANDERA",
           "clan": "Ukraine",
-          "value": 590
+          "value": 666
         }
       ],
       "topTrophies": [
@@ -177,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 3856,
+      "donations": 3937,
       "warStreak": 7,
       "roles": {
         "admin": 36,
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 4364,
+      "donations": 4583,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -258,9 +258,14 @@
           "value": 855
         },
         {
+          "name": "PasKuda",
+          "clan": "[AzOv]_UA._.",
+          "value": 488
+        },
+        {
           "name": "OwerplaneS",
           "clan": "[AzOv]_UA._.",
-          "value": 481
+          "value": 483
         },
         {
           "name": "NoMercy",
@@ -268,21 +273,16 @@
           "value": 473
         },
         {
-          "name": "PasKuda",
-          "clan": "[AzOv]_UA._.",
-          "value": 455
-        },
-        {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 413
+          "value": 461
         }
       ],
       "topTrophies": [
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 736
+          "value": 793
         },
         {
           "name": "PasKuda",
@@ -295,14 +295,14 @@
           "value": 529
         },
         {
+          "name": "@_@",
+          "clan": "[AzOv]_UA._.",
+          "value": 407
+        },
+        {
           "name": "JustQyu",
           "clan": "[AzOv]_UA._.",
           "value": 356
-        },
-        {
-          "name": "♡■☆Walkiria♡¥♧",
-          "clan": "[AzOv]_UA._.",
-          "value": 346
         }
       ]
     }
