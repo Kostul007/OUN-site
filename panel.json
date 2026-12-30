@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30T05:42:02Z",
-  "donations": 14710,
+  "updated": "2026-12-30T06:42:02Z",
+  "donations": 14872,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
-      "value": 1740
+      "value": 1787
     },
     {
       "name": "OUN | VLAD",
@@ -38,6 +38,11 @@
       "value": 528
     },
     {
+      "name": "OUN | OneMoment",
+      "clan": "Ukraine",
+      "value": 492
+    },
+    {
       "name": "NoMercy",
       "clan": "[AzOv]_UA._.",
       "value": 473
@@ -46,18 +51,13 @@
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
       "value": 464
-    },
-    {
-      "name": "OUN | OneMoment",
-      "clan": "Ukraine",
-      "value": 450
     }
   ],
   "topTrophies": [
     {
       "name": "『OUN』Biba⟡Pirat",
       "clan": "Ukraine",
-      "value": 1165
+      "value": 1174
     },
     {
       "name": "OUN / VoidClaw",
@@ -75,14 +75,14 @@
       "value": 821
     },
     {
+      "name": "wefs1",
+      "clan": "Ukraine",
+      "value": 744
+    },
+    {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
       "value": 736
-    },
-    {
-      "name": "wefs1",
-      "clan": "Ukraine",
-      "value": 727
     },
     {
       "name": "Arsen",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 7321,
+      "donations": 7436,
       "warStreak": 11,
       "roles": {
         "coLeader": 8,
@@ -139,16 +139,16 @@
           "value": 528
         },
         {
-          "name": "OUN / VoidClaw",
+          "name": "OUN | OneMoment",
           "clan": "Ukraine",
-          "value": 464
+          "value": 492
         }
       ],
       "topTrophies": [
         {
           "name": "『OUN』Biba⟡Pirat",
           "clan": "Ukraine",
-          "value": 1165
+          "value": 1174
         },
         {
           "name": "OUN / VoidClaw",
@@ -168,7 +168,7 @@
         {
           "name": "wefs1",
           "clan": "Ukraine",
-          "value": 727
+          "value": 744
         }
       ]
     },
@@ -176,7 +176,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 48,
-      "donations": 3659,
+      "donations": 3706,
       "warStreak": 7,
       "roles": {
         "member": 5,
@@ -188,7 +188,7 @@
         {
           "name": "UKG •REQUIEM•",
           "clan": "Символ Життя",
-          "value": 1740
+          "value": 1787
         },
         {
           "name": "Dim@s",
