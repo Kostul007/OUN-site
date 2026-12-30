@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T23:12:04Z",
-  "donations": 13884,
+  "updated": "2026-12-30T00:42:02Z",
+  "donations": 14183,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
@@ -20,7 +20,7 @@
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 702
+      "value": 855
     },
     {
       "name": "Dim@s",
@@ -75,14 +75,14 @@
       "value": 821
     },
     {
+      "name": "一ＣＬムＳＨ一",
+      "clan": "[AzOv]_UA._.",
+      "value": 736
+    },
+    {
       "name": "wefs1",
       "clan": "Ukraine",
       "value": 727
-    },
-    {
-      "name": "一ＣＬムＳＨ一",
-      "clan": "[AzOv]_UA._.",
-      "value": 706
     },
     {
       "name": "Arsen",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 6774,
+      "donations": 6794,
       "warStreak": 11,
       "roles": {
         "admin": 31,
@@ -235,7 +235,7 @@
         {
           "name": "sunset",
           "clan": "Символ Життя",
-          "value": 373
+          "value": 413
         }
       ]
     },
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 3451,
+      "donations": 3730,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -255,7 +255,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 702
+          "value": 855
         },
         {
           "name": "NoMercy",
@@ -282,7 +282,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 706
+          "value": 736
         },
         {
           "name": "PasKuda",
