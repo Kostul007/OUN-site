@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T17:12:03Z",
-  "donations": 18112,
+  "updated": "2026-12-30T18:42:02Z",
+  "donations": 18742,
   "topDonors": [
     {
       "name": "OUN | VLAD",
@@ -18,6 +18,11 @@
       "value": 975
     },
     {
+      "name": "『OUN』Biba♥Pirat",
+      "clan": "Ukraine",
+      "value": 885
+    },
+    {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
       "value": 855
@@ -26,11 +31,6 @@
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
       "value": 804
-    },
-    {
-      "name": "『OUN』Biba♥Pirat",
-      "clan": "Ukraine",
-      "value": 705
     },
     {
       "name": "OUN | BANDERA",
@@ -85,13 +85,13 @@
       "value": 744
     },
     {
-      "name": "Arsen",
-      "clan": "Ukraine",
-      "value": 672
-    },
-    {
       "name": "A3oB",
       "clan": "Символ Життя",
+      "value": 689
+    },
+    {
+      "name": "Arsen",
+      "clan": "Ukraine",
       "value": 672
     },
     {
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 9429,
+      "donations": 9988,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -130,14 +130,14 @@
           "value": 975
         },
         {
+          "name": "『OUN』Biba♥Pirat",
+          "clan": "Ukraine",
+          "value": 885
+        },
+        {
           "name": "OUN┃Kostul",
           "clan": "Ukraine",
           "value": 804
-        },
-        {
-          "name": "『OUN』Biba♥Pirat",
-          "clan": "Ukraine",
-          "value": 705
         },
         {
           "name": "OUN | BANDERA",
@@ -215,7 +215,7 @@
         {
           "name": "A3oB",
           "clan": "Символ Життя",
-          "value": 672
+          "value": 689
         },
         {
           "name": "OUN | Khome",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 4689,
+      "donations": 4760,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -260,12 +260,12 @@
         {
           "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
-          "value": 518
+          "value": 550
         },
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 514
+          "value": 544
         },
         {
           "name": "OwerplaneS",
