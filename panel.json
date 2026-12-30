@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T11:42:02Z",
-  "donations": 15787,
+  "updated": "2026-12-30T13:12:05Z",
+  "donations": 16833,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
@@ -10,7 +10,7 @@
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1663
+      "value": 1726
     },
     {
       "name": "OUN | Nikita",
@@ -21,6 +21,11 @@
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
       "value": 855
+    },
+    {
+      "name": "OUN┃Kostul",
+      "clan": "Ukraine",
+      "value": 804
     },
     {
       "name": "『OUN』Biba♥Pirat",
@@ -38,19 +43,14 @@
       "value": 560
     },
     {
+      "name": "OUN | BANDERA",
+      "clan": "Ukraine",
+      "value": 515
+    },
+    {
       "name": "OUN | OneMoment",
       "clan": "Ukraine",
       "value": 492
-    },
-    {
-      "name": "OwerplaneS",
-      "clan": "[AzOv]_UA._.",
-      "value": 481
-    },
-    {
-      "name": "NoMercy",
-      "clan": "[AzOv]_UA._.",
-      "value": 473
     }
   ],
   "topTrophies": [
@@ -85,14 +85,14 @@
       "value": 736
     },
     {
-      "name": "A3oB",
-      "clan": "Символ Життя",
+      "name": "Arsen",
+      "clan": "Ukraine",
       "value": 672
     },
     {
-      "name": "Arsen",
-      "clan": "Ukraine",
-      "value": 662
+      "name": "A3oB",
+      "clan": "Символ Життя",
+      "value": 672
     },
     {
       "name": "PasKuda",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 7703,
+      "donations": 8613,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -122,12 +122,17 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1663
+          "value": 1726
         },
         {
           "name": "OUN | Nikita",
           "clan": "Ukraine",
           "value": 886
+        },
+        {
+          "name": "OUN┃Kostul",
+          "clan": "Ukraine",
+          "value": 804
         },
         {
           "name": "『OUN』Biba♥Pirat",
@@ -138,11 +143,6 @@
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
           "value": 590
-        },
-        {
-          "name": "OUN | OneMoment",
-          "clan": "Ukraine",
-          "value": 492
         }
       ],
       "topTrophies": [
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 4228,
+      "donations": 4364,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -268,14 +268,14 @@
           "value": 473
         },
         {
+          "name": "PasKuda",
+          "clan": "[AzOv]_UA._.",
+          "value": 455
+        },
+        {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
           "value": 413
-        },
-        {
-          "name": "PasKuda",
-          "clan": "[AzOv]_UA._.",
-          "value": 402
         }
       ],
       "topTrophies": [
