@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T10:12:08Z",
-  "donations": 15365,
+  "updated": "2026-12-30T11:12:13Z",
+  "donations": 15632,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
@@ -10,7 +10,7 @@
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1633
+      "value": 1663
     },
     {
       "name": "OUN | Nikita",
@@ -43,14 +43,14 @@
       "value": 492
     },
     {
+      "name": "OwerplaneS",
+      "clan": "[AzOv]_UA._.",
+      "value": 481
+    },
+    {
       "name": "NoMercy",
       "clan": "[AzOv]_UA._.",
       "value": 473
-    },
-    {
-      "name": "OUN / VoidClaw",
-      "clan": "Ukraine",
-      "value": 464
     }
   ],
   "topTrophies": [
@@ -97,7 +97,7 @@
     {
       "name": "PasKuda",
       "clan": "[AzOv]_UA._.",
-      "value": 586
+      "value": 614
     },
     {
       "name": "OUN | Khome",
@@ -109,19 +109,20 @@
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 39,
-      "donations": 7583,
+      "members": 40,
+      "donations": 7633,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
         "admin": 31,
+        "member": 1,
         "leader": 1
       },
       "topDonors": [
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1633
+          "value": 1663
         },
         {
           "name": "OUN | Nikita",
@@ -179,9 +180,8 @@
       "donations": 3803,
       "warStreak": 7,
       "roles": {
-        "member": 4,
-        "coLeader": 9,
-        "admin": 33,
+        "admin": 36,
+        "coLeader": 10,
         "leader": 1
       },
       "topDonors": [
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 3979,
+      "donations": 4196,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -258,6 +258,11 @@
           "value": 855
         },
         {
+          "name": "OwerplaneS",
+          "clan": "[AzOv]_UA._.",
+          "value": 481
+        },
+        {
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
           "value": 473
@@ -266,11 +271,6 @@
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
           "value": 413
-        },
-        {
-          "name": "OwerplaneS",
-          "clan": "[AzOv]_UA._.",
-          "value": 380
         },
         {
           "name": "PasKuda",
@@ -287,7 +287,7 @@
         {
           "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
-          "value": 586
+          "value": 614
         },
         {
           "name": "mark",
