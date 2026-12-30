@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30T14:42:02Z",
-  "donations": 17668,
+  "updated": "2026-12-30T15:42:02Z",
+  "donations": 17888,
   "topDonors": [
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1957
+      "value": 2079
     },
     {
       "name": "UKG •REQUIEM•",
@@ -48,9 +48,9 @@
       "value": 560
     },
     {
-      "name": "OUN | OneMoment",
-      "clan": "Ukraine",
-      "value": 492
+      "name": "@_@",
+      "clan": "[AzOv]_UA._.",
+      "value": 514
     }
   ],
   "topTrophies": [
@@ -62,7 +62,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 1064
+      "value": 1074
     },
     {
       "name": "OUN | Demchezz",
@@ -97,7 +97,7 @@
     {
       "name": "PasKuda",
       "clan": "[AzOv]_UA._.",
-      "value": 614
+      "value": 627
     },
     {
       "name": "AkaZa ⛩️",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 9148,
+      "donations": 9315,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -122,7 +122,7 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1957
+          "value": 2079
         },
         {
           "name": "OUN | Nikita",
@@ -154,7 +154,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 1064
+          "value": 1074
         },
         {
           "name": "OUN | Demchezz",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 4583,
+      "donations": 4636,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -256,6 +256,11 @@
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
           "value": 855
+        },
+        {
+          "name": "@_@",
+          "clan": "[AzOv]_UA._.",
+          "value": 514
         },
         {
           "name": "PasKuda",
@@ -271,11 +276,6 @@
           "name": "NoMercy",
           "clan": "[AzOv]_UA._.",
           "value": 473
-        },
-        {
-          "name": "@_@",
-          "clan": "[AzOv]_UA._.",
-          "value": 461
         }
       ],
       "topTrophies": [
@@ -287,7 +287,7 @@
         {
           "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
-          "value": 614
+          "value": 627
         },
         {
           "name": "mark",
