@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T16:42:02Z",
-  "donations": 18089,
+  "updated": "2026-12-30T17:12:03Z",
+  "donations": 18112,
   "topDonors": [
     {
       "name": "OUN | VLAD",
@@ -100,9 +100,9 @@
       "value": 627
     },
     {
-      "name": "AkaZa ⛩️",
-      "clan": "Ukraine",
-      "value": 554
+      "name": "mark",
+      "clan": "[AzOv]_UA._.",
+      "value": 557
     }
   ],
   "clans": [
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 4666,
+      "donations": 4689,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -292,7 +292,7 @@
         {
           "name": "mark",
           "clan": "[AzOv]_UA._.",
-          "value": 529
+          "value": 557
         },
         {
           "name": "@_@",
