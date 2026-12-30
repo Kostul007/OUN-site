@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-30T07:42:03Z",
-  "donations": 14922,
+  "updated": "2026-12-30T09:12:04Z",
+  "donations": 15088,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
-      "value": 1787
+      "value": 1837
     },
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 1550
+      "value": 1633
     },
     {
       "name": "OUN | Nikita",
@@ -62,7 +62,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 1039
+      "value": 1064
     },
     {
       "name": "OUN | Demchezz",
@@ -85,6 +85,11 @@
       "value": 736
     },
     {
+      "name": "A3oB",
+      "clan": "Символ Життя",
+      "value": 672
+    },
+    {
       "name": "Arsen",
       "clan": "Ukraine",
       "value": 662
@@ -98,22 +103,17 @@
       "name": "OUN | Khome",
       "clan": "Символ Життя",
       "value": 546
-    },
-    {
-      "name": "mark",
-      "clan": "[AzOv]_UA._.",
-      "value": 529
     }
   ],
   "clans": [
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 40,
-      "donations": 7436,
+      "members": 39,
+      "donations": 7519,
       "warStreak": 11,
       "roles": {
-        "coLeader": 8,
+        "coLeader": 7,
         "admin": 31,
         "leader": 1
       },
@@ -121,7 +121,7 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 1550
+          "value": 1633
         },
         {
           "name": "OUN | Nikita",
@@ -153,7 +153,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 1039
+          "value": 1064
         },
         {
           "name": "OUN | Demchezz",
@@ -175,11 +175,11 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 46,
-      "donations": 3706,
+      "members": 47,
+      "donations": 3756,
       "warStreak": 7,
       "roles": {
-        "member": 3,
+        "member": 4,
         "coLeader": 9,
         "admin": 33,
         "leader": 1
@@ -188,7 +188,7 @@
         {
           "name": "UKG •REQUIEM•",
           "clan": "Символ Життя",
-          "value": 1787
+          "value": 1837
         },
         {
           "name": "Dim@s",
@@ -213,6 +213,11 @@
       ],
       "topTrophies": [
         {
+          "name": "A3oB",
+          "clan": "Символ Життя",
+          "value": 672
+        },
+        {
           "name": "OUN | Khome",
           "clan": "Символ Життя",
           "value": 546
@@ -230,12 +235,7 @@
         {
           "name": "OUN/Sherlock",
           "clan": "Символ Життя",
-          "value": 454
-        },
-        {
-          "name": "sunset",
-          "clan": "Символ Життя",
-          "value": 413
+          "value": 470
         }
       ]
     },
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 3780,
+      "donations": 3813,
       "warStreak": 13,
       "roles": {
         "leader": 1,
