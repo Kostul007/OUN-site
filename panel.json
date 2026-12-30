@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-30T15:42:02Z",
-  "donations": 17888,
+  "updated": "2026-12-30T16:42:02Z",
+  "donations": 18089,
   "topDonors": [
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 2079
+      "value": 2094
     },
     {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
-      "value": 1837
+      "value": 1894
     },
     {
       "name": "OUN | Nikita",
@@ -38,6 +38,11 @@
       "value": 666
     },
     {
+      "name": "OUN | OneMoment",
+      "clan": "Ukraine",
+      "value": 591
+    },
+    {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
       "value": 590
@@ -46,11 +51,6 @@
       "name": "Dim@s",
       "clan": "Символ Життя",
       "value": 560
-    },
-    {
-      "name": "@_@",
-      "clan": "[AzOv]_UA._.",
-      "value": 514
     }
   ],
   "topTrophies": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 9315,
+      "donations": 9429,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -122,7 +122,7 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 2079
+          "value": 2094
         },
         {
           "name": "OUN | Nikita",
@@ -177,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 3937,
+      "donations": 3994,
       "warStreak": 7,
       "roles": {
         "admin": 36,
@@ -188,7 +188,7 @@
         {
           "name": "UKG •REQUIEM•",
           "clan": "Символ Життя",
-          "value": 1837
+          "value": 1894
         },
         {
           "name": "Dim@s",
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 4636,
+      "donations": 4666,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -258,14 +258,14 @@
           "value": 855
         },
         {
+          "name": "PasKuda",
+          "clan": "[AzOv]_UA._.",
+          "value": 518
+        },
+        {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
           "value": 514
-        },
-        {
-          "name": "PasKuda",
-          "clan": "[AzOv]_UA._.",
-          "value": 488
         },
         {
           "name": "OwerplaneS",
