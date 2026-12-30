@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:12:09Z",
+  "updated": "2026-12-30T23:12:05Z",
   "donations": 20374,
   "topDonors": [
     {
@@ -223,6 +223,11 @@
           "value": 546
         },
         {
+          "name": "TEXAS",
+          "clan": "Символ Життя",
+          "value": 511
+        },
+        {
           "name": "Dim@s",
           "clan": "Символ Життя",
           "value": 496
@@ -231,11 +236,6 @@
           "name": "OUN | Форевчик",
           "clan": "Символ Життя",
           "value": 495
-        },
-        {
-          "name": "OUN/Sherlock",
-          "clan": "Символ Життя",
-          "value": 470
         }
       ]
     },
