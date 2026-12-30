@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T00:42:02Z",
-  "donations": 14183,
+  "updated": "2026-12-30T01:42:02Z",
+  "donations": 14499,
   "topDonors": [
     {
       "name": "UKG •REQUIEM•",
@@ -21,6 +21,11 @@
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
       "value": 855
+    },
+    {
+      "name": "『OUN』Biba♥Pirat",
+      "clan": "Ukraine",
+      "value": 705
     },
     {
       "name": "Dim@s",
@@ -46,23 +51,18 @@
       "name": "OUN | OneMoment",
       "clan": "Ukraine",
       "value": 420
-    },
-    {
-      "name": "@_@",
-      "clan": "[AzOv]_UA._.",
-      "value": 413
     }
   ],
   "topTrophies": [
     {
+      "name": "『OUN』Biba⟡Pirat",
+      "clan": "Ukraine",
+      "value": 1165
+    },
+    {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
       "value": 1031
-    },
-    {
-      "name": "『OUN』Biba⟡Pirat",
-      "clan": "Ukraine",
-      "value": 985
     },
     {
       "name": "OUN | Demchezz",
@@ -110,11 +110,11 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 6794,
+      "donations": 7110,
       "warStreak": 11,
       "roles": {
-        "admin": 31,
         "coLeader": 8,
+        "admin": 31,
         "leader": 1
       },
       "topDonors": [
@@ -129,6 +129,11 @@
           "value": 886
         },
         {
+          "name": "『OUN』Biba♥Pirat",
+          "clan": "Ukraine",
+          "value": 705
+        },
+        {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
           "value": 528
@@ -137,23 +142,18 @@
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
           "value": 464
-        },
-        {
-          "name": "OUN | OneMoment",
-          "clan": "Ukraine",
-          "value": 420
         }
       ],
       "topTrophies": [
         {
+          "name": "『OUN』Biba⟡Pirat",
+          "clan": "Ukraine",
+          "value": 1165
+        },
+        {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
           "value": 1031
-        },
-        {
-          "name": "『OUN』Biba⟡Pirat",
-          "clan": "Ukraine",
-          "value": 985
         },
         {
           "name": "OUN | Demchezz",
