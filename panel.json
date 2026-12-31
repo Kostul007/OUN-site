@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T00:42:03Z",
-  "donations": 20677,
+  "updated": "2026-12-31T01:42:02Z",
+  "donations": 20762,
   "topDonors": [
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 2799
+      "value": 2824
     },
     {
       "name": "UKG •REQUIEM•",
@@ -15,7 +15,7 @@
     {
       "name": "OUN | BANDERA",
       "clan": "Ukraine",
-      "value": 1038
+      "value": 1098
     },
     {
       "name": "OUN | Nikita",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 11847,
+      "donations": 11932,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -122,12 +122,12 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 2799
+          "value": 2824
         },
         {
           "name": "OUN | BANDERA",
           "clan": "Ukraine",
-          "value": 1038
+          "value": 1098
         },
         {
           "name": "OUN | Nikita",
