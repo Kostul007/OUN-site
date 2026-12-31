@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T20:12:02Z",
-  "donations": 20794,
+  "updated": "2026-12-31T21:12:07Z",
+  "donations": 20691,
   "topDonors": [
     {
       "name": "OUN┃Kostiantyn２",
@@ -176,12 +176,12 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 39,
-      "donations": 5996,
+      "members": 37,
+      "donations": 5893,
       "warStreak": 7,
       "roles": {
-        "admin": 27,
-        "coLeader": 10,
+        "admin": 26,
+        "coLeader": 9,
         "leader": 1,
         "member": 1
       },
@@ -229,14 +229,14 @@
           "value": 558
         },
         {
-          "name": "TEXAS",
-          "clan": "Символ Життя",
-          "value": 530
-        },
-        {
           "name": "Dim@s",
           "clan": "Символ Життя",
           "value": 496
+        },
+        {
+          "name": "OUN | Форевчик",
+          "clan": "Символ Життя",
+          "value": 495
         }
       ]
     },
