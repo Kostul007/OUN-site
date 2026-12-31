@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T21:12:07Z",
-  "donations": 20691,
+  "updated": "2026-12-31T22:12:04Z",
+  "donations": 20332,
   "topDonors": [
     {
       "name": "OUN┃Kostiantyn２",
@@ -95,14 +95,14 @@
       "value": 744
     },
     {
+      "name": "Arsen",
+      "clan": "Ukraine",
+      "value": 693
+    },
+    {
       "name": "A3oB",
       "clan": "Символ Життя",
       "value": 689
-    },
-    {
-      "name": "Arsen",
-      "clan": "Ukraine",
-      "value": 683
     }
   ],
   "clans": [
@@ -176,11 +176,11 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 37,
-      "donations": 5893,
+      "members": 35,
+      "donations": 5467,
       "warStreak": 7,
       "roles": {
-        "admin": 26,
+        "admin": 24,
         "coLeader": 9,
         "leader": 1,
         "member": 1
@@ -202,14 +202,14 @@
           "value": 863
         },
         {
-          "name": "OUN/K9",
-          "clan": "Символ Життя",
-          "value": 425
-        },
-        {
           "name": "OUN┃Kostul 4.0",
           "clan": "Символ Життя",
           "value": 308
+        },
+        {
+          "name": "OUN | Khome",
+          "clan": "Символ Життя",
+          "value": 280
         }
       ],
       "topTrophies": [
@@ -244,7 +244,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 5510,
+      "donations": 5577,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -266,7 +266,7 @@
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 634
+          "value": 701
         },
         {
           "name": "OUN-OwerplaneS",
