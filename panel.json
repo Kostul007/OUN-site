@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T16:42:02Z",
-  "donations": 20364,
+  "updated": "2026-12-31T17:42:02Z",
+  "donations": 20467,
   "topDonors": [
     {
       "name": "OUN┃Kostiantyn２",
@@ -38,19 +38,19 @@
       "value": 863
     },
     {
+      "name": "A3oB",
+      "clan": "Символ Життя",
+      "value": 806
+    },
+    {
       "name": "OUN┃Kostul",
       "clan": "Ukraine",
       "value": 804
     },
     {
-      "name": "A3oB",
-      "clan": "Символ Життя",
-      "value": 756
-    },
-    {
       "name": "PasKuda",
       "clan": "[AzOv]_UA._.",
-      "value": 663
+      "value": 713
     }
   ],
   "topTrophies": [
@@ -67,7 +67,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 1074
+      "value": 1082
     },
     {
       "name": "OUN | Demchezz",
@@ -159,7 +159,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 1074
+          "value": 1082
         },
         {
           "name": "OUN | Demchezz",
@@ -177,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 40,
-      "donations": 5776,
+      "donations": 5829,
       "warStreak": 7,
       "roles": {
         "admin": 28,
@@ -199,7 +199,7 @@
         {
           "name": "A3oB",
           "clan": "Символ Життя",
-          "value": 756
+          "value": 806
         },
         {
           "name": "OUN/K9",
@@ -244,7 +244,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 5300,
+      "donations": 5350,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -261,7 +261,7 @@
         {
           "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
-          "value": 663
+          "value": 713
         },
         {
           "name": "@_@",
