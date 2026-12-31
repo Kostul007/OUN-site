@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:42:03Z",
+  "updated": "2026-12-31T19:12:06Z",
   "donations": 20716,
   "topDonors": [
     {
@@ -85,6 +85,11 @@
       "value": 812
     },
     {
+      "name": "OUN | FOXY",
+      "clan": "Ukraine",
+      "value": 792
+    },
+    {
       "name": "wefs1",
       "clan": "Ukraine",
       "value": 744
@@ -98,11 +103,6 @@
       "name": "Arsen",
       "clan": "Ukraine",
       "value": 683
-    },
-    {
-      "name": "OUN┃Mr.Kostul 4",
-      "clan": "Символ Життя",
-      "value": 681
     }
   ],
   "clans": [
