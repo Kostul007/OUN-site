@@ -1,16 +1,21 @@
 {
-  "updated": "2026-12-30T23:12:05Z",
-  "donations": 20374,
+  "updated": "2026-12-31T00:42:03Z",
+  "donations": 20677,
   "topDonors": [
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 2714
+      "value": 2799
     },
     {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
       "value": 1894
+    },
+    {
+      "name": "OUN | BANDERA",
+      "clan": "Ukraine",
+      "value": 1038
     },
     {
       "name": "OUN | Nikita",
@@ -26,11 +31,6 @@
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
       "value": 855
-    },
-    {
-      "name": "OUN | BANDERA",
-      "clan": "Ukraine",
-      "value": 854
     },
     {
       "name": "OUN┃Kostul",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 11544,
+      "donations": 11847,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -122,7 +122,12 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 2714
+          "value": 2799
+        },
+        {
+          "name": "OUN | BANDERA",
+          "clan": "Ukraine",
+          "value": 1038
         },
         {
           "name": "OUN | Nikita",
@@ -133,11 +138,6 @@
           "name": "『OUN』Biba♥Pirat",
           "clan": "Ukraine",
           "value": 885
-        },
-        {
-          "name": "OUN | BANDERA",
-          "clan": "Ukraine",
-          "value": 854
         },
         {
           "name": "OUN┃Kostul",
@@ -302,7 +302,7 @@
         {
           "name": "JustQyu",
           "clan": "[AzOv]_UA._.",
-          "value": 356
+          "value": 372
         }
       ]
     }
