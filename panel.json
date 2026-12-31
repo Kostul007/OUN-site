@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-31T08:12:07Z",
-  "donations": 21401,
+  "updated": "2026-12-31T09:12:06Z",
+  "donations": 23119,
   "topDonors": [
     {
       "name": "OUN | VLAD",
       "clan": "Ukraine",
-      "value": 2824
+      "value": 2878
     },
     {
       "name": "UKG •REQUIEM•",
       "clan": "Символ Життя",
-      "value": 1949
+      "value": 2125
     },
     {
       "name": "OUN | BANDERA",
       "clan": "Ukraine",
-      "value": 1160
+      "value": 1570
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -43,14 +43,14 @@
       "value": 804
     },
     {
-      "name": "OUN | OneMoment",
-      "clan": "Ukraine",
-      "value": 591
+      "name": "Dim@s",
+      "clan": "Символ Життя",
+      "value": 803
     },
     {
-      "name": "OUN | Demchezz",
-      "clan": "Ukraine",
-      "value": 590
+      "name": "PasKuda",
+      "clan": "[AzOv]_UA._.",
+      "value": 663
     }
   ],
   "topTrophies": [
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 40,
-      "donations": 12231,
+      "donations": 12695,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -122,12 +122,12 @@
         {
           "name": "OUN | VLAD",
           "clan": "Ukraine",
-          "value": 2824
+          "value": 2878
         },
         {
           "name": "OUN | BANDERA",
           "clan": "Ukraine",
-          "value": 1160
+          "value": 1570
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -177,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 47,
-      "donations": 4360,
+      "donations": 5451,
       "warStreak": 7,
       "roles": {
         "admin": 36,
@@ -188,27 +188,27 @@
         {
           "name": "UKG •REQUIEM•",
           "clan": "Символ Життя",
-          "value": 1949
+          "value": 2125
         },
         {
           "name": "Dim@s",
           "clan": "Символ Життя",
-          "value": 560
-        },
-        {
-          "name": "OUN┃Mr.Kostul 3",
-          "clan": "Символ Життя",
-          "value": 289
-        },
-        {
-          "name": "OUN┃Mr.Kostul 2",
-          "clan": "Символ Життя",
-          "value": 233
+          "value": 803
         },
         {
           "name": "OUN/K9",
           "clan": "Символ Життя",
-          "value": 166
+          "value": 423
+        },
+        {
+          "name": "OUN┃Mr.Kostul 3",
+          "clan": "Символ Життя",
+          "value": 326
+        },
+        {
+          "name": "OUN┃Mr.Kostul 2",
+          "clan": "Символ Життя",
+          "value": 263
         }
       ],
       "topTrophies": [
@@ -243,7 +243,7 @@
       "tag": "#2CPQ8CYV2",
       "name": "[AzOv]_UA._.",
       "members": 43,
-      "donations": 4810,
+      "donations": 4973,
       "warStreak": 13,
       "roles": {
         "leader": 1,
@@ -260,12 +260,12 @@
         {
           "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
-          "value": 550
+          "value": 663
         },
         {
           "name": "@_@",
           "clan": "[AzOv]_UA._.",
-          "value": 544
+          "value": 594
         },
         {
           "name": "OUN-OwerplaneS",
