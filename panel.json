@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T19:12:06Z",
-  "donations": 20716,
+  "updated": "2026-12-31T20:12:02Z",
+  "donations": 20794,
   "topDonors": [
     {
       "name": "OUN┃Kostiantyn２",
@@ -28,6 +28,11 @@
       "value": 915
     },
     {
+      "name": "A3oB",
+      "clan": "Символ Життя",
+      "value": 914
+    },
+    {
       "name": "『OUN』Biba♥Pirat",
       "clan": "Ukraine",
       "value": 885
@@ -36,11 +41,6 @@
       "name": "Dim@s",
       "clan": "Символ Життя",
       "value": 863
-    },
-    {
-      "name": "A3oB",
-      "clan": "Символ Життя",
-      "value": 836
     },
     {
       "name": "OUN┃Kostul",
@@ -176,11 +176,11 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 40,
-      "donations": 5918,
+      "members": 39,
+      "donations": 5996,
       "warStreak": 7,
       "roles": {
-        "admin": 28,
+        "admin": 27,
         "coLeader": 10,
         "leader": 1,
         "member": 1
@@ -192,14 +192,14 @@
           "value": 2125
         },
         {
+          "name": "A3oB",
+          "clan": "Символ Життя",
+          "value": 914
+        },
+        {
           "name": "Dim@s",
           "clan": "Символ Життя",
           "value": 863
-        },
-        {
-          "name": "A3oB",
-          "clan": "Символ Життя",
-          "value": 836
         },
         {
           "name": "OUN/K9",
@@ -301,9 +301,9 @@
           "value": 407
         },
         {
-          "name": "JustQyu",
+          "name": "OUN-OwerplaneS",
           "clan": "[AzOv]_UA._.",
-          "value": 372
+          "value": 378
         }
       ]
     }
