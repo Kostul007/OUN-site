@@ -1,16 +1,16 @@
 {
-  "updated": "2027-01-01T00:42:02Z",
-  "donations": 20632,
+  "updated": "2027-01-01T07:42:02Z",
+  "donations": 20876,
   "topDonors": [
+    {
+      "name": "OUN | BANDERA",
+      "clan": "Ukraine",
+      "value": 2151
+    },
     {
       "name": "OUN┃Kostiantyn２",
       "clan": "Символ Життя",
       "value": 2125
-    },
-    {
-      "name": "OUN | BANDERA",
-      "clan": "Ukraine",
-      "value": 1967
     },
     {
       "name": "『OUN』Biba⟡Pirat",
@@ -62,7 +62,7 @@
     {
       "name": "FatPanda",
       "clan": "Ukraine",
-      "value": 1161
+      "value": 1182
     },
     {
       "name": "OUN / VoidClaw",
@@ -72,7 +72,7 @@
     {
       "name": "OUN | Demchezz",
       "clan": "Ukraine",
-      "value": 981
+      "value": 996
     },
     {
       "name": "OUN | VORTEX◻️",
@@ -82,7 +82,7 @@
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 812
+      "value": 827
     },
     {
       "name": "OUN | FOXY",
@@ -110,7 +110,7 @@
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
       "members": 42,
-      "donations": 9588,
+      "donations": 9832,
       "warStreak": 11,
       "roles": {
         "coLeader": 7,
@@ -122,7 +122,7 @@
         {
           "name": "OUN | BANDERA",
           "clan": "Ukraine",
-          "value": 1967
+          "value": 2151
         },
         {
           "name": "『OUN』Biba⟡Pirat",
@@ -154,7 +154,7 @@
         {
           "name": "FatPanda",
           "clan": "Ukraine",
-          "value": 1161
+          "value": 1182
         },
         {
           "name": "OUN / VoidClaw",
@@ -164,7 +164,7 @@
         {
           "name": "OUN | Demchezz",
           "clan": "Ukraine",
-          "value": 981
+          "value": 996
         },
         {
           "name": "OUN | VORTEX◻️",
@@ -176,11 +176,11 @@
     {
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
-      "members": 35,
+      "members": 33,
       "donations": 5467,
       "warStreak": 7,
       "roles": {
-        "admin": 24,
+        "admin": 22,
         "coLeader": 9,
         "leader": 1,
         "member": 1
@@ -283,12 +283,12 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 812
+          "value": 827
         },
         {
           "name": "PasKuda",
           "clan": "[AzOv]_UA._.",
-          "value": 641
+          "value": 671
         },
         {
           "name": "mark",
@@ -303,7 +303,7 @@
         {
           "name": "OUN-OwerplaneS",
           "clan": "[AzOv]_UA._.",
-          "value": 378
+          "value": 394
         }
       ]
     }
