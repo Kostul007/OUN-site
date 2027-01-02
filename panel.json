@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T22:12:09Z",
-  "donations": 22237,
+  "updated": "2027-01-02T03:12:03Z",
+  "donations": 22309,
   "topDonors": [
     {
       "name": "OUN┃Kostiantyn２",
@@ -67,7 +67,7 @@
     {
       "name": "OUN / VoidClaw",
       "clan": "Ukraine",
-      "value": 1093
+      "value": 1102
     },
     {
       "name": "OUN | Demchezz",
@@ -82,12 +82,17 @@
     {
       "name": "一ＣＬムＳＨ一",
       "clan": "[AzOv]_UA._.",
-      "value": 838
+      "value": 851
     },
     {
       "name": "wefs1",
       "clan": "Ukraine",
       "value": 781
+    },
+    {
+      "name": "A3oB",
+      "clan": "Символ Життя",
+      "value": 708
     },
     {
       "name": "OUN┃Mr.Kostul 4",
@@ -98,23 +103,18 @@
       "name": "Arsen",
       "clan": "Ukraine",
       "value": 693
-    },
-    {
-      "name": "A3oB",
-      "clan": "Символ Життя",
-      "value": 689
     }
   ],
   "clans": [
     {
       "tag": "#2LQ0J8PYQ",
       "name": "Ukraine",
-      "members": 38,
+      "members": 37,
       "donations": 9226,
       "warStreak": 11,
       "roles": {
         "coLeader": 6,
-        "admin": 29,
+        "admin": 28,
         "member": 2,
         "leader": 1
       },
@@ -159,7 +159,7 @@
         {
           "name": "OUN / VoidClaw",
           "clan": "Ukraine",
-          "value": 1093
+          "value": 1102
         },
         {
           "name": "OUN | Demchezz",
@@ -177,7 +177,7 @@
       "tag": "#2QYPGQ8VU",
       "name": "Символ Життя",
       "members": 30,
-      "donations": 5743,
+      "donations": 5815,
       "warStreak": 7,
       "roles": {
         "admin": 20,
@@ -213,14 +213,14 @@
       ],
       "topTrophies": [
         {
+          "name": "A3oB",
+          "clan": "Символ Життя",
+          "value": 708
+        },
+        {
           "name": "OUN┃Mr.Kostul 4",
           "clan": "Символ Життя",
           "value": 700
-        },
-        {
-          "name": "A3oB",
-          "clan": "Символ Життя",
-          "value": 689
         },
         {
           "name": "C1NOF",
@@ -282,7 +282,7 @@
         {
           "name": "一ＣＬムＳＨ一",
           "clan": "[AzOv]_UA._.",
-          "value": 838
+          "value": 851
         },
         {
           "name": "PasKuda",
